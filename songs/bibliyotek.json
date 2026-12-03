@@ -1,1 +1,570 @@
-
+{
+  "source": "Supabase public.worship_songs; reconstructed from two CSV exports plus the confirmed row 114 query result. PDF comparison/additions not yet applied.",
+  "songs": [
+    {
+      "song_number": 1,
+      "title": "Ou se Alfa, Lomega",
+      "lyrics": "Ou se Alfa, Lomega\nLe komansmane e  la fen\nMwen egzalte ou\nSegnè Jezi\nSe pou non ou Glorifye"
+    },
+    {
+      "song_number": 2,
+      "title": "Si peche mwen yo, ta fè ou fache,",
+      "lyrics": "Si peche mwen yo, ta fè ou fache,\nTanpri pa lage m, nan men mechan yo,\nMwen pran desizyon, pou m rayi peche,\nPou m fè ou plezi, Bondye Papa mwen. (Bis)"
+    },
+    {
+      "song_number": 3,
+      "title": "Bondye w fidèl",
+      "lyrics": "Bondye w fidèl (bis)\nOu leve m anlè\nSe ou pote fado m yo\nOu banm lavi\nOu seche dlo nan zye m'\nOu toujou la\nOu se Bondye fidèl"
+    },
+    {
+      "song_number": 4,
+      "title": "Sa se lye sen an",
+      "lyrics": "Sa se lye sen an\nMwen kanpe nan lye sen an Jewova map adore w\nnan lye sen an (bis 4 liy)"
+    },
+    {
+      "song_number": 5,
+      "title": "Se desizwon'm pou'm ale Kanaran",
+      "lyrics": "Se desizwon m pou m ale Kanaran\nMwen konnnen fò m travèse dezè a\nmenm lè sab la cho anba pye m\nDesizyon m se pou m ale"
+    },
+    {
+      "song_number": 6,
+      "title": "Avèk men mwen anlè",
+      "lyrics": "Avèk men mwen anlè e bouch mwen plen\nlouwanj\nAvèk kèm map diw mèsi\nM'ap louwe ou Bondye (3 fwa)\nAk yon kè rekonesan\nM'ap louwe ou Bondye\n\nOubyen:\n\nAk Men M Leve Byen Wo\n\nAk 2 men mwen anlè\nBouch mwen plen ak louwanj\nAvèk aksyon de Gras\nM’adore ou Segnè\n\nM’adore ou Segnè\nM’adore ou Segnè\nAvèk aksyon de Gras\nM’adore ou Segnè"
+    },
+    {
+      "song_number": 7,
+      "title": "M’ava antre nan tanp lan",
+      "lyrics": "M’ava antre nan tanp lan ak aksyon de gras nan kè m,\nM’ava antre nan tanp lan ak louwanj.\nM’ava di: Sa se jou Senyè Jezi te kreye m,\nM’ava rejwi paske L fè m kontan.\nM’ava rejwi paske L fè m kontan. (BIS)\n\nKè:\nLi fè kè m kontan, Li fè kè m kontan,\nM’ava rejwi paske L te fè m kontan.\nM’ava rejwi paske L te fè m kontan."
+    },
+    {
+      "song_number": 8,
+      "title": "Ou se fòs mwen lè kè-m kase",
+      "lyrics": "Ou se fòs mwen lè kè-m kase\nOu se trezò ke map chache\nOu se tout pou mwen\nMwen te jwenn yon kado presye\nSi’m kite ou map egare\nOu se tout pou mwen\n\nKè:\nNon ou diy e sen\nJezu agno Bondye\nNon ou diy e sen\nJezu agno Bondye\n\nOu pran tout wont mwen ak peche’m\nLè-m kriye ou toujou tande-m\nOu se tout pou mwen\nLè mwen tonbe ou ranmase-m\nLè’m pou kont mwen ou vin kote’m\nOu se tout pou mwen"
+    },
+    {
+      "song_number": 9,
+      "title": "Ak menm leve avèk yon kè byen dispoze",
+      "lyrics": "Ak menm leve avèk yon kè byen dispoze\nBouch mwen chante ALLEUIA (x fwa)\n\nBouch mwen chante ALLEUIA (x fwa)"
+    },
+    {
+      "song_number": 10,
+      "title": "Kilès moun Ki ka kanpe mwen",
+      "lyrics": "Kilès moun Ki ka  kanpe\nnan plas mwen\nTout o tan' m gen lavi\nPou'm glorifye non Seyè a (bis)\n\nGlwa a Dye, Glwa a Dye\nTout o tan’m gen lavi\nPou'm glorifye non Seyè a (bis)"
+    },
+    {
+      "song_number": 11,
+      "title": "JEHOVAH SHALOM mwen Beni non Ou",
+      "lyrics": "JEHOVAH SHALOM\nmwen Beni Non Ou\nJEHOVAH SHALOM\nmwen magnifye Ou\nOu se rampa mwen\nEspwa lavi mwen\nJEHOVAH SHALOM\nmwen beni Non Ou"
+    },
+    {
+      "song_number": 12,
+      "title": "Pa gen lòt tankouw",
+      "lyrics": "1.\nPa gen lòt tankou-w\nPesonn lòt pap touche\nKèm tankou ou\nMenm si-m ta pase\nTout vi-m ap cheche\nM'pap jwenn pesonn lòt tankou-w\n\n2.\nLanmou ou fre pase dlo la rivie\nGerizon-m se nan main-w li ye\nTout moun k'ap kriye\nJwen fòs nan ou sèl\nPa gen lòt tankou-w"
+    },
+    {
+      "song_number": 13,
+      "title": "Mwen konnen ou fidèl",
+      "lyrics": "Mwen konnen ou fidèl\npou aji\nMwen beni non w paske\nOu aji (bis)\n\nKè:\nLetènèl ou fidèl,\nOu reyèl\nSe ou ki beni m,\nSe ou ki geri m,\nSe ou ki pran swen m,\nSe ou k' prospere m,\nOu kase chenn yo,\nOu leve tèt mwen,\nOu kraze konplo"
+    },
+    {
+      "song_number": 14,
+      "title": "Lè m Sonje Gran Bonte Jezu",
+      "lyrics": "Lè m sonje gran bonte Jezi pou mwen,\nE tout benediksyon L te ban mwen,\nNan fon nan mwen, mwen di: Aleluya!\nLouwe Dieu, Li sove mwen."
+    },
+    {
+      "song_number": 15,
+      "title": "Lèm sonje kote-mn te ye",
+      "lyrics": "Lèm sonje kote-m te ye\nMwen leve menm anlè pou m adore'w (3 fwa)\nAdore'w e louwe'w Senyè"
+    },
+    {
+      "song_number": 16,
+      "title": "Li touche'm",
+      "lyrics": "Li touche'm o li touche'm\nE la jwa te neye nan mwen\nYon bagay te pase kounye a m'konnen\nLi touche'm nan gran bonte li."
+    },
+    {
+      "song_number": 17,
+      "title": "M'adore ou Segnè ak chak souf mwen pran",
+      "lyrics": "M'adore ou Segnè ak chak souf mwen pran\nM'adore ou Segnè se promès sa m fèw\nNan letènite a m'adore ou ankò\nPou toujou m'adore ou Segnè"
+    },
+    {
+      "song_number": 18,
+      "title": "Mwen Vle Plis Nan Jezi",
+      "lyrics": "Mwen vle plis nan Jezi plis e plis e plis\nMwen vle plis nan Jezi\nKe m pat janm genyen avan\nMwen vle plis nan amou li pou m kapab vin lib\nMwen vle plis nan Jezi\nPou m ka ba li plis nan mwen"
+    },
+    {
+      "song_number": 19,
+      "title": "A gòlgota sou yon kwa",
+      "lyrics": "A gòlgota sou yon kwa\nSan Jezi te koule\nLi aksèpte yo krisifyel\nPou mwen te  ka genyen lavi\nAk tout kèm map chante\nKoman lanmou Bon Dye Gran\nMwen adore'l e mwen louwe'l pou sakrifis Jezi\npou mwen."
+    },
+    {
+      "song_number": 20,
+      "title": "Bondye fidèl amou li",
+      "lyrics": "Bondye fidèl amou li\nPap janm chanje\nMizèrikòd li  pap janmen fini\nChak maten yo renouvle\nWi yo renouvle\nFidelite ou gran Senyè Jezi\nFidelite ou gran"
+    },
+    {
+      "song_number": 21,
+      "title": "Mape rete fèm",
+      "lyrics": "Mape rete mape rete fèm (x fwa)\nKò-m yon pye bwa\nKi plante bò rivyè a wi mape rete fè-m"
+    },
+    {
+      "song_number": 22,
+      "title": "Kouplè 1\n\nKisa m ta ofri bay Jewova Pou tout byenfè Li yo nan lavi mwen? Non, mwen pa gen mo, m pa gen mo Pou m di L mèsi.",
+      "lyrics": "Kisa m ta ofri bay Jehovah pou tout byen fè Li yo nan lavi mwen (bis)\nNon mwen pa gen mo pou mwen di w mè"
+    },
+    {
+      "song_number": 23,
+      "title": "Mwen Di Wi Senyè",
+      "lyrics": "Mwen di wi Senyè mwen va fè volonte ou\nMwen di wi Senyè map konfye w e obeyi w\nLè lespri w pale avè m\nAk tout fòs mwen map dakò\nE repons mwen se va wi Senyè"
+    },
+    {
+      "song_number": 24,
+      "title": "Senyè Fè M Santi Lespri W",
+      "lyrics": "Senyè fè m santi lespri w kap pale nan mwen\nFè m santi dous prezans ou pou-m ka vin pwòp\nNan tout eprèv yo Senyè\nM mande w ban m fòs chak jou\nMap priye w e leve menm touche mwen Senyè"
+    },
+    {
+      "song_number": 25,
+      "title": "Nanm Mwen beni Letenèl",
+      "lyrics": "Oo nanm mwen\nBeni Letènèl! (x fwa)\n\nZanmi fidèl mwen (bis)\nKè mwen se pou ou\nLavi m se pou ou (3 liy bis)\n\nNanm mwen beni Letènèl\nNanm mwen beni Letènèl\nOoooo nanm mwen beni Letènèl (x fwa)"
+    },
+    {
+      "song_number": 26,
+      "title": "Benediksyon pou moun ki met konfyans yo nan Senyè a",
+      "lyrics": "Benediksyon pou moun\nki met konfyans yo nan Senyè a\nWi pou tout moun ki met espwa yo nan li\nTankou pye bwa ki plante bò larivyè\nK'ap plonje rasin li yo nan dlo\n\nli p'ap pè anyen menm lè sezon chalè a rive\npaske fèy li yo ap toujou vèt se vre\nyon lane sechrès pase men sa p'ap fèl anyen\nL’ap toujou donnen nan Senyè a (2 fwa)"
+    },
+    {
+      "song_number": 27,
+      "title": "Ou merite tout glwa Avèk lonè",
+      "lyrics": "Ou merite tout glwa\nAvèk lonè\nSenyè m leve menm pou  m’adore w\nE pou m glorifye non ou (3 fwa)\n\nPaske ou gran\nOu toujou fè gwo mirak\nPa gen lòt ankò tankou w\nPa gen lòt ankò tankou w\n\nPaske ou gran\nOu toujou fè gwo mirak\nPa gen lòt ankò tankou w\nPa gen lòt ankò tankou w"
+    },
+    {
+      "song_number": 28,
+      "title": "Nou Kanpe Sou Yon Tè Ki Sen",
+      "lyrics": "Lè m t’ap antre nan tanp la m santi prezans li\nE m konnen nan plas sa nou ka jwenn lamou\nSa se tanp kot Bondye Jewova abite\nNou ka kanpe nan prezans li sou tè ki sen\n\nKè:\nNou kanpe sou yon tè ki sen\nE-n konnen n-antoure avèk zanj Bon Dieu\nAn nou Iwe Jezu Kris\nNou ka kanpe nan prezans li sou yon tè ki sen"
+    },
+    {
+      "song_number": 29,
+      "title": "Kon yon sèf Ki swaf dlo nan dezè",
+      "lyrics": "Kon yon Sèf ki swaf dlo nan dezè\nSe konsa nanm mwen bezwen ou,\nOu menm sèl kè mwen dezire,\nOu menm sèl pou m adore.\n\nKè:\nTout fòs mwen se nan ou l ye,\nLespri mwen, mwen remèt li nan men ou\nOu menm sèl kè mwen dezire\nOu menm sèl pou m adore."
+    },
+    {
+      "song_number": 30,
+      "title": "Senyè Beni An",
+      "lyrics": "Senyè beni an sovè dè zòm\nKris woche salu m pi bon zanmi m\nDirije mwen chak jou nan dwa chemen e yon jou mwen va vin pwòp pou m kanpe devan w (bis)"
+    },
+    {
+      "song_number": 31,
+      "title": "Ou vrèman Sen",
+      "lyrics": "Ou vrèman Sen Segnè\nOu vrèman Dign\nTout zanj yo ap chante\nAlelouya\n\nMwen leve men'm anlè\nPou'm adore'W,\nak tout kè'm\nMap chante Alelouya"
+    },
+    {
+      "song_number": 32,
+      "title": "Sa pou-m bay Letènel",
+      "lyrics": "Sa pou-m bay Letènel\nPou tout byen l fè yo anvè mwen (2 fwa)\n\nM’ap leve tab delivrans mwen\nNan prezans tout pèp li yo\nSa pou-m bay Letènel\nPou tout byenfè l yo anvè mwen"
+    },
+    {
+      "song_number": 33,
+      "title": "Ti Kè: Pa genyen tankou Bondye oo, sou tout tè a!",
+      "lyrics": "Sou tout tè a!\nPa genyen tankou W!\n\nPa genyen tankou W!\nSou tout tè a! (Bis)\n\nPa genyen tankou Bondye oo!\nSou tout tè a! (Bis)"
+    },
+    {
+      "song_number": 34,
+      "title": "M leve w pi wo ke tout lòt yo",
+      "lyrics": "M leve w pi wo pi wo ke tout lòt yo\nM bese m byen ba pou m adore w (x fwa)\n\nOooo pa gen tankou w sou tout tè a\nM koube m byen ba pou m adore w\n\nOooo pa gen tankou w sou tout tè a\nM bese m byen ba pou m adore w"
+    },
+    {
+      "song_number": 35,
+      "title": "resevwa mwen kom yon ofrann damou",
+      "lyrics": "Resevwa mwen kòm yon ofrand d'amour\nKòm yon sakrifis ki fè kè plezi\nKòm yon parfum ki gen bon sant Senyè… (bis)"
+    },
+    {
+      "song_number": 36,
+      "title": "Fòk tanp la ranpli avèk glwa li",
+      "lyrics": "Fòk tanp la ranpli avèk glwa li\nFòk pavi yo ranpli ak Iwanj li\nAn nou Iwe le Senyè nan sen dè sen an\nSiyon rejwi nou ankò"
+    },
+    {
+      "song_number": 37,
+      "title": "Jezu ou vle kem baw la vi mwen",
+      "lyrics": "Jezu ou vle ke m ba w la vi mwen\nTout sa mwen ye tout sa m posede\nRichès mwen yo ak feblès mwen yo\nOu vle'm lage kò m pou ka banm fòs\n\nPou'm sèvi'w jan'w vle\nM'bezwen fòs ou\nKòman pou'm jwenn li si'w pa ban mwen'l\nFòs pou mwen leve chak fwa'm tonbe\nFòs pou mwen kenbe le'm vle lage"
+    },
+    {
+      "song_number": 38,
+      "title": "Jezi ooo gade jis kote ou mennen m",
+      "lyrics": "Jezi ooo\nGade jis kote ou mennen m\nou fè m Sezi oooo\nMpat panse se la w tap mennen m (bis)\n\nPou kote m sòti\nPou mizè m pase\nJan m te imilye\nMpat genyen espwa\nou leve tèt mwen\nMèsi Jezi mèsi (bis)"
+    },
+    {
+      "song_number": 39,
+      "title": "Yon kretyen mwen ta renmen ye andedan kè'm",
+      "lyrics": "Yon kretyen mwen ta renmen ye andedan kè'm (2\nfwa)\n\nAndedan kè'm (2 fwa)\nYon kretyen mwen ta rennmen ye andedan ke'm\nKon Jezu mwen ta renmen ye andedan kè'm (2\nfwa)\n\nAndedan kè'm (2 fwa)\nKon Jezu mwen ta renmen ye andedan kè'm\nKon Segnè mwen ta renmen ye andedan kè'm (2\nfwa)\n\nAndedan kè'm (2 fwa)\nKon Segnè mwen ta renmen ye andedan kè'm"
+    },
+    {
+      "song_number": 40,
+      "title": "Pou'm adore W m'ap viv",
+      "lyrics": "Pou'm adore W m'ap viv\nM'ap viv pou'm adore W\nBondye renmen w\n\nPou'm adore W m'ap viv\nPou'm adore W m'ap viv\nM'ap viv pou'm adore W\nMwen adore W\n\nPou'm adore W m'ap viv\nPou'm adore W m'ap viv\nM'ap viv pou'm adore W\nBondye, Fidèl,\n\nPou'm adore W m'ap viv\nPou'm adore W m'ap viv\nM'ap viv pou'm adore W\nBondye Reyèl\n\nPou'm adore W m'ap viv\nPou'm adore W m'ap viv\nM'ap viv pou'm adore W\n00000000HH !!!"
+    },
+    {
+      "song_number": 41,
+      "title": "Gen de lè m rete m santi m abandone",
+      "lyrics": "Gen de lè m rete santi m abandone\nMwen chèche sekou sou latè\nM pa jwenn\nMwen leve je mwen mwen rele Jezi\nLi di m' vin jwenn li si m santi m' fatige\n\nJezi (4 fwa)\nPapa (4 fwa)\nSentespri (4 fwa)\n\nLè'm te vin jwenn Kris lavi mwen te chanje\nLi pranm an moso, li fè m' vin antye\nGras a li mwen kapab di mwen sove\nLi pranm an moso, li fè m' vin tout antye"
+    },
+    {
+      "song_number": 42,
+      "title": "Non ou se Letènèl",
+      "lyrics": "Non ou se Letèněl non'w pa jan'm chanje pou tout etènite se ou ki Bondye tout sa'w te fè avan w'ka fè yo jodia paske 'w se Yawe non'w pa jan'm chanje (bis)\n\nmenm nan dezè a ou te fè dlo koule ou fann lanmè a ou bay pèp ou pase O Letènèl mwen vle konnen ou O Sentespri pale'm de PAPA (bis)"
+    },
+    {
+      "song_number": 43,
+      "title": "Segnè a se fòs mwen lè'm an danje",
+      "lyrics": "1.\nSegnè a se fòs mwen lè'm an danje\nLè tout espwa sanble fini pou mwen\nLè mwen rele o sekou pè selès\nMenm lè a milye zanj kanpe ak mwen\n\nKè:\nLè'm rele Emmanuel li tande mwen\nLè'm rele El-Shaddai pa gen danje\nLè'm rele Sentespri dife desann\n\n2.\nSentespri se dife ki chofe nanm mwen\nLè frison dekourajman vlope nanm mwen\nLè mwen pa gen fòs pou'm rele Emmanuel\nlespri ou fòtifyem nan tout moman"
+    },
+    {
+      "song_number": 44,
+      "title": "Sim pa ta louwe konnenm ta engra",
+      "lyrics": "1.\nSim pa ta louwe e e e e e\nKonnenm ta engra a a a a a\nLè mwen sonje e e e e e\nKote Jezi te pranm an an an an anm,\nFòm ta koubi dom, dom, dom byen ba\nPoum fè louwanj li."
+    },
+    {
+      "song_number": 45,
+      "title": "Bèje mwen se yon Wa damou",
+      "lyrics": "1.\nBèje mwen se yon Wa damou\nBonte li p ap janm fini.\nSi se li menm ki Sovè mwen,\nMwen p ap janm manke anyen.\n\nKè:\nKote dlo a koule pi fre,\nSe la li va kondui mwen,\nE, se kote zèb yo pi bèl\nLi mete patiraj mwen.\n\n2.\nMwen te fou, lè mwen te kite l,\nMen, li menm l ale chèche m;\nE, sou zepòl li, li pote m\nM byen kontan, ak li m tounen.\n\n3.\nMenm si mwen wè lanmò an fas,\nMwen p ape pè yon ti kras.\nGran baton ou ap pwoteje m\nKwa ou devan ap gide m.\n\n4.\nOu ranje yon si bèl kouvè\nPou mwen devan tout lènmi m,\nOu ban mwen manje, ou ban m bwè\nOu satisfè tout bezwen mwen.\n\n5.\nNenpòt kisa ki ka rive,\nJiska lafen m ap suiv ou;\nEpi nan syèl la m a chante\nGras ou ki p ap janm fini."
+    },
+    {
+      "song_number": 46,
+      "title": "Se nan pla men L Bondye kenbe m",
+      "lyrics": "1.\nMenm si tenèb lannwit ta vle kouvri chemen mwen\nSe nan Bondye mwen kwè, L'ap toujou soutni mwen\nSi loraj lavi sa ta vle fè kè mwen doute\nLi kenbe m nan pla men L\nM pa pè anyen\n\nKè:\nSe nan pla men L Bondye kenbe m\nLi renmen m, Li pran swen m, Li soutni mwen\nSe chak jou nan lavi m\nLanmou L fè plan pou mwen\nLi kenbe m nan pla men L\nM pa pè anyen\n\n2.\nMenm si mwen pa konnen kisa demen ap pote\nMap tann Bondye paske tout sa l fè se pou byen m\nMwen konnen mwen ka mete tout konfyans mwen nan Li\nLi kenbe m nan pla men\nM pa pè anyen\n\n3.\nMwen konnen lanmou L gen pou mwen an pap janm chanje\nE Lap toujou akonpanye m jouk sa kaba\nBondye map sèvi a, mwen renmen L e mwen adore L\nLi kenbe m nan pla men\nM pa pè anyen"
+    },
+    {
+      "song_number": 47,
+      "title": "Anpil wòch va roule Lè nou priye",
+      "lyrics": "Anpil wòch va roule\nLè nou priye\nAnpil wòch va roule\nLè nou priye ak lafwa Ròch va roule\nLè nou priye bondye Toujou tande rèl pitit li\n\nAnpil chenn va kase\nLè nou priye\nAnpil chenn va kase\nLè nou priye ak lafwa Chenn va kase\nLè nou priye Bondye e Toujou tande rèl pitit li\n\nLè n Priye , bwate mache\nAvèg yo wè\nLè n priye , pòt syel louvri\ngras tonbe\nLé n priye\nlapenn ale la jwa vini Fon priye, ann priye e\n\nAnpil pòt va louvri\nLè nou priye , Anpil pòt va louvri\nLè nou priye ak la fwa Pòt va louvri\nLè nou priye Bondye e\n\nToujou tande rèl pitit li\nToujou tande, toujou tande\nLi toujou tande\nrèl pitit li"
+    },
+    {
+      "song_number": 48,
+      "title": "Si jodi a m vivan, se gras a ou",
+      "lyrics": "Si jodi a m vivan, se gras a ou\nSan ou Senyè mwen pa anyen (bis)\n\nMap leve menm anlè pou m adore w\nMet ajenou nan pye w pou m pwostène\nKite vwa mwen, rive devan twòn ou\nVin atabli wayòm ou."
+    },
+    {
+      "song_number": 49,
+      "title": "Sentespri mwen bezwen w Kounya",
+      "lyrics": "1.\nSentespri mwen bezwen w kounya fè yon bagay nan lavi m ke w pot ko janm n fè (x fwa)\npot ko janm n fè\n\nKè:\nSe pou dife, dife desann lè m’ap priye w se pou demon kouri se pou  malad geri lè menm leve (x fwa)"
+    },
+    {
+      "song_number": 50,
+      "title": "SENYÈ M BEZWEN PREZANS OU MOMAN SA",
+      "lyrics": "Senyè m bezwen prezans Ou moman sa aaa, Senyè m bezwen prezans Ou moman sa.\n\nGenyen k ape soufri, Genyen k gen dlo nan je, Genyen k abandone, Ki bezwen sekou.\n\nSenyè, kote Ou ye? Senyè, m bezwen prezans Ou, Senyè m bezwen prezans Ou moman sa."
+    },
+    {
+      "song_number": 51,
+      "title": "Li touche m",
+      "lyrics": "1.\nKè mwen te chaje ak fado lou\nPeche ak wont te kouvri mwen\nAlò men Jezi te touche m\nKounye a mwen santi vi m chanje.\n\nKè:\nLi touche m, o Li touche m\nE lajwa te ranpli nanm mwen\nYon bagay te pase\nKounye a m konnen\nLi touche m nan gran bonte Li.\n\n2.\nDepi m te jwenn n Sovè beni an\nDepi l te sove m e geri m\nMwen p ap janm sispann louwe Li\nM ap chante louwanj pou Li toutan."
+    },
+    {
+      "song_number": 52,
+      "title": "Oh Letènèl mwen konte sou",
+      "lyrics": "Oh Letènèl mwen konte sou ou\nOu menm sèl lè w pale\n\nPèsonn pa ka opoze\nOh bon Papa mwen fikse je m sou ou\nMwen konnen ou pap abandonem.\n\nKè:\nPale pou mwen\nSenyè pale pou mwen\nAji pou mwen\nSenyé aji pou mwen\nKanpe pou mwen\nSenyè kanpe pou mwen\n000\nOu se tout sa m genyen.\n\nOu se tout sa m gen bezwen."
+    },
+    {
+      "song_number": 53,
+      "title": "Senyè mwen leve non ou",
+      "lyrics": "Senyè mwen leve non ou\nSenyè mwen renmen louwe ou\nM byen kontan ou nan lavi mwen\nM byen kontan w te vin sove mwen\n\nKè:\nOu sot nan syèl ou vin sou tè\nPou montre m chemen\nOu sot sou tè wale sou kwa\nDèt mwen peye ou sot sou kwa\nWal nan tonbo sot nan tonbo w monte nan syèl\nSenyè mwen leve non ou.\n\nDans son palais tout crie : Gloire ! (Bis)"
+    },
+    {
+      "song_number": 54,
+      "title": "Jan Peche-n Yo Miltiplye",
+      "lyrics": "1.\nJan peche n yo miltipliye\nNou mande ou gras Senyè.\nPeche kanpe adwat agoch\nNou mande ou gras Senyè.\n\nRefren:\nGras! gras! Padon Senyè!\nGras! gras! Padone nou!\nGras! gras! pou fot nou yo!\nNou rekonèt peche nou!\n\n2.\nPadone nou, Bondye damou!\nNou rekonèt peche nou,\nAdiltè, vòl ak mechanste,\nYo vini miltipliye.\n\n3.\nLang nou se yon kouto debò\nNou mande ou gras Senyè.\nBouch nou pale sa nou pa wè,\nNou mande ou gras Senyè.\n\n4.\nZorèy nou toujou ap koute,\nPou nou fè medizans,\nPye nou pa janmen fatige,\nPou nou kapab al fè mal."
+    },
+    {
+      "song_number": 55,
+      "title": "Mwen t ap neye nan peche",
+      "lyrics": "Mwen t ap neye nan peche\nByen lwen lapè Bondye;\nNanm mwen ki te plen peche\nT'ap plonje san rete.\nJezi ki t ape veye m\nLè li tande rèl mwen\nLi vini touswit ede m,\nLi sove mwen.\n\nKè:\nJezi sove m ! Jezi sove m !\nLè mwen te san sekou, Jezi sove m !\nJezi sove m ! Jezi sove m !\nLè mwen te san sekou, Jezi sove m !\n\n2.\nWi, tout kè m mwen vle ba li,\nPou m toujou avèk li,\nPou mwen viv nan prezans li,\nPou m chante louwanj li.\nLanmou li si bon, si gran!\nLi merite tout vi m,\nPou mwen sèvi li toutan\nMap bay tout vi m.\n\n3.\nMoun ki nan peche chèche l,\nJezi vle sove ou;\nPou l pote, avèk lanmou\nTout fado ki twò lou.\nL a sove ou nan tanpèt,\nL a kache ou toujou,\nFòtifye ou nan dizèt,\nL a sove ou."
+    },
+    {
+      "song_number": 56,
+      "title": "A la yon zanmi se Jezi",
+      "lyrics": "1.\nA la yon zanmi se Jezi !\nTout peche nou se chaj li.\nA la yon byenfè pou pote\nPenn ba li nan lapriyè!\nKonbyen fwa lapè nou pèdi,\nKonbyen chagren nou sibi;\nPouki ? Paske nou pa pote\nTout ba li nan lapriyè.\n\n2.\nSi gen tantasyon ak touman,\nOu traka nenpòt kouman,\nNou pa pou janm dekouraje:\nJezi la nan lapriyè\nKilès zanmi ki si fidèl,\nKi fè nanm bliye doulè l ?\nJezi konnen sa feblès ye:\nJwenn ak li nan lapriyè.\n\n3.\nNou santi n fèb ? Nou pa kapab ?\nKilès flo n ape pase ?\nSovè a di li responsab:\nJwenn ak li nan lapriyè.\nSi zanmi ou yo bliye ou,\nDi Kris sa, l ap tande ou.\nL ape tann ou bra li louvri.\nJezi vle ba ou lavi."
+    },
+    {
+      "song_number": 57,
+      "title": "Lè zeprèv vini nou mande pouki",
+      "lyrics": "1.\nLè zeprèv vini nou mande pouki\nNou bezwen soufri kè atriste\nPoutan lèzòt yo ki antoure nou\nApe rejwi yo menm nan peche.\n\nKè:\nPi devan n a wè Jezi nan glwa Li\nPi devan n ape konprann pouki\nBon kouraj, frè mwen,\nFè kè ou kontan,\nPaske yon jou n a konpran n pouki.\n\n2.\nSouvan nou mande\nPouki nou bezwen\nPase nan wout sa a pou n swiv Jezi\nPandan lèzòt yo ap viv byen alèz\nAnn bat pou chèche nanm ki pèdi.\n\n3.\nRete fidèl jiska lamò, frè mwen\nSenyè nou, Jezi egzòte nou.\nNou va kite tout traka nou pase\nLè nou antre nan syèl la yon jou.\n\n4.\nYon jou n ap la ak Jezi Sovè nou\nNan bèl kay nou lè Li va vini.\nAnlè n ap kontre byenneme nou yo,\nLè sa a n ape byen konprann pouki."
+    },
+    {
+      "song_number": 58,
+      "title": "Jezu se nan prezans ou nanm mwen pran plezi",
+      "lyrics": "1.\nJezi se nan prezans ou nanm mwen pran plezi.\nOu konsole m nan gran tristès.\nOu se jwa m lajounen, e chan mwen lannwit.\nOu ban m espwa, se yon richès.\n\n2.\nBon Bèje, kote ou gade mouton ou\nPou ba yo patiraj lanmou?\nPoukisa mwen kriye nan santye lanmò\nOu rete nan dezè a san ou?\n\n3.\nTanpri pa kite m drive isit san ou\nAp kriye nan dezè pou pen.\nDetrès mwen ta yon lajwa pou lènmi ou\nE yo ta rejwi nan penn mwen.\n\n4.\nLè l gade genyen dimil zanj k ap rejwi,\nE anpil ap tann pawòl li.\nLè l pale tout letènite anvayi\nAvèk louwanj pou Jezikri.\n\n5.\nBon Bèje, mwen tande epi m ap swiv ou\nM ap mache ak ou pa lafwa.\nKenbe m e defann mwen, mwen toujou pou ou\nE nan ou m ap toujou an jwa."
+    },
+    {
+      "song_number": 59,
+      "title": "Pran lavi m, Senyè Jezi",
+      "lyrics": "1.\nPran lavi m, Senyè Jezi,\nMwen vle konsakre l ba ou.\nPran chak è e pran chak jou,\nTout tan mwen vle louwe ou. (2 fwa)\n\n2.\nPran men mwen yo, Jezikri,\nE sèvi ak yo, tanpri.\nPran pye mwen yo tou, Senyè,\nPou kouri pou ou tout è. (2 fwa)\n\n3.\nPran vwa mwen, e kite mwen\nChante pou ou, ki Wa mwen.\nPran lèv mwen yo, ranpli yo\nAk mo ki soti anwo. (2 fwa)\n\n4.\nPran lò mwen ak lajan m tou,\nTou sa m genyen se pou ou.\nPran lespri m ak tout fòs mwen,\nSèvi ak yo jouk lafen. (2 fwa)\n\n5.\nPran volonte pa m Senyè;\nSa ou vle, se sa m a fè.\nPran kè mwen, li pou ou tou,\nLi va sèvi lakay ou. (2 fwa)\n\n6.\nPran lanmou mwen, Senyè mwen,\nFè l pou ou yon bagay sen.\nPran mwen menm, m vle viv toujou\nAk tout fòs sèlman pou ou. (2 fwa)"
+    },
+    {
+      "song_number": 60,
+      "title": "Jezi, Ou ki renmen mwen",
+      "lyrics": "Jezi, Ou ki renmen mwen,\nKite mwen ale jwenn Ou;\nTout lòt azil kapab ven,\nLè lanmò menase nou.\nKache mwen, o Sovè mwen,\nPandan tout loraj lavi.\nResevwa mwen a lafen\nNan lapè ki pap fini.\n\n2.\nOu se sèl refij mwen gen,\nNanm mwen pa gen lòt espwa\nTanpri, pa bandone mwen,\nSovè m, lè tout bagay nwa.\nMwen vle konfye m nan ou sèl\nMwen pa gen lòt sekou;\nSèvi pou mwen kou yon zèl\nM a va byen lè m avèk Ou.\n\n3.\nMwen pa bezwen lòt bagay\nPase Ou, bon Jezikri.\nSe ou menm ki te konn bay\nLasante e menm lavi.\nMwen menm, mwen pa vo anyen,\nMwen genyen anpil peche,\nSe Ou sèl ki vrèman sen,\nOu se gras e verite.\n\n4.\nGenyen anpil gras nan ou\nPi gran pase peche nou.\nGras ou se yon bagay dou,\nKite li travay an nou.\nJezi, Ou se sous lavi,\nBan m lespri Ou san mezi;\nJayi nan mwen kou yon pwi;\nSe lavi ki p ap fini."
+    },
+    {
+      "song_number": 61,
+      "title": "Kòman m ta fè bliye gras Bondye",
+      "lyrics": "Kòman m ta fè bliye gras Bondye:\nKòman m ta fè bliye gras Bondye\nSa k ta pran m pou m ta bliye gras\nBondye\nLè mwen malad, se Li ki geri mwen\nLè m gem pwoblèm, Li ban mwen\nsolisyon\nLè m p ap travay, se Li ki ban m manje\nEngra pou m ta engra pou m ta bliye gras Bondye (bis)\n\n1.\nZanmi te jete m Jezi te ranmase m\nMwen te nan la bou Li lave m Li sove m\nMwen te egare Li chache m Li sove m o\nMwen pa gen rezon, pou m ta bliye gras Bondye\n\n2.\nMwen te nan peche Li mouri Li sove m\nMwen te minote se Li ki libere m\nMwen te kondane, Li ban mwen libète o\nKouman ou ta vle, pou m bliye gras Bondye\n\n3.\nM te abondane, sosyete te jete m\nAnba chenn peche, tout moun te meprize m\nJezi te leve m Li mete mwen sou moun o\nMwen pa gen rezon, pou m ta bliye gras Bondye\n\n4.\nMwen te òfelen, Li ban mwen yon fanmi\nMwen te nan mizè, Li fè mwen viv ere\nMwen te iletre, Li ban mwen konesans o\nFè m fè sa mwen vle, m p ap ka bliye gras Bondye\n\n5.\nAnba gras Bondye, dyab la pa ka manyen m\nAnba gras Bondye, mwen jwenn sekirite\nAnba gras Bondye, m jwenn lavi etènel\nFò m ta egare, pou m ta bliye gras Bondye."
+    },
+    {
+      "song_number": 62,
+      "title": "Men mwen, Men mwen",
+      "lyrics": "Men mwen, Men mwen\nM vin ofri ou lavi mwen\nLavi mwen papa\nResevwa mwen\nResevwa mwen Nan non Jezi Kounya\nMen mwen, Men mwen\nM vin ofri ou lavi mwen\nLavi mwen Papa\nResevwa mwen\nResevwa mwen\nNan non Jezi Kounya\nSentespri Vini Kounye a\nPosede mwen\nMontre m kijan poum fèw plezi\nPoum sèvi ou\n\nKè:\nM sispann viv pou mwen\nKounya map viv pou ou\nM sispann viv pou mwen\nKounya map viv pou ou\nM sispann viv pou mwen\nKounya map viv pou ou\nM sispann viv pou mwen\nKounya map viv pou ou\nMen mwen, Men mwen\nM vin ofri ou lavi mwen\nLavi mwen papa\nResevwa mwen\nResevwa mwen\nNan non Jezi\nKounya\nSentespri Vini Kounye a\nPosede mwen\nMontre m kijan poum fèw plezi\nPoum sèvi ou\n\nKè:\nM sispann viv pou mwen\nKounya map viv pou ou\nM sispann viv pou mwen\nKounya map viv pou ou\nM sispann viv pou mwen\nKounya map viv pou ou\nM sispann viv pou mwen\nKounya map viv pou ou\n\nPon:\nTout sa mwen ye mwen remèt ou tout\nTout sam genyen mwen remèt ou tout\nSenyè, Senyè\nTout sa mwen ye mwen remèt ou tout\nTout sam genyen mwen remèt ou tout\nSenyè, Senyè\nM sispann viv pou mwen\nKounya m ap viv pou ou"
+    },
+    {
+      "song_number": 63,
+      "title": "Entends-tu ? Jésus t’appelle",
+      "lyrics": "1.\nEntends-tu ? Jésus t’appelle ;\nViens, ô pécheur ! il t’attend...\nÀ cette voix si fidèle\nTu résistas trop souvent.\n\nRefrain\nLaisse entrer le roi de gloire ;\nOuvre ton coeur à Jésus !\nLaisse entrer le roi de gloire,\nHâte-toi, ne tarde plus.\n\n2.\nPour le péché, pour le monde,\nTu trouves place en ton coeur...\nPoint pour le Sauveur du monde,\nRien pour l’homme de douleur !\n\n3.\nJésus frappe, il frappe encore ;\nOuvre à ton libérateur,\nEt pour toi luira l’aurore\nDu véritable bonheur.\n\nAujourd’hui, c’est jour de grâce ;\nNe compte pas sur demain.\nPendant que ton Sauveur passe,\nSaisis sa puissante main !"
+    },
+    {
+      "song_number": 64,
+      "title": "Pa kite mwen, O bon Sovè",
+      "lyrics": "1.\nPa kite mwen, O bon Sovè!\nKoute kriye mwen;\nKon ou okipe lèzòt yo,\nPa pase lwen mwen.\n\nKè:\nSovè, Sovè,\nKoute kriye mwen;\nKon ou okipe lèzòt yo,\nPa pase lwen mwen.\n\n2.\nDevan twòn ou ban m padon ou,\nBan m yon dous frechè;\nMen mwen koube nan prezans ou\nEde m pou mwen kwè.\n\n3.\nMwen konfye m sèl nan merit ou;\nM ta gade ou anfas;\nGeri kè mwen ki nan tristès,\nKenbe m nan lagras.\n\n4.\nOu se sous pou konsole mwen,\nMwen vle ret fidèl;\nMwen renmen ou pase tout moun\nSou tè e nan syèl."
+    },
+    {
+      "song_number": 65,
+      "title": "Kòm yon wiso",
+      "lyrics": "Kòm yon wiso\nKape koule nan yon jaden\nLwil sentespri koule koule\nAndedan mwen\nMete laviw andedan mw\nTanpri kenbe rasin mw fre\nPou chale ki nan lemond pa\nsèche nanm mw\n\nO sentespri koule koule\nandedan mw\nMete laviw andedan mw\nTanpri kenbe rasin mw fre\nPou chale ki nan lemond pa\nsèche nanm mw\n\nLòt fason:\nLwil Sentespri Koule Koule\nLwil Sentespri Koule Koule\nnan lavi mwen (Bis)\nLwil Sentespri ranpli kè mwen\ntanpri kenbe rasin mwen fre\nPou chalè ki nan lemond pa\ncheche nanm mwen."
+    },
+    {
+      "song_number": 66,
+      "title": "Mache nan dife ya",
+      "lyrics": "Mache nan dife ya\nDe men nou anlè\nNan mitan pwoblèm yo,\nDe men nou anlè\nEnmi m nan dèyè do nou\nSoti pou devore nou\nO non de Jezi nap mache\nDe men nou anlè.\n\n2.\nM mache nan dife ya\nDe men mwen anlè\nNan mitan eprèv yo,\nDe men mwen anlè\nEnmi m nan dèyè do mwen\nSoti pou devore mwen\nO non de Jezi map mache\nDe men mwen anlè"
+    },
+    {
+      "song_number": 67,
+      "title": "Si Jodi a m vivan de gras ak ou",
+      "lyrics": "Si jodi a m vivan se gras a ou\nSan ou Senyè mwen pa anyen\nSi jodi a m vivan se gras a ou\nSan ou Senyè mwen pa anyen\n\n2.\nM'ap leve men m anlè\nPou m adore w\nMet ajenou nan pye w\nPou m pwostène m\nKite vwa mwen rive\nDevan twòn ou\nVin etabli wayòm ou\nKite vwa mwen rive\nDevan twòn ou\nVin etabli wayòm ou"
+    },
+    {
+      "song_number": 68,
+      "title": "Jezi ou merite louange, Nan montay yo, nan vale yo,",
+      "lyrics": "Jezi ou merite louange, (bis)\nNan montay yo, nan vale yo,\nJezi ou merite louange.\n\n​El Shaddai ou merite louange, (bis)\nNan montay yo, nan vale yo,\nEl Shaddai ou merite louange.\n\n​Dye de pè ou merite louange, (bis)\nNan montay yo, nan vale yo,\nJezi ou merite louange."
+    },
+    {
+      "song_number": 69,
+      "title": "Senyè m bezwen w, oh mwen bezwen w",
+      "lyrics": "1.\nSenyè men mwen m konfese\nLa nan pye w repo mwen ye\nSi w pa la m p'ap ka kanpe\nOu se Bondye k'ap dirije m\n\nKè:\nSenyè m bezwen w, oh mwen bezwen w\nChak moman mwen bezwen w\nDefansè mwen, sèl jistis mwen\nSenyè ala m bezwen w\n\n2.\nKot peche m gwo gras ou pi plis\nMwen jwenn favè nan prezans ou\nKote ou ye, se libète\nSentete w, se Kris mwen"
+    },
+    {
+      "song_number": 70,
+      "title": "Sim pa ta louwe konnenm ta engra",
+      "lyrics": "1.\nSim pa ta louwe e e e e e\nKonnenm ta engra a a a a a\nLè mwen sonje e e e e e\nKote Jezi te pranm an an an an anm,\nFòm ta koubi dom, dom, dom byen ba\nPoum fè louwanj li."
+    },
+    {
+      "song_number": 71,
+      "title": "Emmanuel mwen renmen ou",
+      "lyrics": "Emmanuel mwen renmen ou\nEmmanuel mwen loue ou\nEmmanuel mwen egzalte ou\nOu pran tout viktwa sou lanmò\nEmmanuel mwen renmen ou\nEmmanuel mwen loue ou\nEmmanuel mwen egzalte ou\nOu pran tout viktwa sou lanmò (bis)\n\nKè:\nSi ou mande poukisa map chante\nPoukisa map loue\nKite′m eksplike\nJezu de Nazareth resusite\nLi leve, Alelouya\nKè:\nAlelouya\nAlelouya\nAlelouya\nAlelouya\nAlelouya\nAlelouya\nLi leve, Alelouya"
+    },
+    {
+      "song_number": 72,
+      "title": "Pa gen lòt tankou w",
+      "lyrics": "Pa gen lòt tankou w\nPa gen lòt k’ap touche kè m tankou ou\nmenmsi m ta pase tout letènite ap cherche\npa gen lòt tankou."
+    },
+    {
+      "song_number": 73,
+      "title": "C'est si bon de louer Son nom",
+      "lyrics": "C'est si bon de louer Son nom\nDe chanter des louanges\nGloire à Son saint nom\nDe proclamer Sa fidélité\nChaque jour, infiniment\n\nLa, la, la, la, la, la…"
+    },
+    {
+      "song_number": 74,
+      "title": "Lafwa m nan Bondye bay lavi m yon lòt koulè",
+      "lyrics": "Lafwa m nan Bondye bay lavi m yon lòt koulè (x fwa)\n\nLafwa m nan Bondye fè m travèse pwoblèm yo san m pa plenyen.\nLafwa m nan Bondye bay lavi m yon lòt koulè (x fwa)"
+    },
+    {
+      "song_number": 75,
+      "title": "Adan te vann mwen, Jezi te jwenn mwen",
+      "lyrics": "Adan te vann mwen, Jezi te jwenn mwen\nLi pran lanmò mwen, li ban mwen lavi (bis)\nPeche te vann mwen, Jezi te jwenn mwen\nLi pran lanmò mwen, li ban mwen lavi (bis)\nAlelouya, si se pat amou sa m' tap peri\nJezi a bon, li bon vre\nJezi a bon, li bon tout bon vre"
+    },
+    {
+      "song_number": 76,
+      "title": "M’abandone m nan men w",
+      "lyrics": "M'abandone m' Nan men w'\nM'renonse ak tèt mwen\nM'abandone m' Nan men w'\nFè mwen jan ou vle\nKè:\nJezi m'renonse ak tout sa m'te vle\nKe volonte pa w' pase\nJezi m'renonse ak tout sa m'te vle\nFè mwen Jan ou vle\nViv Jan w vle se sa kèm desire\nViv Jan w vle totalman Bondye\nTotalman, Fe mwen Jan ou vle"
+    },
+    {
+      "song_number": 77,
+      "title": "M p ap adore lòt dye",
+      "lyrics": "M p ap adore yon lòt Dye\nNi lòt bagay ke ou (bis)\nM p ap adore yon lòt Dye\nNi lòt bagay (bis)\nM p ap adore yon lòt Dye\nNi lòt bagay ke ou."
+    },
+    {
+      "song_number": 78,
+      "title": "WI, MWEN KWE",
+      "lyrics": "Segne, mwen kwè Ou se Bondye.\nWi, mwen kwè Ou ap reye.\nMwen kwè Ou te mouri.\nE mwen kwè Ou resisite. (x fwa)\n\nKè:\nWi, mwen kwè Ou se Met Lavi a.\nWi, mwen kwè Ou se Prens Lapè.\nWi, mwen kwè Ou genyen tout pouvwa\nE mwen kwè Ou ap reye. (X fwa)"
+    },
+    {
+      "song_number": 79,
+      "title": "M Santi M Bezwen W, Senyè",
+      "lyrics": "M santi m bezwen w, Senyè,\nMache pi prè avèk mwen.\nM santi m bezwen w, Senyè,\nFè m rive jiskobou.\n\nAprè m fin fè wout sa a,\nPa kite m fè l anven.\nPran men mwen, Senyè,\nEde m gen laviktwa."
+    },
+    {
+      "song_number": 80,
+      "title": "Mwen pa pè anyen mwen gen Kris nan bak mwen",
+      "lyrics": "Mwen pa pè anyen\nMwen gen kris nan bak mwen\nMwen pa pè anyen djab la  paka fèm anyen (x fwa)\n\nM pa pè anyen (bis)\nDjab la pa ka fè m anyen (x fwa)\n\nM pa pè anyen (bis)\nJezi la m pa pè anyen (x fwa)"
+    },
+    {
+      "song_number": 81,
+      "title": "Jezi, mwen te pwomèt ou",
+      "lyrics": "Lè zeprèv vini nou mande pouki\nNou bezwen soufri ak kè trispwomèt ou\nPou m swiv ou jouk lafen;\nRete tou pre mwen toutan,\nMèt mwen e zanmi mwen.\nMwen pa pè sa k ap rive m,\nLè ou rete tou pre m;\nMwen pa p pèdi nan wout la,\nLè ou mache avè m.\n\n2.\nM santi lemonn twò pre mwen;\nJezi rete pi pre.\nGen de bagay ki tante m;\nPou mennen m nan peche.\nlenmi m yo, yo toujou la,\nYo anndan kè mwen tou;\nMen Jezi, ou ka sove m,\nRete pi pre toujou.\n\n3.\nKite m tande ou pale\nByen klèman, pou m kapab\nKonnen se vwa w ki pale,\nMalgre tout vwa peche.\nPale pou ban m plis konfyans,\nPou m fè tou sa ou vle.\nPale, e fè m koute ou\nSe ou ki gadyen mwen.\n\n4.\nO Jezi, ou te pwomèt\nTout moun yo k ap swiv ou,\nKote w a ye nan Syèl la,\nSe la yo va ye tou.\nE Jezi, mwen te pwomèt\nPou m swiv ou toutan,\nO ban mwen gras ou anpil,\nMèt mwen e zanmi mwen.\n\n5.\nKite m wè tout tras ou yo,\nPou m mete pye ladan.\nTout espwa mwen pou swiv ou\nSe nan fòs ou sèlman.\nO gide mwen, e rele m,\nSoutni m jouk sa fini;\nEpi pran mwen nan Syèl la,\nMèt mwen e Zanmi mwen."
+    },
+    {
+      "song_number": 82,
+      "title": "Mwen te twouve m yon jou nan yon wout difisil",
+      "lyrics": "1.\nMwen te twouve m yon jou nan yon wout difisil\nMwen t ap mande ki kote mwen prale\nMwen tande yon vwa dous\nK ap rele m vin jwenn li\nDepi lè sa mwen konnen m asire.\n\nKè:\nPou m antre Kanaran nan bèl vil selès la\nFò m aksepte soufri avek lafwa\nNan dezè a m konnen fòk genyen dlo nan je\nM ap lite pou m Kapab wè Sovè a.\n\n2.\nSi gen grangou, lapèn ak mizè tèt chaje\nM ap leve je m gade bon Sovè a\nMwen deside m tout bon fòk mwen rive laba\nKote mèt mwen pra l ban m vrè rekonpans.\n\n3.\nSa gen lontan depi m ap soufri sou wout la\nMalgre traka mwen kwè m ava rive\nMwen tande vwa Jezi\nK ap di mwen pran kouraj\nLè m a rive m a bliye tout mizè.\n\n4.\nNan dezè a m konnen fòk gen dezolasyon\nFòk gen traka, tristès ak tet chaje\nMen malgre tou, m konnen\nM ap wè vil Kanaran\nKote zanj yo ak Kris pral di m bravo.\n\n5.\nZanmi mwen si nou vle pou n wè vil kanaran\nFò n bay Jezi vre direksyon lavi nou\nPa pè pa krent men m si\nWout la paret fè nwa\nGenyen yon jou tout bagay va fini."
+    },
+    {
+      "song_number": 83,
+      "title": "Lè mwen te chèche Bondye",
+      "lyrics": "1.\nLè mwen te chèche Bondye,\nMwen menm pechè pèdi,\nPou mande l padon peche m\nNan non Sovè Jezi,\nLi koute tout kri kè mwen,\nTouswit li fè m kontan;\nPaske Jezi pran fado m\nE li te ban m yon chan.\n\nKè:\nWi Jezi te pran fado m\nMwen pa t kapab pote l,\nWi Jezi te pran fado m\nLi peye dèt peche m.\nTout krent mwen yo te sòti,\nLi te fè kè m kontan;\nPaske Jezi pran fado m\nE li te ban m yon chan.\n\n2.\nPafwa chemen an glise,\nGen pa ki difisil,\nPafwa mwen fèb, mwen bouke,\nEprèv yo pa fasil;\nMen lè m mete m ajenou,\n“O Senyè, jouk ki tan…?”\nLè sa a Jezi pran fado m,\nToujou li ban m yon chan.\n\n3.\nYon jou tristès te kraze m,\nM te pèdi tout espwa.\nChaj, doulè ak touman mwen\nTe sanble twòp, mil fwa.\nLè sa a yon vwa vin pale m,\n“Ou pou mwen sètènman.”\nLè sa a Jezi pran fado m,\nE li te ban m yon chan.\n4\nM a met tout konfyans mwen nan Li,\nLi konnen tout chemen.\nLi va gide m ak je li\nNan pelerinaj mwen.\nE m a pale nan Syèl la\nPou tout syèk ak tout tan\nKòman Jezi pran fado m\nE plen kè m ak yon chan."
+    },
+    {
+      "song_number": 84,
+      "title": "Senyè m tande vwa w ki pale",
+      "lyrics": "Senyè m tande\nvwa w ki pale\nPou m travèse gwo danje\nSe ou k rele\nm nan travay sa\nMap swiv tras ou\nmen mwen\nKite gras ou,\nfouye kè mwen\n\nSe pou je w fikse sou mwen\nLame zanj yo\nkanpe ave m\nManto w kouvri\npitit ou\nLè m fin travay\nlè m fin soufri\nwa resevwa m lakay ou a"
+    },
+    {
+      "song_number": 85,
+      "title": "Oh Letènèl mwen konte sou Ou",
+      "lyrics": "Letènèl mwen konte sou Ou\nOu menm sèl lè w pale pèson pa ka opoze\nO Bon Papa mwen fikse je m sou Ou\nMwen konnen Ou pap abandone m\n\nKè:\nPale pou mwen Seyè pale pou mwen\nAji pou mwen Seyè aji pou mwen\nKanpe pou mwen Seyè kanpe pou mwen\nOh! Oh!\nOu se tout sa m genyen!"
+    },
+    {
+      "song_number": 86,
+      "title": "Senyè Jezi Mwen renmen-w",
+      "lyrics": "Senyè Jezi Mwen renmen-w,\nMwen bow lavi'm Yon lot fwa\ndebarase Mwen\nvin rampli Mwen\n\nsèvi avèk mwen fè sa ou vle\nmete lespri ou nan Mwen\nReyalize proje-m yo\nSelman Pou glwa ou Segnè Jezi\n\nTout volonte mwen\ntout sam genyen\nkouraj Mwen AK tout fòs mwen\nyo dwe fini Lakay ou\nsèlman Pou glwa ou\nSegnè Jezi"
+    },
+    {
+      "song_number": 87,
+      "title": "Jezi ou merite Tout Glwa",
+      "lyrics": "Glwa, Honneur, Louwange\nPou tout tan\nJezu ou mérité tout glwa\n\nAlelouya, beni soit L′Eternel\nJezi ou mérité tout glwa\n\nPou tout tan m’ap  louwe\nPou tout tan m’adore\nPou tan m’ap louwe\nPou tout tan m’ap sevi'l\n\nGlwa bondye\nPou tout tan m’ap louwe\nAdoration bondye\nPou tout tan m’adore\nGlwa Bondye\nPou tout tan m’ap louwe\nChapoba pou bondye\nPou tout tan m’ap sevi′l\n\nPou tout tan m’ap louwe\nPou tout tan m’adore\nPou tan m'ap louwe\nPou tout tan m'ap sevi'l\nJezu ou mérité tout glwa"
+    },
+    {
+      "song_number": 88,
+      "title": "Mwen vle sanble Ou Redanmtè beni",
+      "lyrics": "1.\nMwen vle sanble Ou\nRedanmtè beni\nSe sa dezi ak lapriyè m\nTout trezò tè sa a pa interese m\nSi sèlman mwen k ap sanble Senyè m.\n\nKè:\nMwen vle sanble Ou, mwen vle sanble Ou\nRedanmtè beni konplètman sen\nVin nan dousè Ou, reponn priyè mwen\nEnprime pòtre Ou nan kè mwen.\n\n2.\nMwen vle sanble Ou, plen ak konpasyon\nPlen lanmou, plen padon, plen tandrès,\nSekouri malere avèk fèb yo,\nE ede mizerab nan detrès.\n\n3.\nMwen vle sanble Ou nan imilite\nSen, inosan, san tach, e san blam\nDousman sipòtan epi san repwòch\nPrèt pou soufri pou lòt yo sove."
+    },
+    {
+      "song_number": 89,
+      "title": "TANDE KRI MWEN YO",
+      "lyrics": "1.\nTande Kri mwen yo\nSenyè tande Lè m kriye\nNan doulè mwen ye a\nM ap rele nan pye ou.\n\nKè:\nE lè kè m kase tout bon vre\nKondwi m sou wòch la\nKote m pa ka rive\nKi pi wo pase mwen.\n\n2.\nSe ou ki pwoteje m\nSe ou ki defans mwen\nKache mwen byen wo\nPou ènmi m yo pa wè m\n\n3.\nOu se boukliye m\nOu se epe Lespri\nLè peche kanpe la\nBan m fòs pou m reziste."
+    },
+    {
+      "song_number": 90,
+      "title": "Si Kris pat avè-m kòman m ta ye",
+      "lyrics": "1.\nSi Kris pat avè m kòman m ta ye\nLè zeprèv yo menase vi mwen\nAvèk amou L ki antoure mwen\nMet nan kè mouin yon vrè chan pou Li.\n\nKè:\nKris gen  sipriz pou ou frè mwen\nKris gen sipriz pou ou zanmi mwen\nSi ou lèse L dirije  la vi ou\nGras Li va yon sipriz pou ou.\n\n2.\nSi dlo nan zye m ta koule souvan\nSi angwas yo ta vegle zye mwen\nSi enmi m yo ta ban mwen yon defi\nDelivrans mwen se nan gras ou.\n\n3.\nSenyè ede m, fè mwen rive,\nLòt bò mòn nan, se la m vle  ale\nKote ki gen la pè, e  la jwa\nSe la m va poze  nanm mwen."
+    },
+    {
+      "song_number": 91,
+      "title": "Onore pwisans non Jezi",
+      "lyrics": "1.\nOnore pwisans non Jezi,\nTout anj dwe fas atè.\nPote vini kouwòn pi sen\nE kouwone li Senyè.\nPote vini kouwòn pi sen\nE kouwone li Senyè.\n\n2.\nPèp chwazi nan ras Izrayèl,\nNou menm Bondye rachte\nBa li glwa, li ki ban nou Syèl\nE kouwone li Senyè.\nBa li glwa, li ki ban nou Syèl\nE kouwone li Senyè.\n\n3.\nSe pou tout moun nan chak nasyon\nKi rete sou latè,\nBa li lonè kòm pi gan Chèf\nE kouwone li Senyè.\nBa li lonè kòm pi gan Chèf\nE kouwone li Senyè.\n\n4.\nAn nou ini nou ak zanj yo\nK ap adore nan syèl,\nN a chante yon kantik nouvo\nE kouwone li Senyè.\nN a chante yon kantik nouvo\nE kouwone li Senyè.\n\nKè:\nGlwa pou Bondye\nAdorasyon pou Bondye\nChapo ba pou Bondye\nLi merite louranj (bis)\n\n, v      ,    .. .    ,     . ,"
+    },
+    {
+      "song_number": 92,
+      "title": "Mwen gen yon bon zanmi",
+      "lyrics": "Mwen gen yon bon zanmi\nNon li se Jezi-Kri\nDepi lontan l'ap chèche fè zanmi avè m\nSe yon zanmi fidèl\nLi p'ap abandone m\nNan moman difisil ou mèt konte sou li"
+    },
+    {
+      "song_number": 93,
+      "title": "Prezans ou pi chè pase lò _ L'Ombre du Réveil #81",
+      "lyrics": "Refrain Kè:\nPrezans ou pi chè pase lò\nPrezans ou pi dous pase myèl\nTout moun ki goute li konn sa\nAla ou bon Senyè Jezi!\n\n1.\nSe pou non ou beni\nOu menm Bondye trè wo\nSe pou tout sa k nan nou beni ou\nSe ou ki padone tout inikite n yo\nE ki geri tout maladi n yo\n\n2.\nNon ou se Emanyèl\nKi se Bondye ak nou\nNou tout reyini pou laglwa ou\nNou vle pou w touche nou\npandan n ap chache ou\nManifeste prezans ou Senyè.\n\n3.\nLè n atriste Lespri ou\nSe jemi n ap jemi\nTout zo nan kò nou yo ap griye\nBenediksyon pa nou,\nse kouri pou peche\nPou n kapab toujou nan prezans ou."
+    },
+    {
+      "song_number": 94,
+      "title": "Yon doub pòsyon lespri jewova",
+      "lyrics": "Yon doub pòsyon lespri jewova m'ap mande w pou m ka kontinye lit la jiskobou , Jewova m desede pou m genyen batay la tanpri fè mwen kado yon doub pòsyon Lespri."
+    },
+    {
+      "song_number": 95,
+      "title": "Sa se yon profesi ki gen pou rive",
+      "lyrics": "Sa se yon profesi ki gen pou rive Bondye pap bay manti si L pran tan ou mèt tann paske L pwal akonpli sevre wi."
+    },
+    {
+      "song_number": 96,
+      "title": "Kadosh, Kadosh, Kadosh, Kadosh",
+      "lyrics": "Kadosh,kadosh,kadosh,kadosh,kadosh (×2) \nAnyo Bondye a ki chita  sou twòn li, li menm sèl ki merite tout glwa."
+    },
+    {
+      "song_number": 97,
+      "title": "Pagen lòt kote pou m ale",
+      "lyrics": "Pagen lòt kote pou m ale paske lanmou l gentan gate m nanm mwen repoze kon bebe nan bèso prezans ou."
+    },
+    {
+      "song_number": 98,
+      "title": "Dife pannkòt la desann sou mwen",
+      "lyrics": "Dife pannkòt la desann sou mwen Li boule nan mwen yon flanm dife ki pa ka etèn nan boukan dife djab pa ka manyen m."
+    },
+    {
+      "song_number": 99,
+      "title": "Senyè jezi Mwen renmenw mwen baw lavim",
+      "lyrics": "Senyè Jezi Mwen renmen w mwen ba w lavi m yon lòt fwa debarase mwen e ranpli Mwen. Sèvi avèk mwen fè m sa ou vle mete Lespri ou nan mwen reyalize pwojè w yo sèlman pou glwa ou Senyè Jezi."
+    },
+    {
+      "song_number": 100,
+      "title": "M ape mache sèl ak Jezi _ 93 CEK",
+      "lyrics": "M ape mache sèl ak Jezi\nNan yon kominyon san fen\nLemonn pa kapab fè m plezi\nMwen pou Kris e Kris pou mwen.\n\nKè:\nMwen te wè li, mwen konnen li!\nLi fè mwen mache avè l;\nE li fè m kado prezans li,\nSe yon kado etènèl.\nKi gran glwa, wè bèl prezans li,\nKi gran jwa, wè l fasafas!\nMwen ba li lavi m pou toutan,\nLi te sove m nan lagras.\n\n2\nSou montay la mwen te wè li;\nKris, Konsolatè, Zanmi;\nLaglwa vizyon sa a va rete\nJouk tan lavi mwen fini.\n\n3\nNan tout doulè ak feblès mwen,\nMalgre kè m te fin kraze,\nToujou mwen santi prezans li,\nLi te wete m nan peche.\n\n4\nNan tenèb la, nan lonbraj la\nAk Sovè a mwen fè wout;\nE leson l ap ansenye mwen\nFè m vle swiv li kout ke kout."
+    },
+    {
+      "song_number": 101,
+      "title": "M'adore Bondye",
+      "lyrics": "1. \nAdore Bondye, eee (3 fwa) Li merite glwa (2 fwa, 2 liy)\n\nTout zanj nan syèl yo Chante non Li Tout zanj nan syèl yo, ooo!\n\nKè:\nTout zanj nan syèl yo Chante non Li \nLi merite glwa! (Bis)\n\n2. \nLi ban nou de pye Se pou n adore L Li ban nou de je Se pou n adore L Li ban nou de men Se pou n adore L!"
+    },
+    {
+      "song_number": 102,
+      "title": "Senyè mwen vin adore w",
+      "lyrics": "Senyè mwen vin n adore w, avèk tout sa ki pa bon nan mwen, mwen vini prezante m devan twòn ou. Pran mwen Senyè pran lavi m transfòme mwen nan jan ke ou vle, mwen vini prezante m devan twòn ou. (bis)"
+    },
+    {
+      "song_number": 103,
+      "title": "Mwen va adore tankou yo",
+      "lyrics": "1.\nMwen pa konnen ki Chan \nKretyen yo pral chante\nKi aksan ki akò \nzanj yo pral fredone\nMen m konnen lè m mele \nVwa Pam nan kantik yo \nMa va adore tankou yo\n\nKè:\nMwen va adore tankou yo\nMwen va adore tankou yo\nMwen konnen lè m mele vwa m\nPam nan kantik yo\nMa va adore tankou yo\n\n2.\nMwen paka esplike\nJan pale syèl la ye \nMen m konnen lè m rive \nMwen pap yon etranje \nAk yon souri Jezi va di\nmwen byen vini\nPòt syèl la va louvri Pou mwen"
+    },
+    {
+      "song_number": 104,
+      "title": "Sentespri Bondye desann sou nou nan moman sa",
+      "lyrics": "Sentespri Bondye desann sou nou nan moman sa \nSentespri Bondye a touche nou nan moman sa \nLi isit la pou li sanktifye n, Li isit la pou li pirifye n \nLi isit la pou li beni n Sentespri Bondye la nan moman sa \n\n\nChanje lavi n chanje lavi n \nPran kè n nanm nou ak lespri nou \nAvèk lanmou w gen pou nou \nChanje lavi n Sentespri chanje lavi n"
+    },
+    {
+      "song_number": 105,
+      "title": "Anyen p'ap fè m negosye",
+      "lyrics": "Anyen p'ap fè m negosye (bis)\nJire kay Bondye m'ap rete\nLakay Bondye se la m'ap rete"
+    },
+    {
+      "song_number": 106,
+      "title": "Ann loure non Bondye nou",
+      "lyrics": "Ann loure non Bondye nou, a chak è a chak moman, se meyè fason pou n montre kijan nou apresye l!"
+    },
+    {
+      "song_number": 107,
+      "title": "Mennen mwen kote Ou vle",
+      "lyrics": "Mennen mwen kote Ou vle\nMenm lè mwen pa vle\nWa fèm jan Ou vle\nMenm lè mwen pa vle\nWa mennen mwen\nWa fè mwen jan Ou vle"
+    },
+    {
+      "song_number": 108,
+      "title": "Fidelite ou pap janm fini",
+      "lyrics": "Fidelite ou pap janm fini (bis)\nLe maten lè’m leve\nLe swa avan'm kouche\nM'konprann pouki\nFidelite ou pap fini"
+    },
+    {
+      "song_number": 109,
+      "title": "Mèsi paske W nan sal la",
+      "lyrics": "Mèsi paske W nan sal la, W'ap geri jan Ou vle, W'ap chase demon yo e W'ap poze men W sou nou. Oooooooooooh"
+    },
+    {
+      "song_number": 110,
+      "title": "Mon corps, mon cœur, mon âme _ 137 CEF",
+      "lyrics": "1\nMon corps, mon coeur, mon âme\nNe m'appartiennent plus;\nTon amour les réclames;\nIls sont à toi, Jésus!\n\n[Refrain]\nReçois mon sacrifice,\nIl est sur mon autel!\nEsprit, Esprit, descends!\nJ'attends le feu du ciel.\n\n2\nEn toi je me confie,\nJe m'abandonne à Toi;\nTon sang me purifie\nEt ta grâce est ma Loi.\n\n3\nConsacre mon offrande,\nMets ton sceau sur mon coeur!\nLe sceau que je demande\nC'est ton Esprit, Seigneur."
+    },
+    {
+      "song_number": 111,
+      "title": "Ou soti lwen avem Jezi",
+      "lyrics": "1.\nKote m teye\nMwen pat ka sipòte\nWayòm peche\nnan mwen k tap gouvène\nMwen tand on vwa\byen lwen ki tap rele\nPou m te reponn Fòs\nMwen pat ekziste\nLwen lwen Bondye\nLwen lwen Limyè (2x 2 liy)\n\nRefren\nOu soti lwen avèm Jezi\nGen de bagay ou fè pou mwen\nMwen m pa konnen yo\nMèsi mèsi Jezi\nOu soti lwen avèm Jezi\nGen konba ou mennen pou mwen\nMwen pa konnen yo\n\nMèsi mèsi Jezi (4 fwa)\n\n2.\nLi kite twon li\nAk lame zanj yo\nLi site non Mwen Chèn yo kase\nWayòm li vini\nAk tout pouvwa li\nLi rachte nanm Mwen Mwen libere (bis)\n\nRefren\nOu soti lwen avèm Jezi\nGen de bagay ou fè pou mwen\nMwen m pa konnen yo\nMèsi mèsi Jezi\nOu soti lwen avèm Papa\nGen konba ou mennen pou mwen\nMwen pa konnen yo\n\nMèsi mèsi Jezi (4 fwa)\nMèsi mèsi Papa\nMèsi mèsi Yahweh\nMèsi mèsi Jezi\n\nAhhh ooooo\nAhhh ooooo"
+    },
+    {
+      "song_number": 112,
+      "title": "Mizerikòd ou pap fini",
+      "lyrics": "Mizerikòd ou pap fini\nKonpasyon Bondye pap fini\nLi renouvle chak maten\nChak maten (bis)"
+    },
+    {
+      "song_number": 113,
+      "title": "Sere m pi pre ou, tou pre kè ou _ 61 CEK",
+      "lyrics": "1\nSere m pi pre ou, tou pre kè ou\nOu se trezò mwen, ou se Sovè m tou.\nKenbe m, o kenbe m, Bondye damou.\nFè m jwenn yon kote pou m kache nan ou. (2 fwa)\n\n2\nSere m pi pre ou; m pa gen anyen,\nOkenn bèl ofrann pou Jezi wa mwen;\nSèlman yon kè ki te plen peche.\nMen mwen, Jezi, san ou koule pou mwen. (2 fwa)\n\n3\nSere m pi pre ou, Senyè Jezi.\nSe pa pou monn sa a kè mwen gen dezi.\nMwen lage peche ak tout lògèy.\nBan m sèlman Jezi Senyè m krisifye. (2 fwa)\n\n4\nSere m pi pre ou, pandan vi sa a,\nJouk tan m a la avèk ou nan laglwa,\nPou mwen rete toujou avèk ou,\nPi pre ou Sovè m, pi pre ou toujou. (2 fwa)"
+    }
+  ]
+}
