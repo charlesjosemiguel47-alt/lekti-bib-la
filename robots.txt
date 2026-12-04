@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://charlesjosemiguel47-alt.github.io/lekti-bib-la/sitemap.xml
