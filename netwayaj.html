@@ -233,6 +233,10 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
 </div>
 <section id="booksPage" class="bottomPage hidden">
  <div class="panel"><div class="sectionHead"><span>📖</span><div><h2>Konnen liv bib la</h2><p>66 liv Bib la, depi Jenèz rive Malachi, epi Nouvo Testaman an.</p></div></div>
+ <div id="bookAudioPlayer" class="bibleAudioPlayer" aria-live="polite" style="display:block">
+  <strong id="bookAudioTitle">Repwodiktè odyo liv Bib la</strong>
+  <audio id="bookAudioElement" controls controlsList="nodownload" preload="none"></audio>
+ </div>
  <div class="bookGroup"><button class="accordion" aria-expanded="false" data-open="oldBooks">📜 Ansyen Testaman <span>39 liv　＋</span></button><div id="oldBooks" class="bookList hidden"></div></div>
  <div class="bookGroup"><button class="accordion" aria-expanded="false" data-open="newBooks">✝️ Nouvo Testaman <span>27 liv　＋</span></button><div id="newBooks" class="bookList hidden"></div></div>
  <div class="bookGroup"><button class="accordion" aria-expanded="false" data-open="bible66Exercise"><span>📝 Egzèsis pou konnen 66 liv Bib la</span><span>＋</span></button><div id="bible66Exercise" class="bookList hidden">
@@ -689,6 +693,41 @@ bibleReadingsObserver.observe(document.getElementById('readings'),{childList:tru
 // Premye refresh la te fèt anvan obsèvatè a te aktive; rann lekti yo ankò pou bouton odyo yo parèt depi premye ouvèti a, menm offline.
 refresh();
 
+
+// Repwodiktè apa pou seksyon «Konnen liv Bib la». Li gen pwòp odyo,
+// pwòp lis chapit ak pwòp kontwòl pa li; li pa itilize repwodiktè lekti jounen an.
+const bookAudioElement=document.getElementById('bookAudioElement');
+const bookAudioPanel=document.getElementById('bookAudioPlayer');
+const bookAudioHeading=document.getElementById('bookAudioTitle');
+let bookAudioQueue=[],bookAudioPosition=0,bookAudioObjectUrl=null,bookAudioGeneration=0;
+async function playBookQueue(queue,title){
+ const valid=queue.filter(item=>item&&item.url);
+ if(!valid.length){alert('Pa gen fichye odyo ki disponib pou liv sa a.');return;}
+ bookAudioGeneration++;bookAudioElement.pause();
+ bookAudioQueue=valid;bookAudioPosition=0;bookAudioPanel.classList.add('visible');
+ bookAudioHeading.textContent=title+' — '+valid.length+' chapit';
+ await loadBookAudioTrack();
+}
+async function loadBookAudioTrack(){
+ const item=bookAudioQueue[bookAudioPosition];if(!item)return;
+ const generation=bookAudioGeneration;
+ bookAudioHeading.textContent=item.label+' ('+(bookAudioPosition+1)+'/'+bookAudioQueue.length+')';
+ if(bookAudioObjectUrl){URL.revokeObjectURL(bookAudioObjectUrl);bookAudioObjectUrl=null;}
+ const remoteUrl=absoluteBibleAudioUrl(item.url);
+ try{
+  let source=remoteUrl;
+  if('caches' in window){const saved=await (await bibleAudioCache()).match(remoteUrl);if(generation!==bookAudioGeneration)return;if(saved){bookAudioObjectUrl=URL.createObjectURL(await saved.blob());source=bookAudioObjectUrl;}}
+  if(generation!==bookAudioGeneration)return;
+  bookAudioElement.src=source;
+  const result=bookAudioElement.play();
+  if(result&&result.catch)result.catch(()=>{if(generation===bookAudioGeneration)bookAudioHeading.textContent='Peze bouton jwe a pou kòmanse: '+item.label;});
+ }catch(err){if(generation!==bookAudioGeneration)return;bookAudioHeading.textContent='Odyo a poko disponib san entènèt: '+item.label;bookAudioElement.src=remoteUrl;}
+}
+bookAudioElement.addEventListener('ended',()=>{
+ if(bookAudioPosition+1<bookAudioQueue.length)bookAudioPosition++;else bookAudioPosition=0;
+ loadBookAudioTrack();
+});
+
 function addBookAudioButtons(){
  [['oldBooks',oldBooks],['newBooks',newBooks]].forEach(([id,items])=>{
   const rows=document.getElementById(id).querySelectorAll('.bookRow');
@@ -700,7 +739,7 @@ function addBookAudioButtons(){
    button.addEventListener('click',()=>{
     const count=bibleAudioMeta[bookIndex][1];
     const queue=Array.from({length:count},(_,i)=>({url:bibleAudioUrl(bookIndex,i+1),label:book[0]+' '+(i+1)}));
-    playBibleQueue(queue,book[0]);
+    playBookQueue(queue,book[0]);
    });
    row.append(button);
   });
@@ -996,10 +1035,10 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  const displaySongNumber=s=>Number(s?.song_number)||'';
  const songLabel=s=>'<span class="songChip">'+esc(s?.category||'Adorasyon ak Louwanj')+'</span>'+(s?.projector_included?'<span class="songChip">Nan Pwojektè</span>':'');
  function updateAdminPendingBadge(){const el=$('adminPendingBadge');if(el){const n=submissions.filter(x=>x.status==='pending').length;el.textContent=String(n);el.style.display=n?'inline-flex':'none'}}
- function adminUI(isAdmin){const tools=$('songAdminTools');if(tools)tools.classList.toggle('hidden',!isAdmin);const login=$('songAdminLogin');if(login)login.classList.add('hidden');const logout=$('songAdminLogout');if(logout)logout.classList.add('hidden');const badge=$('adminPendingBadge');if(badge){const n=submissions.filter(x=>x.status==='pending').length;badge.textContent=String(n);badge.style.display=isAdmin&&n?'inline-flex':'none'}const open=$('openAdminToolsBtn');if(open)open.classList.toggle('hidden',!isAdmin);const content=$('adminProtectedContent');if(content)content.style.display=isAdmin?'block':'none';if(!isAdmin)closeAdminModal();renderProjectorAdmin();renderPending()}
+ function adminUI(isAdmin){const submitForm=$('songSubmitForm');const submitPanel=submitForm?.closest('.panel');if(submitPanel){submitPanel.classList.toggle('hidden',!!isAdmin);submitPanel.setAttribute('aria-hidden',String(!!isAdmin));}const tools=$('songAdminTools');if(tools)tools.classList.toggle('hidden',!isAdmin);const login=$('songAdminLogin');if(login)login.classList.add('hidden');const logout=$('songAdminLogout');if(logout)logout.classList.add('hidden');const badge=$('adminPendingBadge');if(badge){const n=submissions.filter(x=>x.status==='pending').length;badge.textContent=String(n);badge.style.display=isAdmin&&n?'inline-flex':'none'}const open=$('openAdminToolsBtn');if(open)open.classList.toggle('hidden',!isAdmin);const content=$('adminProtectedContent');if(content)content.style.display=isAdmin?'block':'none';if(!isAdmin)closeAdminModal();renderProjectorAdmin();renderPending()}
  async function loadUser(){token=window.gidGetAccessToken?.()||null;if(!token){user=null;return false}try{const u=await api('/auth/v1/user');if((u.email||'').toLowerCase()!==cfg.admin){user=null;return false}user=u;return true}catch(_){user=null;return false}}
  function duplicateMatches(title,lyrics){const q=norm(title+' '+lyrics);return songs.map(s=>({s,score:Math.max(overlap(title,s.title),overlap(lyrics,s.lyrics),overlap(q,norm(s.title+' '+s.lyrics)))})).filter(x=>x.score>=0.72).sort((a,b)=>b.score-a.score).slice(0,5)}
- function renderSongs(){const box=$('songSearchResults'),count=$('songSearchCount');if(!box||!count)return;const q=norm($('songSearch')?.value||'');let list=songs.filter(s=>view!=='projector'||s.projector_included);if(q)list=list.filter(s=>norm([s.song_number,s.title,s.lyrics,s.category].join(' ')).includes(q));count.textContent=list.length+' chante'+(list.length>1?'':'');box.innerHTML=list.length?list.map(s=>`<details class="songCard"><summary class="songTitleToggle">${esc('#'+displaySongNumber(s)+' — '+s.title)}</summary><div class="songMeta">${songLabel(s)}</div><div class="songLyrics">${esc(s.lyrics)}</div><div class="songAdminActions"><button type="button" class="songAction secondary" data-song-correct="${esc(displaySongNumber(s))}">Pwopoze koreksyon</button>${!s.projector_included?`<button type="button" class="songAction secondary" data-request-existing-projector="${esc(s.id)}">Mande mete nan Pwojektè</button>`:''}${user?`<button type="button" class="songAction secondary" data-admin-edit="${esc(s.id)}">Modifye</button><button type="button" class="songAction danger" data-admin-delete-song="${esc(s.id)}">Efase</button>`:''}</div></details>`).join(''):'<p class="small">Pa jwenn chante ki koresponn ak rechèch la.</p>';}
+ function renderSongs(){const box=$('songSearchResults'),count=$('songSearchCount');if(!box||!count)return;const generalAdmin=(window.gidGetUser?.()?.email||'').toLowerCase()===cfg.admin;const q=norm($('songSearch')?.value||'');let list=songs.filter(s=>view!=='projector'||s.projector_included);if(q)list=list.filter(s=>norm([s.song_number,s.title,s.lyrics,s.category].join(' ')).includes(q));count.textContent=list.length+' chante'+(list.length>1?'':'');box.innerHTML=list.length?list.map(s=>`<details class="songCard"><summary class="songTitleToggle">${esc('#'+displaySongNumber(s)+' — '+s.title)}</summary><div class="songMeta">${songLabel(s)}</div><div class="songLyrics">${esc(s.lyrics)}</div><div class="songAdminActions">${user?`<button type="button" class="songAction secondary" data-admin-edit="${esc(s.id)}">Modifye</button><button type="button" class="songAction danger" data-admin-delete-song="${esc(s.id)}">Efase</button>`:(!generalAdmin?`<button type="button" class="songAction secondary" data-song-correct="${esc(displaySongNumber(s))}">Pwopoze koreksyon</button>${!s.projector_included?`<button type="button" class="songAction secondary" data-request-existing-projector="${esc(s.id)}">Mande mete nan Pwojektè</button>`:''}`:'')}</div></details>`).join(''):'<p class="small">Pa jwenn chante ki koresponn ak rechèch la.</p>';}
  function renderProjectorSongRequests(){try{renderProjectorSongRequestsLocal()}catch(e){console.warn('Lis demann Pwojektè a pa kapab parèt:',e)}}
  async function loadSongs(){const count=$('songSearchCount');let cached=[];try{cached=JSON.parse(localStorage.getItem(songCacheKey)||'[]');if(!Array.isArray(cached))cached=[]}catch(_){cached=[]}if(cached.length){songs=cached;renderSongs();renderProjectorSongRequests();renderProjectorAdmin();if(count)count.textContent=songs.length+' chante • kopi offline pare'}else if(count){count.textContent='Chajman bibliyotèk la…'}
   const offlineStatus=$('songOfflineStatus');if(offlineStatus)offlineStatus.textContent=navigator.onLine?'Konekte ak entènèt • bibliyotèk la ap senkronize.':'San entènèt • n ap montre dènye kopi chante ki te sove sou aparèy sa a.';
@@ -1238,4 +1277,40 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  renderPage(pageFromLocation(),false);
 })();
 </script>
+<script>
+/* Yon sèl medya ka jwe alafwa nan aplikasyon an. */
+(()=>{
+ if(window.__gidSingleMediaController)return;
+ window.__gidSingleMediaController=true;
+ document.addEventListener('play',event=>{
+  const current=event.target;
+  if(!(current instanceof HTMLMediaElement))return;
+  document.querySelectorAll('audio,video').forEach(media=>{
+   if(media!==current && !media.paused){
+    try{media.pause()}catch(error){console.warn('Pa kapab kanpe lòt medya a:',error)}
+   }
+  });
+ },true);
+})();
+</script>
+<script>
+/* Kache fòm pwopozisyon piblik la lè kont administratè a konekte. */
+(()=>{
+ const ADMIN_EMAIL='charlesjosemiguel47@gmail.com';
+ const form=document.getElementById('songSubmitForm');
+ const adminStatus=document.getElementById('songAdminStatus');
+ function updateAdminPresentation(){
+  const email=String(window.gidGetUser?.()?.email||'').trim().toLowerCase();
+  const isAdmin=email===ADMIN_EMAIL;
+  const panel=form?.closest('.panel');
+  if(panel){panel.classList.toggle('hidden',isAdmin);panel.setAttribute('aria-hidden',String(isAdmin));}
+  if(adminStatus && isAdmin && !document.getElementById('openAdminToolsBtn')?.classList.contains('hidden')){
+   adminStatus.textContent='Kont administratè a konekte. Zouti administratè yo disponib.';
+  }
+ }
+ updateAdminPresentation();
+ window.addEventListener('gid-auth-changed',updateAdminPresentation);
+})();
+</script>
+
 </body></html>
