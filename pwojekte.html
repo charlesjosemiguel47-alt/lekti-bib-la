@@ -836,7 +836,31 @@ async function isPodcastSaved(t){try{return !!(await (await podcastCache()).matc
 async function updateOfflineSummary(){let saved=0;for(const t of podcastTracks)if(await isPodcastSaved(t))saved++;$p('offlineSummary').textContent=saved+' sou '+podcastTracks.length+' odyo konsève pou koute san entènèt.';return saved}
 async function savePodcast(i,quiet=false){const t=podcastTracks[i],url=podcastUrl(t),btn=trackList.querySelector('[data-download-index="'+i+'"]');if(btn){btn.disabled=true;btn.textContent='…'}try{const cache=await podcastCache();if(await cache.match(url)){if(btn){btn.textContent='✓';btn.classList.add('done')}if(!quiet)$p('podcastDownloadStatus').textContent='Odyo sa a te deja konsève.';return true;}if(navigator.storage&&navigator.storage.persist){try{await navigator.storage.persist()}catch(e){}}
 const response=await fetch(url,{method:'GET',credentials:'same-origin'});if(!response.ok)throw new Error('HTTP '+response.status+' pou '+t.title);await cache.put(url,response.clone());if(btn){btn.textContent='✓';btn.classList.add('done')}if(!quiet)$p('podcastDownloadStatus').textContent='✓ '+t.title+' konsève. Ou kapab koute li san entènèt.';await updateOfflineSummary();return true;}catch(err){console.error('Offline podcast save failed:',t.title,err);if(btn){btn.textContent='↻';btn.disabled=false}if(!quiet)$p('podcastDownloadStatus').textContent='Telechajman echwe pou “'+t.title+'”: '+(err.message||'Erè rezo oswa espas depo').toString();return false;}finally{if(btn&&btn.textContent==='…')btn.disabled=false}}
-function renderTrackList(){trackList.innerHTML='';podcastTracks.forEach((t,i)=>{const row=document.createElement('div');row.className='trackRow';const b=document.createElement('button');b.className='trackItem'+(i===currentTrack?' active':'');b.type='button';b.innerHTML='<span class="trackNum"></span><span><strong></strong><small class="offlineLabel">Odyo • Kreyòl</small></span>';b.querySelector(".trackNum").textContent=String(i+1).padStart(2,"0");b.querySelector('strong').textContent=t.title;b.addEventListener('click',()=>loadTrack(i,true));const d=document.createElement('button');d.className='trackDownload';d.type='button';d.dataset.downloadIndex=String(i);d.setAttribute('aria-label','Telechaje '+t.title);d.textContent='⬇';d.addEventListener('click',()=>savePodcast(i));row.append(b,d);trackList.append(row);isPodcastSaved(t).then(ok=>{if(ok){d.textContent='✓';d.classList.add('done');b.querySelector('small').textContent='✓ Konsève • Koute san entènèt'}})});$p('playlistCount').textContent=podcastTracks.length+' odyo'}
+function renderTrackList(){
+ const list=$p('trackList'),count=$p('playlistCount');
+ if(!list)return;
+ const fragment=document.createDocumentFragment();
+ let shown=0;
+ (Array.isArray(podcastTracks)?podcastTracks:[]).forEach((t,i)=>{
+  try{
+   if(!t||typeof t!=='object'||typeof t.title!=='string'||!t.title.trim()||typeof t.src!=='string'||!t.src.trim())return;
+   const row=document.createElement('div');row.className='trackRow';
+   const b=document.createElement('button');b.className='trackItem'+(i===currentTrack?' active':'');b.type='button';
+   b.innerHTML='<span class="trackNum"></span><span><strong></strong><small class="offlineLabel">Odyo • Kreyòl</small></span>';
+   b.querySelector('.trackNum').textContent=String(i+1).padStart(2,'0');
+   b.querySelector('strong').textContent=t.title;
+   b.addEventListener('click',()=>loadTrack(i,true));
+   const d=document.createElement('button');d.className='trackDownload';d.type='button';d.dataset.downloadIndex=String(i);
+   d.setAttribute('aria-label','Telechaje '+t.title);d.textContent='⬇';
+   d.addEventListener('click',()=>savePodcast(i));
+   row.append(b,d);fragment.append(row);shown++;
+   isPodcastSaved(t).then(ok=>{if(ok&&d.isConnected){d.textContent='✓';d.classList.add('done');b.querySelector('small').textContent='✓ Konsève • Koute san entènèt'}}).catch(()=>{});
+  }catch(err){console.warn('Yon odyo pa t kapab antre nan lis la:',i,err)}
+ });
+ list.replaceChildren(fragment);
+ if(count)count.textContent=shown+' odyo';
+ if(shown===0)list.textContent='Pa gen odyo ki disponib kounye a. Eseye rafrechi paj la.';
+}
 function loadTrack(i,autoplay=false){if(!podcastTracks.length)return;currentTrack=(i+podcastTracks.length)%podcastTracks.length;const resolvedUrl=podcastUrl(podcastTracks[currentTrack]);const source=$p('podcastAudioSource');source.src=resolvedUrl;audio.src=resolvedUrl;audio.load();$p('currentTrackTitle').textContent=podcastTracks[currentTrack].title;$p('trackCounter').textContent=(currentTrack+1)+' / '+podcastTracks.length;$p('audioStatus').textContent='Ap prepare odyo a…';renderTrackList();if(autoplay)audio.play().then(()=>$p('audioStatus').textContent='Ap jwe kounye a.').catch(err=>{$p('audioStatus').textContent='Odyo a pa kapab kòmanse. Verifye koneksyon an oswa si li deja konsève.';console.error('Podcast playback error:',err)})}
 $p('downloadAllPodcasts').addEventListener('click',async()=>{if(bulkDownloadRunning)return;bulkDownloadRunning=true;const button=$p('downloadAllPodcasts');button.disabled=true;let done=0,failed=0;for(let i=0;i<podcastTracks.length;i++){if(await isPodcastSaved(podcastTracks[i])){done++;}else if(await savePodcast(i,true)){done++;}else{failed++;}$p('podcastDownloadProgressFill').style.width=Math.round((i+1)/podcastTracks.length*100)+'%';$p('podcastDownloadStatus').textContent='Pwogrè: '+(i+1)+' / '+podcastTracks.length+' • Konsève: '+done+' • Echèk: '+failed;}button.disabled=false;button.textContent=failed?'↻ Eseye ankò ('+failed+')':'✓ Tout odyo yo konsève';bulkDownloadRunning=false;await updateOfflineSummary();});
 function nextTrack(){if($p('shuffleMode').value==='on'&&podcastTracks.length>1){let n;do{n=Math.floor(Math.random()*podcastTracks.length)}while(n===currentTrack);loadTrack(n,true)}else if(currentTrack<podcastTracks.length-1)loadTrack(currentTrack+1,true);else if($p('playMode').value==='all')loadTrack(0,true);else if($p('playMode').value==='one'){audio.currentTime=0;audio.play()}else{$p('playTrack').textContent='▶'}}
@@ -1010,7 +1034,7 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
   }));
   data.avril[28]={...data.avril[28],readings:['Sòm 119','','']};
   data.oktob[26]={...data.oktob[26],readings:['Sòm 119','','']};
-  if(Array.isArray(map.podcast_catalog))podcastTracks=map.podcast_catalog;
+  if(Array.isArray(map.podcast_catalog)&&map.podcast_catalog.length&&map.podcast_catalog.every(t=>t&&typeof t.title==='string'&&typeof t.src==='string'))podcastTracks=map.podcast_catalog;
   try{fillDays()}catch(_){}
   try{renderTrackList();updateOfflineSummary()}catch(_){}
  }
