@@ -287,7 +287,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
  <section id="devotionPage" class="moreSubPage hidden"><div class="sectionHead"><span>🧒🏽</span><div><h2>Devosyon ti moun yo</h2><p>PWOGRAM DEVOSYON TIMOUN — Desanm 2026.</p></div></div><div class="programPrivateNotice">Pwogram devosyon timoun yo pwoteje; antre kòd aksè a pou wè non monitè yo.</div><button type="button" class="songAction" data-open-programmes="devotion">🔐 Ouvri pwogram prive yo</button></section>
  <section id="podcastPage" class="moreSubPage hidden">
   <div class="panel podcastPanel">
-   <div class="podcastHero"><div class="eyebrow">BIBLIYOTÈK ODYO</div><h2>🎧 KREYÒL PODCASTS</h2><p>Koute mesaj yo youn apre lòt, chwazi mòd melanj, vitès ak volim ou prefere.</p></div>
+   <div class="podcastHero"><div class="eyebrow">BIBLIYOTÈK ODYO</div><h2>🎧 Kreyòl Podcasts</h2><p>Koute mesaj yo youn apre lòt, chwazi mòd melanj, vitès ak volim ou prefere.</p></div>
    <div class="playerCard">
     <div class="nowPlaying"><div class="albumArt">♫</div><div class="trackMeta"><small>KOUNYE A AP JWE</small><strong id="currentTrackTitle">Chwazi yon odyo</strong><span id="trackCounter" class="small">0 / 0</span></div></div>
     <div class="seekRow"><span id="currentTime">0:00</span><input id="seekBar" type="range" min="0" max="1000" value="0"><span id="duration">0:00</span></div>
@@ -309,7 +309,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
  <a class="popupItem" href="./netwayaj.html" role="menuitem"><span>🧹</span><b>Netwayaj</b></a>
  <a class="popupItem" href="./devosyon.html" role="menuitem"><span>🧒🏽</span><b>Devosyon ti moun yo</b></a>
  </div>
-<nav class="bottomNav" aria-label="Navigasyon prensipal"><a class="navItem" href="./index.html"><span>⌂</span><small>Gid Lekti</small></a><a class="navItem" href="./liv-bib-la.html"><span>📖</span><small>Konnen liv bib la</small></a><a class="navItem" href="./podcasts.html"><span>🎧</span><small>KREYÒL PODCASTS</small></a><a class="navItem" href="./chan.html"><span>🎶</span><small>Chan</small></a><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>+</span></button></nav>
+<nav class="bottomNav" aria-label="Navigasyon prensipal"><a class="navItem" href="./index.html"><span>⌂</span><small>Gid Lekti</small></a><a class="navItem" href="./liv-bib-la.html"><span>📖</span><small>Konnen liv bib la</small></a><a class="navItem" href="./podcasts.html"><span>🎧</span><small>Kreyòl Podcasts</small></a><a class="navItem" href="./chan.html"><span>🎶</span><small>Chan</small></a><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>+</span></button></nav>
 <div id="adminModal" class="adminModal hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
  <div class="adminModalBackdrop" data-close-admin="1"></div>
  <div class="adminModalDialog">
@@ -811,7 +811,7 @@ function closeSectionPopup(){sectionPopup.classList.add('hidden');moreNavBtn.set
 function showPage(page){document.getElementById('gidHome').classList.toggle('hidden',page!=='home');document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));document.querySelectorAll('.navItem').forEach(x=>x.classList.toggle('active',x.dataset.page===page || (x.id==='moreNavBtn' && ['projectorPage','hostingPage','cleaningPage','devotionPage'].includes(page))));window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('.navItem[data-page]').forEach(btn=>btn.addEventListener('click',()=>{closeSectionPopup();location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"}[btn.dataset.page]||'./index.html'}));
 moreNavBtn.addEventListener('click',()=>{const opening=sectionPopup.classList.contains('hidden');sectionPopup.classList.toggle('hidden',!opening);moreNavBtn.setAttribute('aria-expanded',String(opening));});
-document.getElementById('openPodcastBtn').addEventListener('click',()=>{location.href='./podcasts.html'});
+document.getElementById('openPodcastBtn')?.addEventListener('click',()=>{location.href='./podcasts.html'});
 const adminModal=document.getElementById('adminModal');
 function openAdminModal(){if(!user)return;adminModal.classList.remove('hidden');if(user)refreshAdmin()}
 function closeAdminModal(){adminModal.classList.add('hidden')}
@@ -1145,23 +1145,97 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
 
 <script>
 (()=>{
- const page="hostingPage";
- const routes={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./akeyi.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"};
- const home=document.getElementById('gidHome');
- if(home) home.classList.toggle('hidden',page!=='home');
- document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page && !(page==='cleaningPage'||page==='devotionPage'||page==='podcastPage') || (['cleaningPage','devotionPage','podcastPage'].includes(page) && el.id!=='morePage')));
- if(['cleaningPage','devotionPage','podcastPage'].includes(page)){
-   const more=document.getElementById('morePage'); if(more) more.classList.remove('hidden');
-   document.querySelectorAll('.moreSubPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));
+ const routes={
+  home:"./index.html",
+  booksPage:"./liv-bib-la.html",
+  projectorPage:"./pwojekte.html",
+  songsPage:"./chan.html",
+  hostingPage:"./akeyi.html",
+  cleaningPage:"./netwayaj.html",
+  devotionPage:"./devosyon.html",
+  podcastPage:"./podcasts.html"
+ };
+ const pageByFile=Object.fromEntries(Object.entries(routes).map(([key,path])=>[path.split("/").pop(),key]));
+ const titles={
+  home:"Gid Lekti Bib la",
+  booksPage:"Konnen liv Bib la",
+  projectorPage:"Sèvis Pwojektè",
+  songsPage:"Chan Adorasyon ak Louwanj",
+  hostingPage:"Akèy",
+  cleaningPage:"Netwayaj",
+  devotionPage:"Devosyon ti moun yo",
+  podcastPage:"Kreyòl Podcasts"
+ };
+ const descriptions={
+  home:"Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.",
+  booksPage:"Dekouvri 66 liv Bib la ak enfòmasyon sou chak liv.",
+  projectorPage:"Zouti ak resous pou sèvis pwojektè.",
+  songsPage:"Chèche chan, konsilte pawòl yo, epi prepare lis pou pwojektè.",
+  hostingPage:"Pwogram ak enfòmasyon pou sèvis akèy.",
+  cleaningPage:"Pwogram netwayaj kay Senyè a.",
+  devotionPage:"Pwogram devosyon pou timoun yo.",
+  podcastPage:"Koute mesaj ak ansèyman odyo yo."
+ };
+ function pageFromLocation(){
+  const file=location.pathname.split("/").pop();
+  return pageByFile[file] || "home";
  }
- document.querySelectorAll('.navItem').forEach(a=>a.classList.toggle('active',a.getAttribute('href')===routes[page] || (a.id==='moreNavBtn' && ['projectorPage','hostingPage','cleaningPage','devotionPage'].includes(page))));
- const titles={home:'Gid Lekti Bib la',booksPage:'Konnen liv Bib la',projectorPage:'Sèvis Pwojektè',songsPage:'Chan Adorasyon ak Louwanj',hostingPage:'Akèy',cleaningPage:'Netwayaj',devotionPage:'Devosyon ti moun yo',podcastPage:'Kreyòl Podcasts'};
- const descriptions={home:'Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.',booksPage:'Dekouvri 66 liv Bib la ak enfòmasyon sou chak liv.',projectorPage:'Zouti ak resous pou sèvis pwojektè.',songsPage:'Chèche chan, konsilte pawòl yo, epi prepare lis pou pwojektè.',hostingPage:'Pwogram ak enfòmasyon pou sèvis akèy.',cleaningPage:'Pwogram netwayaj kay Senyè a.',devotionPage:'Pwogram devosyon pou timoun yo.',podcastPage:'Koute mesaj ak ansèyman odyo yo.'};
- const heading=document.getElementById('pageHeading'),description=document.getElementById('pageDescription');if(heading)heading.textContent=titles[page];if(description)description.textContent=descriptions[page];
- document.title=titles[page]+' | Gid Lekti Bib la';
- const canonical=document.querySelector('link[rel="canonical"]');
- if(canonical) canonical.href=location.origin+location.pathname;
- const og=document.querySelector('meta[property="og:url"]'); if(og) og.content=location.origin+location.pathname;
+ function renderPage(page,scroll=true){
+  const home=document.getElementById("gidHome");
+  if(home)home.classList.toggle("hidden",page!=="home");
+  const nested=["cleaningPage","devotionPage","podcastPage"].includes(page);
+  document.querySelectorAll("main > .bottomPage").forEach(el=>{
+   el.classList.toggle("hidden",nested?el.id!=="morePage":el.id!==page);
+  });
+  if(nested){
+   const more=document.getElementById("morePage");
+   if(more)more.classList.remove("hidden");
+   document.querySelectorAll(".moreSubPage").forEach(el=>el.classList.toggle("hidden",el.id!==page));
+  }
+  document.querySelectorAll(".navItem").forEach(el=>{
+   const href=el.getAttribute("href");
+   const target=href?pageByFile[new URL(href,location.href).pathname.split("/").pop()]:null;
+   el.classList.toggle("active",target===page ||
+    (el.id==="moreNavBtn" && ["projectorPage","hostingPage","cleaningPage","devotionPage"].includes(page)));
+  });
+  const heading=document.getElementById("pageHeading");
+  const description=document.getElementById("pageDescription");
+  if(heading)heading.textContent=titles[page]||titles.home;
+  if(description)description.textContent=descriptions[page]||descriptions.home;
+  document.title=(titles[page]||titles.home)+" | Gid Lekti Bib la";
+  const canonical=document.querySelector('link[rel="canonical"]');
+  if(canonical)canonical.href=location.origin+location.pathname;
+  const og=document.querySelector('meta[property="og:url"]');
+  if(og)og.content=location.origin+location.pathname;
+  const popup=document.getElementById("sectionPopup");
+  const plus=document.getElementById("moreNavBtn");
+  if(popup)popup.classList.add("hidden");
+  if(plus)plus.setAttribute("aria-expanded","false");
+  if(scroll)window.scrollTo({top:0,behavior:"auto"});
+ }
+ function navigate(page){
+  const path=routes[page];
+  if(!path)return;
+  const next=new URL(path,location.href);
+  if(next.pathname!==location.pathname)history.pushState({page}, "", next.pathname);
+  renderPage(page,true);
+ }
+ // Chanje seksyon san rechaje dokiman an; konsa odyo ki deja ap jwe a pa koupe.
+ document.addEventListener("click",event=>{
+  const link=event.target.closest("a[href]");
+  if(!link || link.target==="_blank" || link.hasAttribute("download") ||
+     link.hasAttribute("data-no-spa"))return;
+  let url;
+  try{url=new URL(link.href,location.href)}catch(_){return}
+  if(url.origin!==location.origin)return;
+  const page=pageByFile[url.pathname.split("/").pop()];
+  if(!page)return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  navigate(page);
+ },true);
+ window.addEventListener("popstate",()=>renderPage(pageFromLocation(),true));
+ renderPage(pageFromLocation(),false);
 })();
 </script>
 </body></html>
