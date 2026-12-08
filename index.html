@@ -28,7 +28,7 @@ select,button{font:inherit}select{width:100%;padding:12px;border:1px solid #d6de
 .install{display:none;background:#fff7e6;border:1px solid #ecd8a8;border-radius:14px;padding:12px;margin-bottom:14px;font-size:12px;color:#684d16}.install button{float:right;background:var(--navy);color:white;border:0;border-radius:9px;padding:7px 10px;font-weight:700}
 
 .bottomNav{overflow-x:auto;grid-template-columns:repeat(6,minmax(76px,1fr));position:fixed;z-index:1000;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:8px 4px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #dce4ee;box-shadow:0 -5px 20px #142d4e14}
-.navItem{border:0;background:transparent;color:#65758a;padding:5px 1px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0}.navItem span{font-size:21px;line-height:24px}.navItem small{font-size:9px;font-weight:800;white-space:nowrap}.navItem.active{color:#123f70;background:#e8f0fa;border-radius:12px;box-shadow:inset 0 0 0 1px #cbdced}.navItem.active span{transform:translateY(-1px)}
+.navItem{text-decoration:none;border:0;background:transparent;color:#65758a;padding:5px 1px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0}.navItem span{font-size:21px;line-height:24px}.navItem small{font-size:9px;font-weight:800;white-space:nowrap}.navItem.active{color:#123f70;background:#e8f0fa;border-radius:12px;box-shadow:inset 0 0 0 1px #cbdced}.navItem.active span{transform:translateY(-1px)}
 .hidden{display:none!important}
 body{padding-bottom:76px}.wrap{padding-bottom:18px}.bottomPage{max-width:720px;margin:auto;padding:16px}.bottomPage .panel{margin-bottom:12px}
 .sectionHead{display:flex;align-items:center;gap:12px;margin-bottom:15px}.sectionHead>span{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#edf3fa;font-size:24px}.sectionHead h2{margin:0 0 3px;font-size:19px}.sectionHead p{margin:0;color:#64748b;font-size:12px;line-height:1.4}
@@ -41,10 +41,10 @@ body{padding-bottom:76px}.wrap{padding-bottom:18px}.bottomPage{max-width:720px;m
 
 
 .sectionPopup{position:fixed;z-index:1200;right:14px;bottom:calc(72px + env(safe-area-inset-bottom));width:min(290px,calc(100vw - 36px));background:#fff;border:1px solid #e1e6ee;border-radius:8px;padding:7px 0;box-shadow:0 8px 24px #152b4540;}
-.sectionPopup.hidden{display:none!important}.popupItem{width:100%;min-height:54px;border:0;background:#fff;color:#2872df;display:flex;align-items:center;gap:15px;text-align:left;padding:10px 17px;font:500 15px system-ui,-apple-system,sans-serif}.popupItem:active,.popupItem:focus-visible{background:#edf4ff;outline:none}.popupItem span{width:28px;flex:0 0 28px;text-align:center;font-size:22px}.popupItem b{font-weight:500}.moreNav span{font-size:22px!important;letter-spacing:1px}
+.sectionPopup.hidden{display:none!important}.popupItem{text-decoration:none;width:100%;min-height:54px;border:0;background:#fff;color:#2872df;display:flex;align-items:center;gap:15px;text-align:left;padding:10px 17px;font:500 15px system-ui,-apple-system,sans-serif}.popupItem:active,.popupItem:focus-visible{background:#edf4ff;outline:none}.popupItem span{width:28px;flex:0 0 28px;text-align:center;font-size:22px}.popupItem b{font-weight:500}.moreNav span{font-size:22px!important;letter-spacing:1px}
 
 
-.menuAction{display:flex;align-items:center;gap:10px;color:#173e68!important;font-size:14px;font-weight:800!important}.menuDivider{height:1px;background:#e9edf2;margin:4px 7px}.resetFooter{text-align:center;padding:4px 12px 28px}.resetFooter .reset{font-size:11px;padding:6px 9px;color:#8993a0;text-decoration:none;border:1px solid #e1e6ed;border-radius:20px;background:#fff}
+.menuAction{text-decoration:none;display:flex;align-items:center;gap:10px;color:#173e68!important;font-size:14px;font-weight:800!important}.menuDivider{height:1px;background:#e9edf2;margin:4px 7px}.resetFooter{text-align:center;padding:4px 12px 28px}.resetFooter .reset{font-size:11px;padding:6px 9px;color:#8993a0;text-decoration:none;border:1px solid #e1e6ed;border-radius:20px;background:#fff}
 .podcastPanel{overflow:hidden}.podcastHero{background:linear-gradient(135deg,#142d4e,#285b7e);color:#fff;border-radius:15px;padding:18px;margin-bottom:15px}.podcastHero h2{margin:5px 0;font-size:22px}.podcastHero p{margin:0;color:#dbe7f2;font-size:12px}.playerCard{border:1px solid #e0e7ef;border-radius:16px;padding:15px;background:#fbfcfe}.nowPlaying{display:flex;align-items:center;gap:12px;margin-bottom:12px}.albumArt{width:58px;height:58px;flex:0 0 58px;border-radius:14px;background:linear-gradient(145deg,#173e68,#c59a43);display:grid;place-items:center;font-size:27px;color:white}.trackMeta{min-width:0}.trackMeta small{display:block;color:#718096;font-size:10px;font-weight:800;letter-spacing:1px}.trackMeta strong{display:block;font-size:15px;overflow-wrap:anywhere}.seekRow{display:flex;align-items:center;gap:8px;font-size:11px;color:#66758a}.seekRow input{flex:1;min-width:0;accent-color:#173e68}.playerControls{display:flex;align-items:center;justify-content:center;gap:10px;margin:13px 0}.playerControls button{border:0;border-radius:50%;width:40px;height:40px;background:#eaf0f6;color:#173e68;font-size:17px;font-weight:800}.playerControls .playMain{width:52px;height:52px;background:#173e68;color:white;font-size:21px}.playerOptions{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.playerOptions label{font-size:10px}.playerOptions select{padding:9px;font-size:12px}.volumeRow{display:flex;align-items:center;gap:9px;margin-top:12px;color:#64748b}.volumeRow input{flex:1;accent-color:#173e68}.playlistHead{display:flex;justify-content:space-between;align-items:center;margin:17px 0 9px}.playlistHead h3{font-size:15px;margin:0}.playlistHead span{font-size:11px;color:#718096}.trackList{display:grid;gap:7px;max-height:420px;overflow:auto}.trackItem{display:flex;align-items:center;gap:10px;width:100%;border:1px solid #e5eaf0;border-radius:11px;background:#fff;padding:10px;text-align:left;color:#25364b}.trackItem.active{border-color:#173e68;background:#eef4fa}.trackNum{width:28px;height:28px;border-radius:8px;background:#eef2f7;display:grid;place-items:center;font-size:11px;font-weight:800;flex:0 0 28px}.trackItem strong{font-size:12px;font-weight:700;overflow-wrap:anywhere}.trackItem small{display:block;color:#8090a2;font-size:10px}
 
 
@@ -190,7 +190,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
 </div>
 <div id="authAccountBar"><span id="authAccountEmail"></span><button id="authLogout" type="button">Dekonekte</button></div>
 
-<header><div class="webpushrBellSlot"><div id="webpushr-subscription-button" data-show-subscriber-count="false" data-button-text="Abòne pou resevwa notifikasyon"></div></div><details class="headerMenu"><summary class="menuButton" aria-label="Plis opsyon">•••</summary><div class="menuPanel"><button id="openPodcastBtn" class="menuAction">🎧 <span>KREYÒL PODCASTS</span></button><div class="menuDivider"></div></div></details><div class="eyebrow">PWOGRAM LEKTI BIB La</div><h1>Gid Lekti Bib la</h1><p>Chwazi mwa ak jou • Louvri chapit yo nan YouVersion • Make pwogrè ou</p></header>
+<header><div class="webpushrBellSlot"><div id="webpushr-subscription-button" data-show-subscriber-count="false" data-button-text="Abòne pou resevwa notifikasyon"></div></div><details class="headerMenu"><summary class="menuButton" aria-label="Plis opsyon">•••</summary><div class="menuPanel"><a href="./podcasts.html" class="menuAction">🎧 <span>KREYÒL PODCASTS</span></a><div class="menuDivider"></div></div></details><div class="eyebrow">PWOGRAM LEKTI BIB La</div><h1>Gid Lekti Bib la</h1><p>Chwazi mwa ak jou • Louvri chapit yo nan YouVersion • Make pwogrè ou</p></header>
 <main class="wrap">
 <div id="gidHome">
 <div id="installBox" class="install">Enstale aplikasyon an sou telefòn ou pou ouvri li tankou yon aplikasyon.<button id="installBtn">Enstale</button><div style="clear:both"></div></div>
@@ -286,11 +286,11 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
 </main>
 <div class="resetFooter"><button id="resetBtn" class="reset">↻ Reyajiste tout pwogrè mwen</button></div>
 <div id="sectionPopup" class="sectionPopup hidden" role="menu" aria-label="Lòt seksyon">
- <button class="popupItem" data-open-section="hostingPage" role="menuitem"><span>🤝</span><b>Akèy</b></button>
- <button class="popupItem" data-open-section="cleaningPage" role="menuitem"><span>🧹</span><b>Netwayaj</b></button>
- <button class="popupItem" data-open-section="devotionPage" role="menuitem"><span>🧒🏽</span><b>Devosyon ti moun yo</b></button>
+ <a class="popupItem" href="./akeyi.html" role="menuitem"><span>🤝</span><b>Akèy</b></a>
+ <a class="popupItem" href="./netwayaj.html" role="menuitem"><span>🧹</span><b>Netwayaj</b></a>
+ <a class="popupItem" href="./devosyon.html" role="menuitem"><span>🧒🏽</span><b>Devosyon ti moun yo</b></a>
  </div>
-<nav class="bottomNav" aria-label="Navigasyon prensipal"><button class="navItem active" data-page="home"><span>⌂</span><small>Gid Lekti</small></button><button class="navItem" data-page="booksPage"><span>📖</span><small>Konnen liv bib la</small></button><button class="navItem" data-page="projectorPage"><span>📽️</span><small>Sèvis Pwojektè</small></button><button class="navItem" data-page="songsPage"><span>🎶</span><small>Chan</small></button><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>•••</span></button></nav>
+<nav class="bottomNav" aria-label="Navigasyon prensipal"><a class="navItem" href="./index.html"><span>⌂</span><small>Gid Lekti</small></a><a class="navItem" href="./liv-bib-la.html"><span>📖</span><small>Konnen liv bib la</small></a><a class="navItem" href="./pwojekte.html"><span>📽️</span><small>Sèvis Pwojektè</small></a><a class="navItem" href="./chan.html"><span>🎶</span><small>Chan</small></a><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>•••</span></button></nav>
 <div id="adminModal" class="adminModal hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
  <div class="adminModalBackdrop" data-close-admin="1"></div>
  <div class="adminModalDialog">
@@ -780,9 +780,9 @@ showAbbrev66Results();
 const sectionPopup=document.getElementById('sectionPopup'),moreNavBtn=document.getElementById('moreNavBtn');
 function closeSectionPopup(){sectionPopup.classList.add('hidden');moreNavBtn.setAttribute('aria-expanded','false')}
 function showPage(page){document.getElementById('gidHome').classList.toggle('hidden',page!=='home');document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));document.querySelectorAll('.navItem').forEach(x=>x.classList.toggle('active',x.dataset.page===page || (x.id==='moreNavBtn' && page==='hostingPage')));window.scrollTo({top:0,behavior:'smooth'})}
-document.querySelectorAll('.navItem[data-page]').forEach(btn=>btn.addEventListener('click',()=>{closeSectionPopup();showPage(btn.dataset.page)}));
+document.querySelectorAll('.navItem[data-page]').forEach(btn=>btn.addEventListener('click',()=>{closeSectionPopup();location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"}[btn.dataset.page]||'./index.html'}));
 moreNavBtn.addEventListener('click',()=>{const opening=sectionPopup.classList.contains('hidden');sectionPopup.classList.toggle('hidden',!opening);moreNavBtn.setAttribute('aria-expanded',String(opening));});
-document.getElementById('openPodcastBtn').addEventListener('click',()=>{showPage('morePage');document.querySelectorAll('.moreSubPage').forEach(el=>el.classList.toggle('hidden',el.id!=='podcastPage'));document.querySelector('.headerMenu').open=false;window.scrollTo({top:0,behavior:'smooth'});});
+document.getElementById('openPodcastBtn').addEventListener('click',()=>{location.href='./podcasts.html'});
 const adminModal=document.getElementById('adminModal');
 function openAdminModal(){if(!user)return;adminModal.classList.remove('hidden');if(user)refreshAdmin()}
 function closeAdminModal(){adminModal.classList.add('hidden')}
@@ -790,7 +790,7 @@ document.getElementById('openAdminToolsBtn').addEventListener('click',openAdminM
 document.getElementById('closeAdminModal').addEventListener('click',closeAdminModal);
 adminModal.addEventListener('click',e=>{if(e.target.dataset.closeAdmin==='1')closeAdminModal()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!adminModal.classList.contains('hidden'))closeAdminModal()});
-document.querySelectorAll('.popupItem').forEach(btn=>btn.addEventListener('click',()=>{const target=btn.dataset.openSection;if(target==='hostingPage'){showPage(target)}else{showPage('morePage');document.querySelectorAll('.moreSubPage').forEach(el=>el.classList.toggle('hidden',el.id!==target));}closeSectionPopup();}));
+document.querySelectorAll('.popupItem').forEach(btn=>btn.addEventListener('click',()=>{const target=btn.dataset.openSection;location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"}[target]||'./index.html'}));
 document.addEventListener('click',e=>{if(!sectionPopup.contains(e.target)&&!moreNavBtn.contains(e.target))closeSectionPopup()});
 
 
@@ -1087,6 +1087,26 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  function update(){const max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight),y=window.scrollY||document.documentElement.scrollTop,atTop=y<=12,atBottom=max-y<=18;topBtn.style.display=atBottom&&!atTop?'flex':'none';bottomBtn.style.display=atTop&&max>40?'flex':'none';controls.style.display=(topBtn.style.display==='flex'||bottomBtn.style.display==='flex')?'flex':'none'}
  if(topBtn)topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));if(bottomBtn)bottomBtn.addEventListener('click',()=>window.scrollTo({top:Math.max(document.body.scrollHeight,document.documentElement.scrollHeight),behavior:'smooth'}));
  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);window.addEventListener('load',update);setTimeout(update,250);setTimeout(update,1200);
+})();
+</script>
+
+<script>
+(()=>{
+ const page="home";
+ const routes={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./akeyi.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"};
+ const home=document.getElementById('gidHome');
+ if(home) home.classList.toggle('hidden',page!=='home');
+ document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page && !(page==='cleaningPage'||page==='devotionPage'||page==='podcastPage') || (['cleaningPage','devotionPage','podcastPage'].includes(page) && el.id!=='morePage')));
+ if(['cleaningPage','devotionPage','podcastPage'].includes(page)){
+   const more=document.getElementById('morePage'); if(more) more.classList.remove('hidden');
+   document.querySelectorAll('.moreSubPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));
+ }
+ document.querySelectorAll('.navItem').forEach(a=>a.classList.toggle('active',a.getAttribute('href')===routes[page] || (a.id==='moreNavBtn' && ['hostingPage','cleaningPage','devotionPage','podcastPage'].includes(page))));
+ const titles={home:'Gid Lekti Bib la',booksPage:'Konnen liv Bib la',projectorPage:'Sèvis Pwojektè',songsPage:'Chan Adorasyon ak Louwanj',hostingPage:'Akèy',cleaningPage:'Netwayaj',devotionPage:'Devosyon ti moun yo',podcastPage:'Kreyòl Podcasts'};
+ document.title=titles[page]+' | Gid Lekti Bib la';
+ const canonical=document.querySelector('link[rel="canonical"]');
+ if(canonical) canonical.href=location.origin+location.pathname;
+ const og=document.querySelector('meta[property="og:url"]'); if(og) og.content=location.origin+location.pathname;
 })();
 </script>
 </body></html>
