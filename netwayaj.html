@@ -208,7 +208,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
  </div>
 </div>
 
-<header><div class="webpushrBellSlot"><div id="webpushr-subscription-button" data-show-subscriber-count="false" data-button-text="Abòne pou resevwa notifikasyon"></div></div><details class="headerMenu"><summary class="menuButton" aria-label="Plis opsyon">•••</summary><div class="menuPanel"><a href="./podcasts.html" class="menuAction">🎧 <span>KREYÒL PODCASTS</span></a><div class="menuDivider"></div></div></details><div class="eyebrow">GID LEKTI BIB LA</div><h1 id="pageHeading">Netwayaj</h1><p id="pageDescription">Pwogram netwayaj kay Senyè a.</p></header>
+<header><div class="webpushrBellSlot"><div id="webpushr-subscription-button" data-show-subscriber-count="false" data-button-text="Abòne pou resevwa notifikasyon"></div></div><details class="headerMenu"><summary class="menuButton" aria-label="Plis opsyon">•••</summary><div class="menuPanel"></div></details><div class="eyebrow">GID LEKTI BIB LA</div><h1 id="pageHeading">Netwayaj</h1><p id="pageDescription">Pwogram netwayaj kay Senyè a.</p></header>
 <main class="wrap">
 <div id="gidHome">
 <div id="installBox" class="install">Enstale aplikasyon an sou telefòn ou pou ouvri li tankou yon aplikasyon.<button id="installBtn">Enstale</button><div style="clear:both"></div></div>
@@ -304,11 +304,12 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
 </main>
 <div class="resetFooter"><button id="resetBtn" class="reset">↻ Reyajiste tout pwogrè mwen</button></div>
 <div id="sectionPopup" class="sectionPopup hidden" role="menu" aria-label="Lòt seksyon">
+ <a class="popupItem" href="./pwojekte.html" role="menuitem"><span>📽️</span><b>Sèvis Pwojektè</b></a>
  <a class="popupItem" href="./akeyi.html" role="menuitem"><span>🤝</span><b>Akèy</b></a>
  <a class="popupItem" href="./netwayaj.html" role="menuitem"><span>🧹</span><b>Netwayaj</b></a>
  <a class="popupItem" href="./devosyon.html" role="menuitem"><span>🧒🏽</span><b>Devosyon ti moun yo</b></a>
  </div>
-<nav class="bottomNav" aria-label="Navigasyon prensipal"><a class="navItem" href="./index.html"><span>⌂</span><small>Gid Lekti</small></a><a class="navItem" href="./liv-bib-la.html"><span>📖</span><small>Konnen liv bib la</small></a><a class="navItem" href="./pwojekte.html"><span>📽️</span><small>Sèvis Pwojektè</small></a><a class="navItem" href="./chan.html"><span>🎶</span><small>Chan</small></a><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>+</span></button></nav>
+<nav class="bottomNav" aria-label="Navigasyon prensipal"><a class="navItem" href="./index.html"><span>⌂</span><small>Gid Lekti</small></a><a class="navItem" href="./liv-bib-la.html"><span>📖</span><small>Konnen liv bib la</small></a><a class="navItem" href="./podcasts.html"><span>🎧</span><small>KREYÒL PODCASTS</small></a><a class="navItem" href="./chan.html"><span>🎶</span><small>Chan</small></a><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>+</span></button></nav>
 <div id="adminModal" class="adminModal hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
  <div class="adminModalBackdrop" data-close-admin="1"></div>
  <div class="adminModalDialog">
@@ -807,7 +808,7 @@ showAbbrev66Results();
 
 const sectionPopup=document.getElementById('sectionPopup'),moreNavBtn=document.getElementById('moreNavBtn');
 function closeSectionPopup(){sectionPopup.classList.add('hidden');moreNavBtn.setAttribute('aria-expanded','false')}
-function showPage(page){document.getElementById('gidHome').classList.toggle('hidden',page!=='home');document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));document.querySelectorAll('.navItem').forEach(x=>x.classList.toggle('active',x.dataset.page===page || (x.id==='moreNavBtn' && page==='hostingPage')));window.scrollTo({top:0,behavior:'smooth'})}
+function showPage(page){document.getElementById('gidHome').classList.toggle('hidden',page!=='home');document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));document.querySelectorAll('.navItem').forEach(x=>x.classList.toggle('active',x.dataset.page===page || (x.id==='moreNavBtn' && ['projectorPage','hostingPage','cleaningPage','devotionPage'].includes(page))));window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('.navItem[data-page]').forEach(btn=>btn.addEventListener('click',()=>{closeSectionPopup();location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"}[btn.dataset.page]||'./index.html'}));
 moreNavBtn.addEventListener('click',()=>{const opening=sectionPopup.classList.contains('hidden');sectionPopup.classList.toggle('hidden',!opening);moreNavBtn.setAttribute('aria-expanded',String(opening));});
 document.getElementById('openPodcastBtn').addEventListener('click',()=>{location.href='./podcasts.html'});
@@ -1153,7 +1154,7 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
    const more=document.getElementById('morePage'); if(more) more.classList.remove('hidden');
    document.querySelectorAll('.moreSubPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));
  }
- document.querySelectorAll('.navItem').forEach(a=>a.classList.toggle('active',a.getAttribute('href')===routes[page] || (a.id==='moreNavBtn' && ['hostingPage','cleaningPage','devotionPage','podcastPage'].includes(page))));
+ document.querySelectorAll('.navItem').forEach(a=>a.classList.toggle('active',a.getAttribute('href')===routes[page] || (a.id==='moreNavBtn' && ['projectorPage','hostingPage','cleaningPage','devotionPage'].includes(page))));
  const titles={home:'Gid Lekti Bib la',booksPage:'Konnen liv Bib la',projectorPage:'Sèvis Pwojektè',songsPage:'Chan Adorasyon ak Louwanj',hostingPage:'Akèy',cleaningPage:'Netwayaj',devotionPage:'Devosyon ti moun yo',podcastPage:'Kreyòl Podcasts'};
  const descriptions={home:'Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.',booksPage:'Dekouvri 66 liv Bib la ak enfòmasyon sou chak liv.',projectorPage:'Zouti ak resous pou sèvis pwojektè.',songsPage:'Chèche chan, konsilte pawòl yo, epi prepare lis pou pwojektè.',hostingPage:'Pwogram ak enfòmasyon pou sèvis akèy.',cleaningPage:'Pwogram netwayaj kay Senyè a.',devotionPage:'Pwogram devosyon pou timoun yo.',podcastPage:'Koute mesaj ak ansèyman odyo yo.'};
  const heading=document.getElementById('pageHeading'),description=document.getElementById('pageDescription');if(heading)heading.textContent=titles[page];if(description)description.textContent=descriptions[page];
