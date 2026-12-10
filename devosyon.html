@@ -130,6 +130,22 @@ body.auth-ready #authAccountBar{display:block}#authAccountBar>button{display:fle
 .accountModal{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;padding:18px}.accountModal.hidden{display:none!important}.accountBackdrop{position:absolute;inset:0;background:#06172d88}.accountDialog{position:relative;width:min(420px,100%);background:#fff;border-radius:18px;padding:20px;box-shadow:0 20px 60px #06172d55;color:#25364b}.accountHead{display:flex;align-items:center;justify-content:space-between}.accountHead h2{margin:0;color:#173e68}.accountHead button{border:0;background:#eef2f7;border-radius:50%;width:34px;height:34px;font-size:18px}.accountHint{font-size:13px;color:#66758a}.accountDialog label{display:block;font-size:11px;font-weight:800;margin:16px 0 6px}.accountDialog input{width:100%;box-sizing:border-box;padding:12px;border:1px solid #ccd7e3;border-radius:10px;font:inherit}.accountSave,.accountLogout{width:100%;border:0;border-radius:10px;padding:12px;margin-top:12px;font-weight:800}.accountSave{background:#173e68;color:#fff}.accountLogout{background:#fff0f0;color:#a12626;border:1px solid #f1caca}.accountEmailLine{font-size:11px;color:#7b8795;margin-top:16px;overflow-wrap:anywhere}.accountEmailLine span{color:#46566a}
 .moreNav span{font-size:25px!important;letter-spacing:0!important;font-weight:700}
 
+
+/* Bibliyotèk Labib: prezantasyon adisyonèl, san modifye stil ansyen seksyon yo. */
+.bibleLibraryHero{background:linear-gradient(135deg,#142d4e,#285b7e);color:#fff;border-radius:16px;padding:18px;margin-bottom:14px}
+.bibleLibraryHero h2{color:#fff;margin:5px 0 7px;font-size:22px}.bibleLibraryHero p{color:#e3edf7;margin:0;font-size:13px;line-height:1.55}
+.bibleLibraryTools{display:grid;grid-template-columns:1fr;gap:9px;margin:12px 0}
+.bibleLibraryTools input,.bibleLibraryTools select{width:100%;min-height:44px;border:1px solid #d8e1ec;border-radius:11px;padding:10px 12px;background:#fff;color:#173e68;font:inherit}
+.bibleVersionList{display:grid;grid-template-columns:1fr;gap:10px}
+.bibleVersionCard{border:1px solid #dfe7ef;border-radius:14px;padding:14px;background:#fff}
+.bibleVersionCard h3{margin:0 0 5px;color:#173e68;font-size:16px}
+.bibleVersionCard p{margin:4px 0;color:#536477;font-size:13px;line-height:1.5}
+.bibleVersionMeta{font-size:11px!important;color:#68798c!important;font-weight:700;letter-spacing:.02em}
+.bibleVersionCard a{display:inline-flex;margin-top:8px;color:#1769c2;font-weight:800;font-size:13px;text-decoration:none;padding:8px 10px;border:1px solid #d8e6f6;border-radius:9px;background:#f5f9ff}
+.bibleLibraryNote{border-left:3px solid #d7a64a;background:#fffaf0;padding:11px 12px;border-radius:8px;color:#67532f;font-size:12px;line-height:1.55;margin:12px 0}
+.bibleEmptyState{padding:18px;text-align:center;color:#64748b;border:1px dashed #cbd5e1;border-radius:12px;font-size:13px}
+@media(min-width:650px){.bibleVersionList{grid-template-columns:repeat(2,minmax(0,1fr))}.bibleLibraryTools{grid-template-columns:1fr 190px}}
+
 </style>
 <!-- Webpushr Web Push Notifications -->
 <script>
@@ -287,6 +303,28 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
 
 <section id="morePage" class="bottomPage hidden">
  <div class="panel">
+ <section id="bibleLibraryPage" class="moreSubPage hidden">
+  <div class="bibleLibraryHero">
+   <div class="eyebrow">BIBLIYOTÈK LEKTI</div>
+   <h2>📖 Bibliyotèk Labib</h2>
+   <p>Chwazi yon tradiksyon an kreyòl, franse oswa anglè. Ou ka louvri sous lekti ki disponib yo dirèkteman.</p>
+  </div>
+  <div class="bibleLibraryNote">
+   <strong>Enpòtan:</strong> Se pa tout tradiksyon ki gen dwa pou entegre tèks yo dirèkteman nan aplikasyon an. Pou kounye a, seksyon sa a montre sous ofisyèl oswa sous referans yo; tèks ki poko gen otorizasyon pa kopye nan aplikasyon an. Lekti offline pou tout vèsyon yo poko aktive.
+  </div>
+  <div class="bibleLibraryTools">
+   <input id="bibleVersionSearch" type="search" placeholder="Chèche yon tradiksyon..." aria-label="Chèche yon tradiksyon Labib">
+   <select id="bibleLanguageFilter" aria-label="Filtre dapre lang">
+    <option value="all">Tout lang yo</option>
+    <option value="ht">Kreyòl ayisyen</option>
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+   </select>
+  </div>
+  <div id="bibleVersionList" class="bibleVersionList" aria-live="polite"></div>
+  <p class="small" style="margin-top:12px">Pou konpare de tradiksyon, louvri chak sous nan onglè pa li. Fonksyon konparezon vèsè andedan aplikasyon an ap bezwen tèks ak otorizasyon pou chak vèsyon.</p>
+ </section>
+
  <section id="cleaningPage" class="moreSubPage hidden"><div class="sectionHead"><span>🧹</span><div><h2>Netwayaj</h2><p>PWOGRAM NETWAYAJ KAY SENYÈ A — Desanm 2026 ak Janvye 2027.</p></div></div><div class="programPrivateNotice">Pwogram netwayaj la pwoteje; antre kòd aksè a pou wè non yo.</div><button type="button" class="songAction" data-open-programmes="cleaning">🔐 Ouvri pwogram prive yo</button></section>
  <section id="devotionPage" class="moreSubPage hidden"><div class="sectionHead"><span>🧒🏽</span><div><h2>Devosyon ti moun yo</h2><p>PWOGRAM DEVOSYON TIMOUN — Desanm 2026.</p></div></div><div class="programPrivateNotice">Pwogram devosyon timoun yo pwoteje; antre kòd aksè a pou wè non monitè yo.</div><button type="button" class="songAction" data-open-programmes="devotion">🔐 Ouvri pwogram prive yo</button></section>
  <section id="podcastPage" class="moreSubPage hidden">
@@ -312,6 +350,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
  <a class="popupItem" href="./akeyi.html" role="menuitem"><span>🤝</span><b>Akèy</b></a>
  <a class="popupItem" href="./netwayaj.html" role="menuitem"><span>🧹</span><b>Netwayaj</b></a>
  <a class="popupItem" href="./devosyon.html" role="menuitem"><span>🧒🏽</span><b>Devosyon ti moun yo</b></a>
+ <a class="popupItem" href="./labib.html" role="menuitem"><span>📖</span><b>Bibliyotèk Labib</b></a>
  </div>
 <nav class="bottomNav" aria-label="Navigasyon prensipal"><a class="navItem" href="./index.html"><span>⌂</span><small>Gid Lekti</small></a><a class="navItem" href="./liv-bib-la.html"><span>📖</span><small>Konnen liv bib la</small></a><a class="navItem" href="./podcasts.html"><span>🎧</span><small>Kreyòl Podcasts</small></a><a class="navItem" href="./chan.html"><span>🎶</span><small>Chan</small></a><button class="navItem moreNav" id="moreNavBtn" aria-label="Lòt seksyon" title="Lòt seksyon" aria-expanded="false"><span>+</span></button></nav>
 <div id="adminModal" class="adminModal hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
@@ -848,7 +887,7 @@ showAbbrev66Results();
 const sectionPopup=document.getElementById('sectionPopup'),moreNavBtn=document.getElementById('moreNavBtn');
 function closeSectionPopup(){sectionPopup.classList.add('hidden');moreNavBtn.setAttribute('aria-expanded','false')}
 function showPage(page){document.getElementById('gidHome').classList.toggle('hidden',page!=='home');document.querySelectorAll('main > .bottomPage').forEach(el=>el.classList.toggle('hidden',el.id!==page));document.querySelectorAll('.navItem').forEach(x=>x.classList.toggle('active',x.dataset.page===page || (x.id==='moreNavBtn' && ['projectorPage','hostingPage','cleaningPage','devotionPage'].includes(page))));window.scrollTo({top:0,behavior:'smooth'})}
-document.querySelectorAll('.navItem[data-page]').forEach(btn=>btn.addEventListener('click',()=>{closeSectionPopup();location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"}[btn.dataset.page]||'./index.html'}));
+document.querySelectorAll('.navItem[data-page]').forEach(btn=>btn.addEventListener('click',()=>{closeSectionPopup();location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html", "bibleLibraryPage": "./labib.html"}[btn.dataset.page]||'./index.html'}));
 moreNavBtn.addEventListener('click',()=>{const opening=sectionPopup.classList.contains('hidden');sectionPopup.classList.toggle('hidden',!opening);moreNavBtn.setAttribute('aria-expanded',String(opening));});
 document.getElementById('openPodcastBtn')?.addEventListener('click',()=>{location.href='./podcasts.html'});
 const adminModal=document.getElementById('adminModal');
@@ -858,7 +897,7 @@ document.getElementById('openAdminToolsBtn').addEventListener('click',openAdminM
 document.getElementById('closeAdminModal').addEventListener('click',closeAdminModal);
 adminModal.addEventListener('click',e=>{if(e.target.dataset.closeAdmin==='1')closeAdminModal()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!adminModal.classList.contains('hidden'))closeAdminModal()});
-document.querySelectorAll('.popupItem').forEach(btn=>btn.addEventListener('click',()=>{const target=btn.dataset.openSection;location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html"}[target]||'./index.html'}));
+document.querySelectorAll('.popupItem').forEach(btn=>btn.addEventListener('click',()=>{const target=btn.dataset.openSection;location.href={"home": "./index.html", "booksPage": "./liv-bib-la.html", "projectorPage": "./pwojekte.html", "songsPage": "./chan.html", "hostingPage": "./ak\u00e8y.html", "cleaningPage": "./netwayaj.html", "devotionPage": "./devosyon.html", "podcastPage": "./podcasts.html", "bibleLibraryPage": "./labib.html"}[target]||'./index.html'}));
 document.addEventListener('click',e=>{if(!sectionPopup.contains(e.target)&&!moreNavBtn.contains(e.target))closeSectionPopup()});
 
 
@@ -1192,7 +1231,8 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
   hostingPage:"./akeyi.html",
   cleaningPage:"./netwayaj.html",
   devotionPage:"./devosyon.html",
-  podcastPage:"./podcasts.html"
+  podcastPage:"./podcasts.html",
+  bibleLibraryPage:"./labib.html"
  };
  const pageByFile=Object.fromEntries(Object.entries(routes).map(([key,path])=>[path.split("/").pop(),key]));
  const titles={
@@ -1203,7 +1243,8 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
   hostingPage:"Akèy",
   cleaningPage:"Netwayaj",
   devotionPage:"Devosyon ti moun yo",
-  podcastPage:"Kreyòl Podcasts"
+  podcastPage:"Kreyòl Podcasts",
+  bibleLibraryPage:"Bibliyotèk Labib"
  };
  const descriptions={
   home:"Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.",
@@ -1213,7 +1254,8 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
   hostingPage:"Pwogram ak enfòmasyon pou sèvis akèy.",
   cleaningPage:"Pwogram netwayaj kay Senyè a.",
   devotionPage:"Pwogram devosyon pou timoun yo.",
-  podcastPage:"Koute mesaj ak ansèyman odyo yo."
+  podcastPage:"Koute mesaj ak ansèyman odyo yo.",
+  bibleLibraryPage:"Chwazi epi konsilte tradiksyon Labib an kreyòl, franse ak anglè."
  };
  function pageFromLocation(){
   const file=location.pathname.split("/").pop();
@@ -1222,7 +1264,7 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  function renderPage(page,scroll=true){
   const home=document.getElementById("gidHome");
   if(home)home.classList.toggle("hidden",page!=="home");
-  const nested=["cleaningPage","devotionPage","podcastPage"].includes(page);
+  const nested=["cleaningPage","devotionPage","podcastPage","bibleLibraryPage"].includes(page);
   document.querySelectorAll("main > .bottomPage").forEach(el=>{
    el.classList.toggle("hidden",nested?el.id!=="morePage":el.id!==page);
   });
@@ -1235,7 +1277,7 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
    const href=el.getAttribute("href");
    const target=href?pageByFile[new URL(href,location.href).pathname.split("/").pop()]:null;
    el.classList.toggle("active",target===page ||
-    (el.id==="moreNavBtn" && ["projectorPage","hostingPage","cleaningPage","devotionPage"].includes(page)));
+    (el.id==="moreNavBtn" && ["projectorPage","hostingPage","cleaningPage","devotionPage","bibleLibraryPage"].includes(page)));
   });
   const heading=document.getElementById("pageHeading");
   const description=document.getElementById("pageDescription");
@@ -1310,6 +1352,38 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  }
  updateAdminPresentation();
  window.addEventListener('gid-auth-changed',updateAdminPresentation);
+})();
+</script>
+
+
+<script>
+/* Bibliyotèk Labib — katalòg sous ak lyen; pa telechaje ni repibliye tèks ki gen dwa otè. */
+(()=>{
+ const host=document.getElementById('bibleVersionList');
+ if(!host || host.dataset.ready==='1') return;
+ host.dataset.ready='1';
+ const versions=[
+  {lang:'ht',name:'Bib La (1985)',meta:'Kreyòl ayisyen • Ansyen ak Nouvo Testaman',detail:'Vèsyon 1985 la make kòm domèn piblik nan sous eBible.org.',url:'https://ebible.org/hat/',source:'Li Bib La 1985'},
+  {lang:'ht',name:'Bib La — revizyon 1998/1999',meta:'Kreyòl ayisyen • Revizyon Bib La',detail:'Revizyon sa a gen kondisyon dwa otè apa ak edisyon 1985 la.',url:'https://www.bibla.org/eng/bib_la_1999_update.html',source:'Konsilte sous tradiksyon an'},
+  {lang:'ht',name:'Bibles International',meta:'Kreyòl ayisyen • Lis 2016; NT fini an 2002, revize an 2007',detail:'Dapre paj referans lan, Nouvo Testaman an te fini an 2002 epi revize an 2007; Ansyen Testaman an te toujou nan tradiksyon.',url:'https://www.bibla.org/eng/bibles_international_translation.html',source:'Konsilte detay tradiksyon an'},
+  {lang:'ht',name:'Vèsyon Kreyòl Fasil (VKF — 2017)',meta:'Kreyòl ayisyen • Nouvo Testaman',detail:'Tradiksyon Nouvo Testaman an te fini an 2017; li fèt pou fasilite lekti.',url:'https://www.bibla.org/eng/vkf_translation.html',source:'Konsilte sous tradiksyon an'},
+  {lang:'ht',name:'KJV Kreyòl (2022)',meta:'Kreyòl ayisyen • Nouvo Testaman',detail:'Nouvo Testaman an te pibliye an 2022; tradiksyon an fèt apati King James Version.',url:'https://www.bibla.org/eng/kjv_kreyol.html',source:'Konsilte sous tradiksyon an'},
+  {lang:'ht',name:'Bib Sen An (2022/2023)',meta:'Kreyòl ayisyen • Bib an kreyòl ayisyen',detail:'Edisyon 2023 la disponib sou eBible.org anba lisans Creative Commons BY-SA 4.0; kondisyon atribisyon ak pataj menm lisans lan dwe respekte.',url:'https://ebible.org/hatbsa/',source:'Li Bib Sen An'},
+  {lang:'fr',name:'Bibliyotèk Bib an franse',meta:'Français • Plizyè tradiksyon',detail:'Chwazi yon tradiksyon franse sou bibliyotèk Bible.com.',url:'https://www.bible.com/languages/fra',source:'Ouvri Bib an franse'},
+  {lang:'en',name:'English Bible Library',meta:'English • Multiple translations',detail:'Choose an English Bible translation from the Bible.com library.',url:'https://www.bible.com/languages/eng',source:'Open English Bibles'}
+ ];
+ const search=document.getElementById('bibleVersionSearch');
+ const filter=document.getElementById('bibleLanguageFilter');
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function render(){
+  const q=(search?.value||'').trim().toLocaleLowerCase();
+  const lang=filter?.value||'all';
+  const found=versions.filter(v=>(lang==='all'||v.lang===lang) && (v.name+' '+v.meta+' '+v.detail).toLocaleLowerCase().includes(q));
+  host.innerHTML=found.length?found.map(v=>`<article class="bibleVersionCard"><div class="bibleVersionMeta">${esc(v.meta)}</div><h3>${esc(v.name)}</h3><p>${esc(v.detail)}</p><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.source)} ↗</a></article>`).join(''):'<div class="bibleEmptyState">Pa gen tradiksyon ki koresponn ak rechèch sa a.</div>';
+ }
+ search?.addEventListener('input',render);
+ filter?.addEventListener('change',render);
+ render();
 })();
 </script>
 
