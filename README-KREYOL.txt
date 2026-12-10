@@ -1,24 +1,32 @@
-GID LEKTI BIB LA — KONVÈTISÈ JSON
+GID LEKTI BIB LA — PAKÈ LEKTI LABIB OTOMATIK
 
-Sa ki ajoute:
-- konveti-json.html: zouti lokal pou pran fichye USFM ofisyèl epi konvèti yo an JSON.
-- labib.html: enpòtasyon JSON nan IndexedDB ak lektè liv/chapit/vèsè sou aparèy la.
+Sa ki enkli:
+- bible-data/hat.json: Bib La (1985), tèks konplè.
+- bible-data/hatbsa.json: Bib Sen An (2023), tèks konplè.
+- Tout paj aplikasyon yo gen menm lektè Labib la ak chajman otomatik.
+- Aplikasyon an chaje fichye JSON yo nan bible-data/ sou GitHub Pages.
+- Apre premye chajman an, chak aparèy konsève tradiksyon yo nan IndexedDB pou lekti offline.
 
-Pou kreye done yo:
-1. Louvri konveti-json.html sou sit/aplikasyon an.
-2. Telechaje USFM ofisyèl pou Bib La 1985 oswa Bib Sen An 2023.
-3. Dekonprese ZIP la epi chwazi tout fichye .usfm yo ansanm.
-4. Chwazi non tradiksyon an, klike Konvèti, epi telechaje JSON la.
-5. Nan aplikasyon an, ale nan + Lòt seksyon > Bibliyotèk Labib, enpòte JSON la.
+ENSTRIKSYON POU ADMINISTRATÈ A
+1. Dekonprese pake ZIP sa a.
+2. Mete tout fichye ak dosye ki anndan li yo nan rasin depo GitHub aplikasyon an.
+3. Kenbe estrikti dosye a, sitou bible-data/hat.json ak bible-data/hatbsa.json.
+4. Fè Commit changes epi tann GitHub Pages pibliye nouvo vèsyon an.
+5. Louvri aplikasyon an, ale nan + Lòt seksyon > Bibliyotèk Labib, epi verifye de tradiksyon yo chaje.
 
-Sous telechajman:
-Bib La 1985: https://ebible.org/Scriptures/hat_usfm.zip
-Bib Sen An 2023: https://ebible.org/Scriptures/hatbsa_usfm.zip
+ITILIZATÈ YO
+Itilizatè yo pa bezwen telechaje, dekonprese, konvèti, ni enpòte fichye. Aplikasyon an chaje JSON yo otomatikman. Chak aparèy dwe gen koneksyon entènèt pou premye chajman an; apre sa, tradiksyon ki deja konsève yo disponib offline sou menm aparèy la.
 
-Lisans:
-Bib La 1985 make kòm Public Domain sou eBible.org.
-Bib Sen An 2023: CC BY-SA 4.0. Kenbe copyright © 2017-2023 Ron Smith, atribisyon ak lisans lan; nenpòt adaptasyon dwe make kòm adaptasyon epi rete anba menm lisans lan.
+LISANS AK ATRIBISYON
+1. Bib La (1985): eBible.org make li kòm Public Domain, paske li te pibliye an 1985 san avi dwa otè epi san anrejistreman ki vin apre nan delè senk ane a. Sous: https://ebible.org/hat/
+2. Bib Sen An (2023): Copyright © 2017–2023 Ron Smith; tradiksyon Ron Smith; kontribitè Felix Nixon. Lisans Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Kenbe kredi sa yo, bay sous la, epi redistribye tèks la ak menm lisans lan. Si w fè chanjman nan tèks la, make chanjman sa yo klèman. Sous: https://ebible.org/hatbsa/
 
-Limit:
-Tèks konplè yo pa enkli nan pake sa a paske telechajman achiv sous yo pa t disponib nan anviwònman preparasyon an. Konvètisè a pa fabrike okenn tèks; li konvèti sèlman fichye USFM itilizatè a telechaje nan sous ofisyèl la.
-Tradiksyon Monn Nouvo a pa enkli.
+DONE AK VERIFIKASYON
+- Chak JSON gen 66 liv ak 1,189 chapit.
+- Bib La: 31,102 vèsè.
+- Bib Sen An: 31,103 vèsè.
+- JSON yo te pwodwi otomatikman apati achiv USFM itilizatè a te bay.
+- Nimewo vèsè ak tèks yo soti nan fichye USFM; pa gen vèsè ki te envante oswa ekri pa modèl la.
+- Fichye JSON yo gen metadata sou lisans, sous, achiv orijinal ak SHA-256 pou trasabilite.
+
+TRADIKSYON MONN NOUVO A PA ENKLI.

@@ -146,6 +146,8 @@ body.auth-ready #authAccountBar{display:block}#authAccountBar>button{display:fle
 .bibleEmptyState{padding:18px;text-align:center;color:#64748b;border:1px dashed #cbd5e1;border-radius:12px;font-size:13px}
 @media(min-width:650px){.bibleVersionList{grid-template-columns:repeat(2,minmax(0,1fr))}.bibleLibraryTools{grid-template-columns:1fr 190px}}
 
+.bibleOfflinePanel{margin-top:16px;padding:15px;border:1px solid #dce5ef;border-radius:15px;background:#f8fbff}.bibleOfflinePanel h3{margin:0 0 6px;color:#173e68;font-size:16px}.bibleOfflinePanel p{font-size:12px;color:#5e6f83;line-height:1.5}.bibleOfflinePanel input,.bibleOfflinePanel select{width:100%;min-height:42px;border:1px solid #d5deea;border-radius:10px;padding:9px;background:white;font:inherit;margin:5px 0 12px}.bibleOfflinePanel label{display:block;font-size:11px;font-weight:850;color:#53657a}.bibleImportLink{display:inline-block;margin:8px 0 14px;padding:10px 12px;background:#173e68;color:white;border-radius:10px;text-decoration:none;font-size:12px;font-weight:800}.bibleReaderControls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.bibleReaderText{margin-top:12px;background:white;border:1px solid #e1e7ee;border-radius:12px;padding:12px}.bibleVerse{display:flex;gap:10px;padding:8px 2px;border-bottom:1px solid #edf0f4;line-height:1.65;font-size:14px}.bibleVerse:last-child{border-bottom:0}.bibleVerse b{color:#1a4a77;min-width:22px}.bibleImportLink:focus-visible{outline:3px solid #c59a43;outline-offset:2px}@media(max-width:420px){.bibleReaderControls{grid-template-columns:1fr 1fr}.bibleReaderControls>div:first-child{grid-column:1/-1}}
+
 </style>
 <!-- Webpushr Web Push Notifications -->
 <script>
@@ -307,10 +309,13 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
   <div class="bibleLibraryHero">
    <div class="eyebrow">BIBLIYOTÈK LEKTI</div>
    <h2>📖 Bibliyotèk Labib</h2>
+   <p>Li Bib La 1985 ak Bib Sen An 2023 dirèkteman nan aplikasyon an. Apre premye chajman an, ou ka kontinye li san entènèt sou menm aparèy la.</p>
+  </div>
+   <h2>📖 Bibliyotèk Labib</h2>
    <p>Chwazi yon tradiksyon an kreyòl, franse oswa anglè. Ou ka louvri sous lekti ki disponib yo dirèkteman.</p>
   </div>
   <div class="bibleLibraryNote">
-   <strong>Enpòtan:</strong> Se pa tout tradiksyon ki gen dwa pou entegre tèks yo dirèkteman nan aplikasyon an. Pou kounye a, seksyon sa a montre sous ofisyèl oswa sous referans yo; tèks ki poko gen otorizasyon pa kopye nan aplikasyon an. Lekti offline pou tout vèsyon yo poko aktive.
+   <strong>Enpòtan:</strong> Bibliyotèk la deja gen tèks konplè Bib La (1985, domèn piblik) ak Bib Sen An (2023, CC BY-SA 4.0). Pou Bib Sen An, aplikasyon an konsève kredi © 2017–2023 Ron Smith ak kondisyon lisans lan. Lòt tradiksyon ki pa gen pèmisyon redistribisyon pa enkli kòm tèks konplè.
   </div>
   <div class="bibleLibraryTools">
    <input id="bibleVersionSearch" type="search" placeholder="Chèche yon tradiksyon..." aria-label="Chèche yon tradiksyon Labib">
@@ -322,6 +327,15 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
    </select>
   </div>
   <div id="bibleVersionList" class="bibleVersionList" aria-live="polite"></div>
+  <div class="bibleOfflinePanel">
+   <h3>📖 Li Labib dirèkteman nan aplikasyon an</h3>
+   <p>Bib La 1985 ak Bib Sen An 2023 chaje otomatikman depi sou sèvè aplikasyon an. Ou pa bezwen telechaje ni enpòte fichye. Apre premye chajman an, aplikasyon an konsève tèks yo sou aparèy ou pou lekti san entènèt.</p>
+   <p id="bibleImportStatus" role="status" aria-live="polite">Ap chèche tradiksyon Labib yo…</p>
+   <div id="bibleReader" class="hidden">
+    <div class="bibleReaderControls"><div><label for="bibleReaderVersion">TRADIKSYON</label><select id="bibleReaderVersion"></select></div><div><label for="bibleReaderBook">LIV</label><select id="bibleReaderBook"></select></div><div><label for="bibleReaderChapter">CHAPIT</label><select id="bibleReaderChapter"></select></div></div>
+    <div id="bibleReaderText" class="bibleReaderText"></div>
+   </div>
+  </div>
   <p class="small" style="margin-top:12px">Pou konpare de tradiksyon, louvri chak sous nan onglè pa li. Fonksyon konparezon vèsè andedan aplikasyon an ap bezwen tèks ak otorizasyon pou chak vèsyon.</p>
  </section>
 
@@ -1387,4 +1401,41 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
 })();
 </script>
 
+<script>
+/* Lektè Labib: chaje JSON piblik depi depo GitHub la yon sèl fwa, epi konsève l sou aparèy la. */
+(()=>{
+ const status=document.getElementById('bibleImportStatus'),reader=document.getElementById('bibleReader'),versions=document.getElementById('bibleReaderVersion'),books=document.getElementById('bibleReaderBook'),chapters=document.getElementById('bibleReaderChapter'),body=document.getElementById('bibleReaderText');
+ if(!status||!reader||!versions||!books||!chapters||!body)return;
+ let library={};
+ const SOURCES=[
+  {id:'HAT',url:'./bible-data/hat.json',name:'Bib La (1985)'},
+  {id:'HATBSA',url:'./bible-data/hatbsa.json',name:'Bib Sen An (2023)'}
+ ];
+ const openDB=()=>new Promise((resolve,reject)=>{const req=indexedDB.open('gid-lekti-bib-json',1);req.onupgradeneeded=()=>req.result.createObjectStore('translations',{keyPath:'id'});req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
+ const allSaved=async()=>{const db=await openDB();const rows=await new Promise((resolve,reject)=>{const req=db.transaction('translations').objectStore('translations').getAll();req.onsuccess=()=>resolve(req.result||[]);req.onerror=()=>reject(req.error)});db.close();return rows};
+ const save=async data=>{const db=await openDB();await new Promise((resolve,reject)=>{const tx=db.transaction('translations','readwrite');tx.objectStore('translations').put(data);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});db.close()};
+ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function fillVersions(){const ids=Object.keys(library);versions.innerHTML=ids.map(id=>`<option value="${esc(id)}">${esc(library[id].translation?.name||id)} (${esc(library[id].translation?.edition||'')})</option>`).join('');reader.classList.toggle('hidden',!ids.length);if(ids.length){fillBooks()}}
+ function fillBooks(){const data=library[versions.value];books.innerHTML=(data?.books||[]).map((b,i)=>`<option value="${i}">${esc(b.name||b.id)}</option>`).join('');fillChapters()}
+ function fillChapters(){const b=library[versions.value]?.books?.[Number(books.value)];chapters.innerHTML=(b?.chapters||[]).map((c,i)=>`<option value="${i}">${c.chapter}</option>`).join('');renderChapter()}
+ function renderChapter(){const b=library[versions.value]?.books?.[Number(books.value)],c=b?.chapters?.[Number(chapters.value)];body.innerHTML=c?.verses?.length?c.verses.map(v=>`<div class="bibleVerse"><b>${esc(v.verse)}</b><span>${esc(v.text)}</span></div>`).join(''):'<p>Pa gen vèsè nan chapit sa a.</p>'}
+ versions.addEventListener('change',fillBooks);books.addEventListener('change',fillChapters);chapters.addEventListener('change',renderChapter);
+ async function init(){
+  status.textContent='Ap prepare bibliyotèk Labib la…';
+  try{const saved=await allSaved();saved.forEach(x=>library[x.id]=x);}catch(e){console.warn('IndexedDB pa disponib',e)}
+  fillVersions();
+  let updated=0,missing=[];
+  for(const item of SOURCES){
+   try{const response=await fetch(item.url,{cache:'no-cache'});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();if(data?.translation?.id!==item.id||!Array.isArray(data.books)||!data.books.length)throw new Error('JSON pa valab oswa li pa gen liv');library[item.id]=data;await save(data);updated++;}
+   catch(e){if(!library[item.id])missing.push(item.name);console.info('Tradiksyon poko disponib oswa aparèy la offline:',item.id,e.message)}
+  }
+  fillVersions();
+  const count=Object.keys(library).length;
+  if(updated)status.textContent=`Bibliyotèk la pare. ${count} tradiksyon disponib; tèks yo konsève sou aparèy sa a pou lekti san entènèt.`;
+  else if(count)status.textContent=`Ou offline oswa pa gen nouvo mizajou. ${count} tradiksyon ki te deja chaje toujou disponib.`;
+  else status.textContent='Tèks Labib yo poko enstale sou sèvè aplikasyon an. Administratè a dwe mete fichye JSON ofisyèl yo nan dosye bible-data la.';
+ }
+ init().catch(e=>{status.textContent='Pa kapab chaje bibliyotèk Labib la: '+e.message});
+})();
+</script>
 </body></html>
