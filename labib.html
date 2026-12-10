@@ -146,6 +146,8 @@ body.auth-ready #authAccountBar{display:block}#authAccountBar>button{display:fle
 .bibleEmptyState{padding:18px;text-align:center;color:#64748b;border:1px dashed #cbd5e1;border-radius:12px;font-size:13px}
 @media(min-width:650px){.bibleVersionList{grid-template-columns:repeat(2,minmax(0,1fr))}.bibleLibraryTools{grid-template-columns:1fr 190px}}
 
+
+.bibleOfflinePanel{margin-top:16px;padding:15px;border:1px solid #dce5ef;border-radius:15px;background:#f8fbff}.bibleOfflinePanel h3{margin:0 0 6px;color:#173e68;font-size:16px}.bibleOfflinePanel p{font-size:12px;color:#5e6f83;line-height:1.5}.bibleOfflinePanel input,.bibleOfflinePanel select{width:100%;min-height:42px;border:1px solid #d5deea;border-radius:10px;padding:9px;background:white;font:inherit;margin:5px 0 12px}.bibleOfflinePanel label{display:block;font-size:11px;font-weight:850;color:#53657a}.bibleImportLink{display:inline-block;margin:8px 0 14px;padding:10px 12px;background:#173e68;color:white;border-radius:10px;text-decoration:none;font-size:12px;font-weight:800}.bibleReaderControls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.bibleReaderText{margin-top:12px;background:white;border:1px solid #e1e7ee;border-radius:12px;padding:12px}.bibleVerse{display:flex;gap:10px;padding:8px 2px;border-bottom:1px solid #edf0f4;line-height:1.65;font-size:14px}.bibleVerse:last-child{border-bottom:0}.bibleVerse b{color:#1a4a77;min-width:22px}.bibleImportLink:focus-visible{outline:3px solid #c59a43;outline-offset:2px}@media(max-width:420px){.bibleReaderControls{grid-template-columns:1fr 1fr}.bibleReaderControls>div:first-child{grid-column:1/-1}}
 </style>
 <!-- Webpushr Web Push Notifications -->
 <script>
@@ -322,7 +324,17 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
    </select>
   </div>
   <div id="bibleVersionList" class="bibleVersionList" aria-live="polite"></div>
-  <p class="small" style="margin-top:12px">Pou konpare de tradiksyon, louvri chak sous nan onglè pa li. Fonksyon konparezon vèsè andedan aplikasyon an ap bezwen tèks ak otorizasyon pou chak vèsyon.</p>
+  <div class="bibleOfflinePanel">
+   <h3>📥 Lekti Labib dirèkteman nan aplikasyon an</h3>
+   <p>Ou ka enpòte fichye JSON ou konvèti yo. Apre enpòtasyon, liv, chapit ak vèsè yo ap disponib sou aparèy sa a.</p>
+   <a class="bibleImportLink" href="./konveti-json.html">🛠️ Louvri zouti pou konvèti USFM an JSON</a>
+   <label for="bibleJsonImport">ENPÒTE FICHYE JSON LABIB</label><input id="bibleJsonImport" type="file" accept="application/json,.json">
+   <p id="bibleImportStatus" role="status" aria-live="polite">Poko gen tèks Labib enpòte sou aparèy sa a.</p>
+   <div id="bibleReader" class="hidden">
+    <div class="bibleReaderControls"><div><label for="bibleReaderVersion">TRADIKSYON</label><select id="bibleReaderVersion"></select></div><div><label for="bibleReaderBook">LIV</label><select id="bibleReaderBook"></select></div><div><label for="bibleReaderChapter">CHAPIT</label><select id="bibleReaderChapter"></select></div></div>
+    <div id="bibleReaderText" class="bibleReaderText"></div>
+   </div>
+  </div>
  </section>
 
  <section id="cleaningPage" class="moreSubPage hidden"><div class="sectionHead"><span>🧹</span><div><h2>Netwayaj</h2><p>PWOGRAM NETWAYAJ KAY SENYÈ A — Desanm 2026 ak Janvye 2027.</p></div></div><div class="programPrivateNotice">Pwogram netwayaj la pwoteje; antre kòd aksè a pou wè non yo.</div><button type="button" class="songAction" data-open-programmes="cleaning">🔐 Ouvri pwogram prive yo</button></section>
@@ -1384,6 +1396,25 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  search?.addEventListener('input',render);
  filter?.addEventListener('change',render);
  render();
+})();
+</script>
+
+<script>
+/* Lektè JSON Labib: IndexedDB pou konsève gwo tèks sou aparèy la. */
+(()=>{
+ const file=document.getElementById('bibleJsonImport');if(!file||file.dataset.ready)return;file.dataset.ready='1';
+ const status=document.getElementById('bibleImportStatus'),reader=document.getElementById('bibleReader'),versions=document.getElementById('bibleReaderVersion'),books=document.getElementById('bibleReaderBook'),chapters=document.getElementById('bibleReaderChapter'),body=document.getElementById('bibleReaderText');let library={};
+ const openDB=()=>new Promise((resolve,reject)=>{const req=indexedDB.open('gid-lekti-bib-json',1);req.onupgradeneeded=()=>req.result.createObjectStore('translations',{keyPath:'id'});req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
+ const save=async data=>{const db=await openDB();await new Promise((resolve,reject)=>{const tx=db.transaction('translations','readwrite');tx.objectStore('translations').put(data);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});db.close()};
+ const load=async()=>{const db=await openDB();const rows=await new Promise((resolve,reject)=>{const req=db.transaction('translations').objectStore('translations').getAll();req.onsuccess=()=>resolve(req.result||[]);req.onerror=()=>reject(req.error)});db.close();library={};rows.forEach(x=>library[x.id]=x);fillVersions()};
+ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function fillVersions(){const ids=Object.keys(library);versions.innerHTML=ids.map(id=>`<option value="${esc(id)}">${esc(library[id].translation?.name||id)} (${esc(library[id].translation?.edition||'')})</option>`).join('');reader.classList.toggle('hidden',!ids.length);if(ids.length){fillBooks();status.textContent=`${ids.length} tradiksyon disponib sou aparèy sa a.`}}
+ function fillBooks(){const data=library[versions.value];books.innerHTML=(data?.books||[]).map((b,i)=>`<option value="${i}">${esc(b.name||b.id)}</option>`).join('');fillChapters()}
+ function fillChapters(){const b=library[versions.value]?.books?.[Number(books.value)];chapters.innerHTML=(b?.chapters||[]).map((c,i)=>`<option value="${i}">${c.chapter}</option>`).join('');renderChapter()}
+ function renderChapter(){const b=library[versions.value]?.books?.[Number(books.value)],c=b?.chapters?.[Number(chapters.value)];body.innerHTML=c?.verses?.length?c.verses.map(v=>`<div class="bibleVerse"><b>${esc(v.verse)}</b><span>${esc(v.text)}</span></div>`).join(''):'<p>Pa gen vèsè nan chapit sa a.</p>'}
+ versions.addEventListener('change',fillBooks);books.addEventListener('change',fillChapters);chapters.addEventListener('change',renderChapter);
+ file.addEventListener('change',async()=>{const f=file.files?.[0];if(!f)return;try{status.textContent='Ap verifye epi enpòte fichye a…';const data=JSON.parse(await f.text());if(!data?.translation?.id||!Array.isArray(data.books))throw new Error('Fòma JSON sa a pa sanble ak JSON konvèsè Labib la kreye.');const verses=data.books.reduce((n,b)=>n+(b.chapters||[]).reduce((x,c)=>x+(c.verses||[]).length,0),0);if(!verses)throw new Error('Fichye a pa gen okenn vèsè.');await save(data);await load();status.textContent=`Enpòtasyon reyisi: ${data.translation.name||data.translation.id} • ${data.books.length} liv • ${verses} vèsè.`;}catch(e){status.textContent='Enpòtasyon pa reyisi: '+e.message;}file.value='';});
+ load().catch(e=>{status.textContent='Navigatè sa a pa pèmèt konsèvasyon offline: '+e.message});
 })();
 </script>
 

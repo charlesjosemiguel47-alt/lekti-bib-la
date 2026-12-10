@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ht"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142d4e"><title>Konvètisè Labib USFM → JSON | Gid Lekti Bib la</title>
+<style>
+:root{--navy:#142d4e;--gold:#c59a43;--ink:#192536;--muted:#64748b;--green:#18794e}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.head{background:var(--navy);color:#fff;padding:24px 18px;border-radius:0 0 22px 22px}.head small{color:#f0d18b;font-weight:800;letter-spacing:1.5px}.head h1{margin:7px 0;font-size:24px}.head p{margin:0;color:#dce7f2;font-size:13px}.wrap{max-width:760px;margin:auto;padding:16px}.card{background:white;border:1px solid #e1e7ef;border-radius:16px;padding:16px;margin-bottom:13px;box-shadow:0 5px 16px #142d4e0a}h2{font-size:17px;color:#173e68;margin:0 0 10px}.steps{padding-left:20px;line-height:1.6;font-size:14px}.btn{border:0;border-radius:11px;background:var(--navy);color:white;padding:12px 15px;font-weight:800;font-size:14px;cursor:pointer}.btn.green{background:var(--green)}.btn:disabled{opacity:.45;cursor:not-allowed}input,select{width:100%;padding:12px;border:1px solid #d5deea;border-radius:10px;background:#fff;font:inherit;margin:5px 0 12px}label{font-size:12px;font-weight:800;color:#53657a}.note{background:#fff8e8;border:1px solid #ead8a9;color:#72551b;border-radius:12px;padding:12px;font-size:13px;line-height:1.5}.status{font-size:13px;color:#53657a;margin-top:10px;white-space:pre-wrap}.ok{color:#18794e;font-weight:800}.small{font-size:11px;color:#64748b;line-height:1.5}.foot{text-align:center;color:#738195;font-size:11px;padding:10px 15px 30px}a{color:#1d5d93;font-weight:700}
+</style></head><body>
+<header class="head"><small>GID LEKTI BIB LA</small><h1>Konvètisè Labib: USFM → JSON</h1><p>Pran fichye orijinal yon tradiksyon, klase liv, chapit ak vèsè yo, epi telechaje JSON la.</p></header>
+<main class="wrap">
+<section class="card"><h2>1. Telechaje fichye orijinal yo</h2><p>Chwazi tradiksyon ou vle a. Sous sa yo bay fichye USFM ofisyèl.</p>
+<p><b>Bib La 1985 (domèn piblik):</b><br><a href="https://ebible.org/Scriptures/hat_usfm.zip" target="_blank" rel="noopener">Telechaje hat_usfm.zip</a></p>
+<p><b>Bib Sen An 2023 (CC BY-SA 4.0):</b><br><a href="https://ebible.org/Scriptures/hatbsa_usfm.zip" target="_blank" rel="noopener">Telechaje hatbsa_usfm.zip</a></p>
+<ol class="steps"><li>Telechaje ZIP tradiksyon an.</li><li>Ekstrè/dekonprese ZIP la sou telefòn oswa òdinatè.</li><li>Chwazi tout fichye ki fini ak <code>.usfm</code> nan etap 2.</li></ol>
+<div class="note">Pou Bib Sen An, kenbe avi copyright © 2017–2023 Ron Smith ak lisans CC BY-SA 4.0 ansanm ak JSON la. Pa retire enfòmasyon sous la.</div></section>
+<section class="card"><h2>2. Chwazi fichye USFM yo</h2><label for="files">FICHYE .USFM (CHWAZI TOUT LIV YO ANSANM)</label><input id="files" type="file" accept=".usfm,.sfm,.txt" multiple>
+<label for="translation">NON TRADIKSYON AN</label><select id="translation"><option value="HAT">Bib La (1985)</option><option value="HATBSA">Bib Sen An (2023)</option></select>
+<div class="status" id="status" aria-live="polite">Poko gen fichye chwazi.</div><button class="btn green" id="convert" disabled>Konvèti fichye yo an JSON</button></section>
+<section class="card"><h2>3. Telechaje JSON la</h2><p class="small">Konvètisè a pa tradui, pa re-ekri, epi pa envante okenn vèsè. Li sèlman klase tèks ki nan fichye USFM ou chwazi yo. Verifye kantite liv ak chapit apre konvèsyon an.</p><button class="btn" id="download" disabled>Telechaje fichye JSON</button><div id="summary" class="status"></div></section>
+<section class="card"><h2>4. Mete JSON la nan aplikasyon an</h2><ol class="steps"><li>Louvri Gid Lekti Bib la.</li><li>Antre nan <b>+ Lòt seksyon → Bibliyotèk Labib</b>.</li><li>Chwazi <b>Enpòte JSON Labib</b> epi chwazi fichye ou telechaje a.</li><li>Aplikasyon an ap sere tèks la sou aparèy la pou lekti san entènèt.</li></ol></section>
+<p class="foot">Konvètisè lokal: fichye yo trete nan navigatè ou; yo pa voye sou yon sèvè.</p></main>
+<script>
+(()=>{
+const files=document.getElementById('files'),sel=document.getElementById('translation'),status=document.getElementById('status'),convert=document.getElementById('convert'),download=document.getElementById('download'),summary=document.getElementById('summary');let result=null;
+files.addEventListener('change',()=>{result=null;download.disabled=true;const n=files.files.length;status.textContent=n?`${n} fichye chwazi. Asire w ou chwazi tout fichye liv yo.`:'Poko gen fichye chwazi.';convert.disabled=!n;summary.textContent='';});
+function clean(s){return s.replace(/\\f[ +].*?\\f\*/g,' ').replace(/\\x[ +].*?\\x\*/g,' ').replace(/\\w\s+([^|]+)\|/g,'$1').replace(/\\[+]?\w+\*?/g,' ').replace(/[{}]/g,'').replace(/\s+/g,' ').trim();}
+function parseUsfm(text,fileName){
+ const lines=text.replace(/^\uFEFF/,'').replace(/\r/g,'').split('\n');let bookId='',bookName='',chapters={},chapter=null,currentVerse=null;
+ for(const raw of lines){const line=raw.trim();if(!line)continue;
+  let m=line.match(/^\\id\s+([^\s]+)(?:\s+(.*))?/);if(m){bookId=m[1].toUpperCase();if(m[2])bookName=m[2].trim();continue;}
+  m=line.match(/^\\h\s+(.+)/);if(m){bookName=m[1].trim();continue;}
+  m=line.match(/^\\toc1\s+(.+)/);if(m&&!bookName){bookName=m[1].trim();continue;}
+  m=line.match(/^\\c\s+(\d+)/);if(m){chapter=Number(m[1]);if(!chapters[chapter])chapters[chapter]={chapter,verses:[]};currentVerse=null;continue;}
+  m=line.match(/^\\v\s+(\d+)(?:-(\d+))?\s*(.*)$/);if(m&&chapter!==null){const num=Number(m[1]);const textPart=clean(m[3]||'');const verse={verse:num,text:textPart};chapters[chapter].verses.push(verse);currentVerse=verse;continue;}
+  m=line.match(/^\\(?:q\d*|m|mi|pi\d*|li\d*|p|pc|pr|nb|b)\s*(.*)$/);if(m&&currentVerse){const more=clean(m[1]||'');if(more)currentVerse.text=(currentVerse.text+' '+more).trim();continue;}
+  if(currentVerse && !/^\\/.test(line)){const more=clean(line);if(more)currentVerse.text=(currentVerse.text+' '+more).trim();}
+ }
+ const id=bookId||fileName.replace(/\.[^.]+$/,'').toUpperCase();return {id,name:bookName||id,chapters:Object.values(chapters).sort((a,b)=>a.chapter-b.chapter).map(c=>({...c,verses:c.verses.sort((a,b)=>a.verse-b.verse)}))};
+}
+convert.addEventListener('click',async()=>{convert.disabled=true;status.textContent='Ap li fichye yo epi klase tèks la…';try{const all=[];for(const f of files.files){const t=await f.text();const b=parseUsfm(t,f.name);if(b.chapters.length)all.push(b);}all.sort((a,b)=>a.id.localeCompare(b.id));if(!all.length)throw new Error('Pa jwenn okenn chapit nan fichye yo. Asire w se fichye USFM yo.');const code=sel.value;const meta=code==='HAT'?{name:'Bib La',edition:'1985',language:'hat',license:'Public Domain',source:'https://ebible.org/bible/details.php?id=hat'}:{name:'Bib Sen An',edition:'2023',language:'hat',license:'CC BY-SA 4.0',copyright:'Copyright © 2017–2023 Ron Smith. Translation by Ron Smith; contributor Felix Nixon.',source:'https://ebible.org/details.php?id=hatbsa'};result={schema_version:'1.0.0',translation:{id:code,...meta,converted_from:'USFM',conversion_note:'Tèks la te klase otomatikman san chanje pawòl vèsè yo.'},books:all};const verses=all.reduce((n,b)=>n+b.chapters.reduce((x,c)=>x+c.verses.length,0),0);status.textContent=`Konvèsyon fini. ${all.length} liv • ${all.reduce((n,b)=>n+b.chapters.length,0)} chapit • ${verses} vèsè.`;summary.textContent=`Non fichye a: ${code.toLowerCase()}_bible.json\nLiv yo: ${all.length}\nVèsè yo: ${verses}\nLisans: ${meta.license}`;download.disabled=false;}catch(e){status.textContent='Erè: '+e.message;}finally{convert.disabled=!files.files.length;}});
+download.addEventListener('click',()=>{if(!result)return;const blob=new Blob([JSON.stringify(result)],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=result.translation.id.toLowerCase()+'_bible.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+})();
+</script></body></html>
