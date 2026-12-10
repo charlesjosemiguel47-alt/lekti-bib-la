@@ -143,6 +143,72 @@ body.auth-ready #authAccountBar{display:block}#authAccountBar>button{display:fle
 @media(max-width:850px){.laBibToolbar{grid-template-columns:1fr 1fr}.laBibNavButtons{grid-column:1/-1}.laBibNavButtons button{flex:1}.laBibCompare{grid-template-columns:1fr 1fr;overflow-x:auto}.laBibVersion{min-width:320px}.laBibVerses{max-height:65vh;padding:10px}.laBibHero{align-items:flex-start;flex-direction:column}}
 @media(max-width:680px){.laBibCompare{grid-template-columns:repeat(2,minmax(300px,1fr));overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}.laBibVersion{scroll-snap-align:start}.laBibToolbar{grid-template-columns:1fr 1fr}.laBibToolbar>div:nth-child(3){grid-column:1/-1}.laBibTools span{width:100%;margin-left:0}.laBibVersion>header{align-items:flex-start;flex-direction:column}.laBibVersion select{max-width:none}.laBibVerse{font-size:15px}}
 
+
+/* Mòd lannuit global pou tout paj aplikasyon an */
+body.appNightMode{background:#0b1420!important;color:#e6edf5!important}
+body.appNightMode .panel,body.appNightMode .laBibVersion,body.appNightMode .menuPanel,body.appNightMode .sectionPopup,body.appNightMode .moreSectionBtn,body.appNightMode .bookList,body.appNightMode .lesson,body.appNightMode .install{background:#142235!important;color:#e6edf5!important;border-color:#34465c!important}
+body.appNightMode h1,body.appNightMode h2,body.appNightMode h3,body.appNightMode b,body.appNightMode strong,body.appNightMode label,body.appNightMode p,body.appNightMode small,body.appNightMode span{color:inherit}
+body.appNightMode input,body.appNightMode select,body.appNightMode textarea{background:#0d1a2a!important;color:#f1f5f9!important;border-color:#455a72!important}
+body.appNightMode button{border-color:#455a72}
+body.appNightMode .bottomNav{background:#101d2d!important;border-color:#34465c!important}
+body.appNightMode .navItem{color:#dbe7f4!important}
+body.appNightMode .bookRow,body.appNightMode .accordion,body.appNightMode .reading,body.appNightMode .songCard,body.appNightMode .podcastCard{background:#182a40!important;color:#e6edf5!important;border-color:#34465c!important}
+body.appNightMode .foot,body.appNightMode .muted,body.appNightMode .small{color:#b6c4d4!important}
+body.appNightMode .menuPanel button{color:#e6edf5!important}
+#pageDescription{white-space:pre-line} body[data-current-page="booksPage"] header{text-align:center} body[data-current-page="booksPage"] header .eyebrow{display:block;text-align:center} body[data-current-page="booksPage"] header h1,body[data-current-page="booksPage"] header p{text-align:center}
+/* Lekti de tradiksyon an rete byen santre sou tout gwosè ekran. */
+.laBibShell{width:100%;max-width:1600px;margin:0 auto}
+.laBibHero{text-align:center;align-items:center;justify-content:center}
+.laBibToolbar{width:100%;justify-items:stretch}
+.laBibCompare{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;overflow:visible}
+.laBibVersion{min-width:0;width:100%;max-width:100%}
+.laBibVersion>header{min-width:0;flex-wrap:wrap}
+.laBibVerses{max-height:none;overflow:visible;overflow-wrap:anywhere;word-break:normal}
+.laBibVerse{overflow-wrap:anywhere}
+.konnLivBibLa{margin-top:20px}
+@media(max-width:900px) and (orientation:portrait){.laBibCompare{grid-template-columns:minmax(0,1fr)}.laBibVersion{max-width:680px;margin:0 auto}.laBibHero{text-align:center;align-items:center}.laBibToolbar{grid-template-columns:minmax(0,1fr)}.laBibToolbar>div{width:100%;min-width:0}.laBibToolbar select,.laBibToolbar input{width:100%;min-width:0}.laBibTools{justify-content:center;flex-wrap:wrap}.laBibTools span{width:100%;text-align:center}}
+@media(max-width:1024px) and (orientation:landscape){.laBibShell{padding:0 8px}.laBibCompare{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.laBibVersion>header{padding:9px}.laBibVerses{padding:9px}.laBibToolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.laBibHero{align-items:center;text-align:center}}
+
+
+/* Dènye ajisteman: de tradiksyon yo rete kòtakòt menm sou telefòn vètikal. */
+.laBibPage{width:100%;max-width:none;padding-left:clamp(4px,1vw,18px)!important;padding-right:clamp(4px,1vw,18px)!important}
+.laBibShell{width:100%;max-width:none;padding:clamp(7px,1.4vw,22px);border-radius:16px}
+.laBibCompare{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:clamp(5px,1vw,14px)!important;width:100%;overflow:visible!important}
+.laBibVersion{min-width:0!important;width:100%;max-width:none!important}
+.laBibVersion>header{padding:clamp(6px,1vw,14px)!important;gap:5px!important;align-items:flex-start!important;flex-direction:column!important}
+.laBibVersion h3{font-size:clamp(11px,1.45vw,18px)!important;line-height:1.25;overflow-wrap:anywhere}
+.laBibVersion small{font-size:clamp(8px,.9vw,11px)!important;line-height:1.35;overflow-wrap:anywhere}
+.laBibEdition{font-size:clamp(7px,.75vw,9px)!important;letter-spacing:.5px}
+.laBibVersion select{width:100%;max-width:none!important;min-width:0;font-size:clamp(9px,1vw,12px)!important;padding:6px 3px!important;min-height:34px!important}
+.laBibVerses{padding:clamp(5px,1vw,14px)!important;max-height:70vh;overflow:auto!important;overflow-wrap:anywhere;word-break:normal}
+.laBibVerse{grid-template-columns:clamp(15px,2vw,30px) minmax(0,1fr)!important;gap:4px!important;padding:7px 1px!important;font-size:clamp(11px,1.2vw,16px)!important;line-height:1.55!important;overflow-wrap:anywhere}
+.laBibVerse b{font-size:clamp(9px,.95vw,12px)!important}
+.laBibToolbar{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+.laBibToolbar>div{min-width:0}
+.laBibToolbar>div:nth-child(3){grid-column:auto!important}
+.laBibToolbar input,.laBibToolbar select{min-width:0;width:100%;font-size:12px}
+.laBibNavButtons{grid-column:1/-1;display:flex;min-width:0}
+.laBibNavButtons button{flex:1;min-width:0;padding:8px 4px;font-size:11px;white-space:normal}
+.laBibHero{padding:12px!important;gap:8px!important}
+.laBibHero h2{font-size:clamp(20px,4vw,32px)!important}
+.laBibHero p{font-size:12px;line-height:1.45}
+.laBibStatusPill{font-size:10px;padding:6px 9px}
+.konnLivIntro{margin:8px 0 12px;line-height:1.5}
+@media(max-width:420px){
+ .laBibPage{padding-left:2px!important;padding-right:2px!important}
+ .laBibShell{padding:6px;border-radius:12px}
+ .laBibCompare{gap:5px!important}
+ .laBibVersion{border-radius:10px}
+ .laBibVersion>header{padding:5px!important}
+ .laBibVerses{padding:4px!important}
+ .laBibVerse{font-size:11px!important;line-height:1.45!important;grid-template-columns:14px minmax(0,1fr)!important;gap:3px!important}
+ .laBibVerse b{font-size:9px!important}
+ .laBibToolbar{gap:6px!important}
+ .laBibTools{gap:5px}
+ .laBibTools button{padding:8px 9px;font-size:11px}
+ .laBibTools span{font-size:10px}
+}
+
 </style>
 <!-- Webpushr Web Push Notifications -->
 <script>
@@ -221,7 +287,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
  </div>
 </div>
 
-<header><div class="webpushrBellSlot"><div id="webpushr-subscription-button" data-show-subscriber-count="false" data-button-text="Abòne pou resevwa notifikasyon"></div></div><details class="headerMenu"><summary class="menuButton" aria-label="Plis opsyon">•••</summary><div class="menuPanel"></div></details><div class="eyebrow">GID LEKTI BIB LA</div><h1 id="pageHeading">Gid Lekti Bib la</h1><p id="pageDescription">Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.</p></header>
+<header><div class="webpushrBellSlot"><div id="webpushr-subscription-button" data-show-subscriber-count="false" data-button-text="Abòne pou resevwa notifikasyon"></div></div><details class="headerMenu"><summary class="menuButton" aria-label="Plis opsyon">•••</summary><div class="menuPanel"><button type="button" id="globalNightToggle">🌙 Mòd lannuit</button></div></details><div class="eyebrow" id="pageEyebrow">GID LEKTI BIB LA</div><h1 id="pageHeading">Gid Lekti Bib la</h1><p id="pageDescription">Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.</p></header>
 <main class="wrap">
 <div id="gidHome">
 <div id="installBox" class="install">Enstale aplikasyon an sou telefòn ou pou ouvri li tankou yon aplikasyon.<button id="installBtn">Enstale</button><div style="clear:both"></div></div>
@@ -259,7 +325,22 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
    <article class="laBibVersion"><header><div><span class="laBibEdition">VÈSYON 2</span><h3>Bib Sen An (2023)</h3><small>CC BY-SA 4.0 • © 2017–2023 Ron Smith</small></div><select id="rightVersion" aria-label="Dezyèm tradiksyon"><option value="HATBSA">Bib Sen An (2023)</option><option value="HAT">Bib La (1985)</option></select></header><div id="rightReaderText" class="laBibVerses" aria-live="polite"></div></article>
   </div>
   <p class="laBibLicense">Bib La: domèn piblik. Bib Sen An: CC BY-SA 4.0. Tèks yo soti nan achiv USFM orijinal yo; aplikasyon an pa re-ekri ni envante vèsè yo.</p>
- </div>
+ 
+  <section class="panel konnLivBibLa" aria-labelledby="konnLivHeading">
+   <div class="sectionHead"><span>📚</span><div><h2 id="konnLivHeading">Konnen liv bib la</h2><p>Aprann konnen 66 liv Bib la, òganizasyon Ansyen ak Nouvo Testaman, epi teste sa ou aprann.</p></div></div>
+
+ <p class="small konnLivIntro">66 liv Bib la, depi Jenèz rive Malachi, epi Nouvo Testaman an.</p>
+ <div class="bookGroup"><button class="accordion" aria-expanded="false" data-open="oldBooks">📜 Ansyen Testaman <span>39 liv　＋</span></button><div id="oldBooks" class="bookList hidden"></div></div>
+ <div class="bookGroup"><button class="accordion" aria-expanded="false" data-open="newBooks">✝️ Nouvo Testaman <span>27 liv　＋</span></button><div id="newBooks" class="bookList hidden"></div></div>
+ <div class="bookGroup"><button class="accordion" aria-expanded="false" data-open="bible66Exercise"><span>📝 Egzèsis pou konnen 66 liv Bib la</span><span>＋</span></button><div id="bible66Exercise" class="bookList hidden">
+  <p class="small">66 kesyon melanje o aza. Pou chak liv, ekri liv ki vini anvan li ak liv ki vini apre li. Chak kesyon vo 1 pwen.</p>
+  <button id="startBible66" class="mark">Kòmanse egzèsis 66 kesyon yo</button>
+  <div id="bible66Area" class="panel hidden" aria-live="polite"></div>
+  <div class="panel"><h3>Dènye rezilta</h3><div id="bible66Results" class="small">Ou poko fè egzèsis 66 liv Bib la.</div></div>
+ </div></div>
+
+  </section>
+</div>
 </section>
 <section id="projectorPage" class="bottomPage hidden">
  <div class="panel"><div class="sectionHead"><span>📽️</span><div><h2>Sèvis Pwojektè</h2><p>Abrevyasyon liv Bib yo ak orè sèvis pwojektè pou mwa Admin chwazi a.</p></div></div>
@@ -705,7 +786,44 @@ bibleReadingsObserver.observe(document.getElementById('readings'),{childList:tru
 refresh();
 
 
-renderBookList('projectorOldBooks',oldBooks,true);renderBookList('projectorNewBooks',newBooks,true);
+renderBookList('oldBooks',oldBooks);renderBookList('newBooks',newBooks);renderBookList('projectorOldBooks',oldBooks,true);
+// Egzèsis espesyal: 66 liv Bib la, nan lòd tradisyonèl 39 + 27.
+let bibleExerciseBooks = [
+'Jenèz','Egzòd','Levitik','Nonb','Detewonòm','Jozye','Jij','Rit','1 Samyèl','2 Samyèl','1 Wa','2 Wa','1 Kwonik','2 Kwonik','Esdras','Neyemi','Estè','Jòb','Sòm','Pwovèb','Eklezyas','Kantik','Ezayi','Jeremi','Lamantasyon','Ezekyèl','Danyèl','Oze','Jowèl','Amòs','Abdyas','Jonas','Miche','Nawoum','Abakik','Sofoni','Aje','Zakari','Malachi',
+'Matye','Mak','Lik','Jan','Travay','Women','1 Korentyen','2 Korentyen','Galat','Efezyen','Filipyen','Kolosyen','1 Tesalonisyen','2 Tesalonisyen','1 Timote','2 Timote','Tit','Filemon','Ebre','Jak','1 Pyè','2 Pyè','1 Jan','2 Jan','3 Jan','Jid','Revelasyon'
+];
+let bible66Index=0,bible66Score=0,bible66Order=[];
+const esc=s=>escHtml(s);
+const normBible=s=>String(s||'').toLocaleLowerCase('ht').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+function bibleExpected(i,side){return side==='before'?(i===0?'Pa genyen':bibleExerciseBooks[i-1]):(i===65?'Pa genyen':bibleExerciseBooks[i+1]);}
+function renderBible66(){
+ const i=bible66Order[bible66Index],book=bibleExerciseBooks[i],area=$('bible66Area');
+ area.innerHTML=`<div class="row"><span class="tag">Kesyon ${bible66Index+1} sou 66</span><span class="tag">Liv la chwazi o aza</span></div><div class="progress"><span style="width:${i/66*100}%"></span></div><h2 style="margin-top:16px">Ki liv ki vini anvan ak apre <b>${esc(book)}</b>?</h2><label for="bibleBefore">Liv ki vini anvan ${esc(book)}</label><input id="bibleBefore" autocomplete="off" placeholder="Ekri non liv la oswa Pa genyen"><label for="bibleAfter">Liv ki vini apre ${esc(book)}</label><input id="bibleAfter" autocomplete="off" placeholder="Ekri non liv la oswa Pa genyen"><div id="bible66Feedback"></div><div class="row" style="margin-top:14px"><button id="checkBible66">Verifye repons</button><button id="nextBible66" class="secondary hidden">Pwochen kesyon</button></div>`;
+ $('checkBible66').onclick=()=>{
+  const before=$('bibleBefore').value.trim(),after=$('bibleAfter').value.trim();
+  if(!before||!after)return alert('Tanpri ranpli toude espas repons yo.');
+  const okBefore=normBible(before)===normBible(bibleExpected(i,'before'));
+  const okAfter=normBible(after)===normBible(bibleExpected(i,'after'));
+  const correct=okBefore&&okAfter;if(correct)bible66Score++;
+  $('bible66Feedback').innerHTML=`<div class="feedback"><b>${correct?'Bon repons! Ou jwenn 1 pwen.':'Repons lan pa konplètman kòrèk. Ou pa jwenn pwen pou kesyon sa a.'}</b><p><b>Liv anvan:</b> ${esc(bibleExpected(i,'before'))} ${okBefore?'✓':'✗'}</p><p><b>Liv apre:</b> ${esc(bibleExpected(i,'after'))} ${okAfter?'✓':'✗'}</p></div>`;
+  $('checkBible66').disabled=true;$('nextBible66').classList.remove('hidden');
+ };
+ $('nextBible66').onclick=()=>{bible66Index++;if(bible66Index<66)renderBible66();else finishBible66();};
+}
+function finishBible66(){
+ const pct=Math.round(bible66Score/66*100),history=JSON.parse(localStorage.getItem('pm_bible66_results')||'[]');
+ const result={score:bible66Score,total:66,percent:pct,date:new Date().toLocaleString('ht-HT')};history.push(result);localStorage.setItem('pm_bible66_results',JSON.stringify(history));
+ $('bible66Area').innerHTML=`<h2>Egzèsis la fini!</h2><p>Rezilta ou: <b>${bible66Score} sou 66</b></p><div class="progress"><span style="width:${pct}%"></span></div><p><b>${pct}%</b> repons kòrèk.</p><button id="retryBible66">Refè egzèsis la</button>`;
+ $('retryBible66').onclick=startBible66;showBible66Results();
+}
+function startBible66(){bible66Index=0;bible66Score=0;bible66Order=Array.from({length:66},(_,i)=>i);for(let i=bible66Order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bible66Order[i],bible66Order[j]]=[bible66Order[j],bible66Order[i]];} $('bible66Area').classList.remove('hidden');renderBible66();}
+function showBible66Results(){const h=JSON.parse(localStorage.getItem('pm_bible66_results')||'[]');$('bible66Results').innerHTML=h.length?h.slice().reverse().slice(0,5).map(r=>`<div class="lesson"><b>${r.score}/${r.total} pwen (${r.percent}%)</b><p>${esc(r.date)}</p></div>`).join(''):'Ou poko fè egzèsis 66 liv Bib la.';}
+$('startBible66').onclick=startBible66;
+showBible66Results();
+
+
+
+renderBookList('projectorNewBooks',newBooks,true);
 
 // Egzèsis abrevyasyon yo: konsève lis abrevyasyon Vèsyon 9 la.
 let bibleAbbreviations = [
@@ -1131,7 +1249,7 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  };
  const descriptions={
   home:"Pwogram lekti Bib la • Chwazi mwa ak jou pou kontinye lekti ou.",
-  booksPage:"Li epi konpare de tradiksyon Labib kòtakòt.",
+  booksPage:"Li, etidye epi konpare Bib La 1985 ak Bib Sen An 2023 an menm tan.\n● 2 tradiksyon disponib",
   projectorPage:"Zouti ak resous pou sèvis pwojektè.",
   songsPage:"Chèche chan, konsilte pawòl yo, epi prepare lis pou pwojektè.",
   hostingPage:"Pwogram ak enfòmasyon pou sèvis akèy.",
@@ -1146,6 +1264,16 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
   const file=location.pathname.split("/").pop();
   return pageByFile[file] || "home";
  }
+  const eyebrows={
+   home:"GID LEKTI BIB LA",
+   booksPage:"LEKTÈ LABIB • KONPARE DE TRADIKSYON",
+   projectorPage:"SÈVIS PWÒJÈKTÈ • ZOUTI AK RESOUS",
+   songsPage:"CHAN ADORASYON AK LOUWANJ",
+   hostingPage:"AKÈY • PWOGRAM AK ENFÒMASYON",
+   cleaningPage:"NETWAYAJ • SÈVIS AK ÒGANIZASYON",
+   devotionPage:"DEVOSYON • TIMOUN YO",
+   podcastPage:"KREYÒL PODCASTS • ODYO AK ANSÈYMAN"
+  };
  function renderPage(page,scroll=true){
   const home=document.getElementById("gidHome");
   if(home)home.classList.toggle("hidden",page!=="home");
@@ -1160,7 +1288,10 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
   });
   const heading=document.getElementById("pageHeading");
   const description=document.getElementById("pageDescription");
-  if(heading)heading.textContent=titles[page]||titles.home;
+  document.body.dataset.currentPage=page;
+   const eyebrow=document.getElementById("pageEyebrow");
+   if(eyebrow)eyebrow.textContent=eyebrows[page]||eyebrows.home;
+   if(heading)heading.textContent=page==="booksPage"?"📖 La Bib":(titles[page]||titles.home);
   if(description)description.textContent=descriptions[page]||descriptions.home;
   document.title=(titles[page]||titles.home)+" | Gid Lekti Bib la";
   const canonical=document.querySelector('link[rel="canonical"]');
@@ -1259,6 +1390,15 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  document.getElementById('prevChapter').addEventListener('click',()=>stepChapter(-1));document.getElementById('nextChapter').addEventListener('click',()=>stepChapter(1));document.getElementById('fontDown').addEventListener('click',()=>{fontSize=Math.max(12,fontSize-1);render()});document.getElementById('fontUp').addEventListener('click',()=>{fontSize=Math.min(25,fontSize+1);render()});document.getElementById('readerTheme').addEventListener('click',e=>{const shell=document.querySelector('.laBibShell');const on=shell.classList.toggle('nightReader');e.currentTarget.setAttribute('aria-pressed',String(on));e.currentTarget.textContent=on?'☀️ Mòd lajounen':'🌙 Mòd lannuit'});document.getElementById('resetCompare').addEventListener('click',()=>{search.value='';fontSize=16;leftVersion.value='HAT';rightVersion.value='HATBSA';bookIndex=0;chapterIndex=0;fillBooks()});
  async function init(){status.textContent='Ap prepare de tradiksyon Labib yo…';try{(await getSaved()).forEach(x=>library[x.id]=x)}catch(e){console.warn('Kach lokal pa disponib',e)}let fresh=0;for(const s of sources){try{const r=await fetch(s.url,{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(d?.translation?.id!==s.id||!Array.isArray(d.books)||d.books.length!==66)throw Error('JSON pa valab');library[s.id]=d;await save(d);fresh++}catch(e){console.info('Sous pa disponib kounye a',s.id,e.message)}}if(!library.HAT||!library.HATBSA){status.textContent='Yon nan de tradiksyon yo poko disponib. Verifye hat.json ak hatbsa.json nan bible-data.';reader.classList.toggle('hidden',!Object.keys(library).length)}else{reader.classList.remove('hidden');fillBooks();status.textContent=fresh===2?'De tradiksyon yo chaje epi konsève sou aparèy sa a.':'De tradiksyon yo disponib; vèsyon ki te deja konsève yo rete disponib san entènèt.'}}
  init().catch(e=>status.textContent='Erè pandan chajman Labib la: '+e.message);
+})();
+</script>
+<script>
+(()=>{
+ const key='gidLektiGlobalNightMode',body=document.body,btn=document.getElementById('globalNightToggle');
+ const apply=on=>{body.classList.toggle('appNightMode',on);if(btn){btn.textContent=on?'☀️ Mòd lajounen':'🌙 Mòd lannuit';btn.setAttribute('aria-pressed',String(on));}};
+ let enabled=false;try{enabled=localStorage.getItem(key)==='1'}catch(e){}
+ apply(enabled);
+ if(btn)btn.addEventListener('click',()=>{enabled=!body.classList.contains('appNightMode');try{localStorage.setItem(key,enabled?'1':'0')}catch(e){}apply(enabled);const menu=btn.closest('details');if(menu)menu.open=false;});
 })();
 </script>
 </body></html>

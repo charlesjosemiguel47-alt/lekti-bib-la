@@ -20,3 +20,10 @@ ENSTALASYON GITHUB PAGES
 5. Si ansyen paj la rete nan navigatè a, fè yon rafrechisman fò oswa netwaye kach sit la.
 
 Pa efase lòt seksyon aplikasyon yo. Pa chanje non ni chemen JSON yo.
+
+
+DÈNYE KOREKSYON (10 DESANM 2026)
+- De tradiksyon lektè Labib la rete kòtakòt sou telefòn an pozisyon vètikal, orizontal, tablèt ak òdinatè.
+- Ajiste lajè zòn lekti a, espas ant kolòn yo ak gwosè tèks la pou ti ekran.
+- Retire dezyèm tit/panèl ki te repete nan seksyon “Konnen liv bib la”; tout lis 39 + 27 liv yo ak egzèsis 66 kesyon an rete la.
+- ZIP sa a se yon pake mizajou pasyèl: lè w mete l sou GitHub, konsève lòt fichye, ikon, manifest ak dosye odyo ki deja nan depo a.
