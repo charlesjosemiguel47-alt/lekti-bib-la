@@ -1,0 +1,41 @@
+{
+  "folder": "images/chants/",
+  "covers": [
+    {
+      "file": "chants-desperance.jpg",
+      "title": "Chants d’Espérance"
+    },
+    {
+      "file": "melodies-joyeuses.jpg",
+      "title": "Mélodie Joyeuse"
+    },
+    {
+      "file": "reveillons-nous.jpg",
+      "title": "Réveillons-nous"
+    },
+    {
+      "file": "la-voix-du-reveil.jpg",
+      "title": "La voix du réveil"
+    },
+    {
+      "file": "reveillons-nous-chretiens.jpg",
+      "title": "Réveillons-nous chrétiens"
+    },
+    {
+      "file": "haiti-chante-avec-radio-lumiere.jpg",
+      "title": "Haïti chante avec Radio Lumière"
+    },
+    {
+      "file": "echo-des-elus.jpg",
+      "title": "Echo des élus"
+    },
+    {
+      "file": "gloire-a-lagneau.jpg",
+      "title": "Gloire à l’Agneau"
+    },
+    {
+      "file": "ombre-du-reveil.jpg",
+      "title": "L’ombre du réveil"
+    }
+  ]
+}
