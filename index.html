@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="ht"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ht"><head>
+<meta name="gid-lekti-version" content="V58 - baz V55, navigasyon orijinal, JSON GitHub"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#142d4e"><meta name="application-name" content="Gid Lekti Bib la"><meta name="app-security-update" content="shared-admin-auth-private-programmes-v1"><meta name="mobile-web-app-capable" content="yes">
 <meta name="description" content="Dekouvri Gid Lekti Bib la: lekti Labib an kreyòl, li epi etidye Labib, chan adorasyon ak louwanj, sèvis pwojektè ak resous kretyen.">
 <link rel="canonical" href="https://charlesjosemiguel47-alt.github.io/lekti-bib-la/">
@@ -263,19 +264,6 @@ header{position:relative;padding-top:60px}
 </style>
 
 
-
-<style id="bible-books-and-reader-separate-pages-v57">
-#booksPage #bibleBooksSelectionPage{display:block!important;min-height:0!important}
-#booksPage #bibleBooksSelectionPage #bibleBookAccordion,
-body.appNightMode #booksPage #bibleBooksSelectionPage #bibleBookAccordion{
- display:block!important;position:relative!important;inset:auto!important;
- width:auto!important;max-width:none!important;height:auto!important;min-height:0!important;
- max-height:none!important;overflow:visible!important;margin:0 10px 16px!important;
-}
-#booksPage #bibleBooksSelectionPage .bibleBookAccordionHead{display:none!important}
-#booksPage #bibleReaderPage{padding-bottom:110px!important}
-</style>
-
 </head><body>
 <style>
 #authGate{position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(160deg,#102a49,#244e72);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
@@ -366,8 +354,6 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
 </div>
 <section id="booksPage" class="bottomPage hidden laBibPage">
  <div class="laBibShell">
-  <div id="bibleBooksSelectionPage">  <section id="bibleBookAccordion" class="bibleBookAccordion" aria-label="Chwazi youn nan 66 liv Bib la"><div id="bibleBookList" class="bibleBookList"><p class="small">Ap chaje 66 liv Bib la…</p></div></section></div>
-  <div id="bibleReaderPage" style="display:none">
   <div class="readerReferenceTopbar" aria-label="Opsyon lektè Bib la">
    <label class="readerVersionPicker" aria-label="Chwazi tradiksyon agoch"><span>Goch</span><select id="leftVersion" aria-label="Tradiksyon agoch"><option value="HAT" selected>HAT98</option><option value="HATBSA">BSA</option></select></label>
    <label class="readerVersionPicker" aria-label="Chwazi tradiksyon adwat"><span>Dwat</span><select id="rightVersion" aria-label="Tradiksyon adwat"><option value="HATBSA" selected>BSA</option><option value="HAT">HAT98</option></select></label>
@@ -389,7 +375,7 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
    </div>
   </div>
   <div class="bibleInternalSelectors" hidden aria-hidden="true"><select id="compareBook" tabindex="-1"></select><select id="compareChapter" tabindex="-1"></select><input id="compareSearch" type="search" tabindex="-1"><button type="button" id="unifiedBibleSearchBtn" tabindex="-1">Chèche</button><button type="button" id="prevChapter" tabindex="-1">Chapit anvan</button><button type="button" id="nextChapter" tabindex="-1">Chapit apre</button></div>
-
+  <section id="bibleBookAccordion" class="bibleBookAccordion" aria-label="Chwazi youn nan 66 liv Bib la"><div class="bibleBookAccordionHead"><h2>66 LIV BIB LA</h2><p>Klike sou yon liv pou ouvri chapit li yo. Apre sa, chwazi chapit ou vle li.</p></div><div id="bibleBookList" class="bibleBookList"><p class="small">Ap chaje 66 liv Bib la…</p></div></section>
   <section id="unifiedBibleResultsPanel" class="unifiedBibleResultsPanel hidden" aria-label="Rezilta rechèch biblik">
    <div class="unifiedBibleResultsHead"><strong>Rezilta rechèch nan Bib la</strong><button type="button" id="clearUnifiedBibleSearch" aria-label="Fèmen rezilta rechèch la">✕</button></div>
    <div class="topicQuickPicks" aria-label="Sijè popilè"><button type="button" data-topic="kouraj">Kouraj</button><button type="button" data-topic="padon">Padon</button><button type="button" data-topic="fòs">Fòs</button><button type="button" data-topic="lanmou Bondye">Lanmou Bondye</button><button type="button" data-topic="lapè">Lapè</button><button type="button" data-topic="lafwa">Lafwa</button><button type="button" data-topic="espwa">Espwa</button><button type="button" data-topic="sajès">Sajès</button></div>
@@ -424,7 +410,6 @@ body.auth-ready #authAccountBar{display:flex}#authAccountBar span{overflow:hidde
  </div></div>
 
   </section>
-  </div>
 </div>
 </section>
 <section id="projectorPage" class="bottomPage hidden">
@@ -1582,7 +1567,7 @@ $p('speedMode').addEventListener('change',e=>audio.playbackRate=Number(e.target.
  const status=document.getElementById('bibleImportStatus'),reader=document.getElementById('bibleReader');
  const bookSelect=document.getElementById('compareBook'),chapterSelect=document.getElementById('compareChapter'),left=document.getElementById('leftReaderText'),right=document.getElementById('rightReaderText'),leftVersion=document.getElementById('leftVersion'),rightVersion=document.getElementById('rightVersion'),search=document.getElementById('compareSearch');
  if(!status||!reader||!bookSelect||!chapterSelect||!left||!right)return;
- const sources=[{id:'HAT',url:'./bible-data/hat.json'},{id:'HATBSA',url:'./bible-data/hatbsa.json'}];let library={},bookIndex=0,chapterIndex=0,fontSize=18;
+ const sources=[{id:'HAT',url:'https://raw.githubusercontent.com/charlesjosemiguel47-alt/lekti-bib-la/main/bible-data/hat.json'},{id:'HATBSA',url:'https://raw.githubusercontent.com/charlesjosemiguel47-alt/lekti-bib-la/main/bible-data/hatbsa.json'}];let library={},bookIndex=0,chapterIndex=0,fontSize=18;
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const openDB=()=>new Promise((resolve,reject)=>{const req=indexedDB.open('gid-lekti-bib-json',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('translations'))req.result.createObjectStore('translations',{keyPath:'id'})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
  async function getSaved(){const db=await openDB();const rows=await new Promise((resolve,reject)=>{const q=db.transaction('translations').objectStore('translations').getAll();q.onsuccess=()=>resolve(q.result||[]);q.onerror=()=>reject(q.error)});db.close();return rows}
@@ -1619,22 +1604,10 @@ function versesFor(id){return library[id]?.books?.[bookIndex]?.chapters?.[chapte
   document.body.dataset.currentPage='booksPage';const h=document.getElementById('pageHeading'),d=document.getElementById('pageDescription'),ey=document.getElementById('pageEyebrow');if(h)h.textContent='La Bib';if(d)d.textContent='Li epi konpare Bib La (1985) ak Bib Sen An (2023).';if(ey)ey.textContent='ETID BIBLIK';document.querySelectorAll('.navItem').forEach(n=>n.classList.toggle('active',n.dataset.page==='booksPage'));document.getElementById('sectionPopup')?.classList.add('hidden');window.scrollTo({top:0,behavior:'smooth'});return true;
  };
   bookSelect.addEventListener('change',()=>{bookIndex=Number(bookSelect.value);chapterIndex=0;fillChapters()});chapterSelect.addEventListener('change',()=>{chapterIndex=Number(chapterSelect.value);render()});leftVersion.addEventListener('change',()=>{bookIndex=0;chapterIndex=0;fillBooks()});rightVersion.addEventListener('change',render);search.addEventListener('input',render);
-  function showBibleReaderPage(){
-    const a=document.getElementById('bibleBooksSelectionPage'),r=document.getElementById('bibleReaderPage');
-    if(a)a.style.display='none'; if(r)r.style.display='block';
-    document.getElementById('booksPage')?.scrollTo?.({top:0,behavior:'auto'});
-    window.scrollTo({top:0,behavior:'auto'});
-  }
-  function showBibleBooksPage(){
-    const a=document.getElementById('bibleBooksSelectionPage'),r=document.getElementById('bibleReaderPage');
-    if(a)a.style.display='block'; if(r)r.style.display='none';
-    window.scrollTo({top:0,behavior:'auto'});
-  }
   document.getElementById('bibleBookList')?.addEventListener('click',event=>{
    const toggle=event.target.closest('[data-bible-book-toggle]');
    if(toggle){const i=Number(toggle.dataset.bibleBookToggle),panel=document.getElementById('bibleBookChapters-'+i),wasOpen=panel&&!panel.classList.contains('hidden');document.querySelectorAll('#bibleBookList .bibleChapterPanel').forEach(p=>p.classList.add('hidden'));document.querySelectorAll('#bibleBookList .bibleBookToggle').forEach(x=>{x.setAttribute('aria-expanded','false');const m=x.querySelector('.bibleBookToggleMeta');if(m)m.textContent='Chapit yo　＋'});if(panel&&!wasOpen){panel.classList.remove('hidden');toggle.setAttribute('aria-expanded','true');const m=toggle.querySelector('.bibleBookToggleMeta');if(m)m.textContent='Chapit yo　−'}return;}
-   
-   const choice=event.target.closest('[data-bible-book][data-bible-chapter]');if(!choice)return;const bi=Number(choice.dataset.bibleBook),ci=Number(choice.dataset.bibleChapter);bookSelect.value=String(bi);bookSelect.dispatchEvent(new Event('change',{bubbles:true}));chapterIndex=ci;chapterSelect.value=String(ci);chapterSelect.dispatchEvent(new Event('change',{bubbles:true}));document.querySelectorAll('#bibleBookList .bibleChapterChoice').forEach(x=>x.classList.toggle('active',x===choice));openBookSection(bi);document.getElementById('bibleBookAccordion')?.classList.remove('isOpen');document.getElementById('readerBottomLabel')?.setAttribute('aria-expanded','false');window.gidUpdateReaderHeading?.();showBibleReaderPage();document.getElementById('readerChapterHeading')?.scrollIntoView({behavior:'smooth',block:'start'});
+   const choice=event.target.closest('[data-bible-book][data-bible-chapter]');if(!choice)return;const bi=Number(choice.dataset.bibleBook),ci=Number(choice.dataset.bibleChapter);bookSelect.value=String(bi);bookSelect.dispatchEvent(new Event('change',{bubbles:true}));chapterIndex=ci;chapterSelect.value=String(ci);chapterSelect.dispatchEvent(new Event('change',{bubbles:true}));document.querySelectorAll('#bibleBookList .bibleChapterChoice').forEach(x=>x.classList.toggle('active',x===choice));openBookSection(bi);document.getElementById('bibleBookAccordion')?.classList.remove('isOpen');document.getElementById('readerBottomLabel')?.setAttribute('aria-expanded','false');window.gidUpdateReaderHeading?.();document.getElementById('readerChapterHeading')?.scrollIntoView({behavior:'smooth',block:'start'});
   });
  document.getElementById('prevChapter').addEventListener('click',()=>stepChapter(-1));document.getElementById('nextChapter').addEventListener('click',()=>stepChapter(1));document.getElementById('fontDown').addEventListener('click',()=>{fontSize=Math.max(12,fontSize-1);render()});document.getElementById('fontUp').addEventListener('click',()=>{fontSize=Math.min(30,fontSize+1);render()});document.getElementById('resetCompare').addEventListener('click',()=>{search.value='';fontSize=18;leftVersion.value='HAT';rightVersion.value='HATBSA';bookIndex=0;chapterIndex=0;fillBooks()});
   // Lè yon tradiksyon defile, lòt la swiv menm nimewo vèsè a.
@@ -1883,7 +1856,7 @@ document.addEventListener('click', function(event) {
  function resolveWord(w){if(legacy[w])return legacy[w];if(vocabulary.has(w)||w.length<5)return w;let found='';for(const candidate of vocabulary){if(candidate.length<5||Math.abs(candidate.length-w.length)>1)continue;if(distanceOne(w,candidate)){if(found)return w;found=candidate}}return found||w}
  function normSearch(v){return norm(v).split(' ').map(resolveWord).join(' ')}
  function matches(c,q){if(!q)return true;const query=normSearch(q),hay=normSearch([c[1],c[2],c[3],sectionFor(c[0])?.[1]].join(' ')).split(' ');return query.split(' ').every(w=>hay.includes(w))}
- function setScreen(id){['hymnHomeScreen','hymnCollectionScreen','hymnSongScreen'].forEach(x=>$(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'auto'});}
+ function setScreen(id){['hymnHomeScreen','hymnCollectionScreen','hymnSongScreen'].forEach(x=>$(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'instant'});}
  function renderHome(){ $('hymnBookGrid').innerHTML=books.map(b=>`<button type="button" class="hymnBookCard" data-book="${b.id}"><span class="hymnBookBackdrop"></span><img src="${cover(b)}" alt="Kouvèti ${esc(b.title)}" loading="lazy"><strong>${esc(b.title)}</strong><small>${esc(b.subtitle)}</small></button>`).join(''); }
  function renderTabs(){const tabs=$('hymnLanguageTabs');tabs.innerHTML=activeBook.tabs.map((t,i)=>`<button type="button" class="hymnLanguageTab ${activeTab===String(i)?'active':''}" data-tab="${i}">${esc(t[0])}</button>`).join('');}
  function songsInCurrentTab(){const ids=activeTab==='all'?activeBook.sections:activeBook.tabs[Number(activeTab)]?.[1]||activeBook.sections;return songsForBook().filter(c=>ids.includes(Number(c[0])))}
@@ -2023,7 +1996,7 @@ body.appNightMode .softAction,body.appNightMode .topicQuickPicks button,body.app
  let libs=null,all=[],shown=0,activeQuery='';
  async function getLibrary(){if(libs)return libs;if(window.gidBibleLibrary?.HAT&&window.gidBibleLibrary?.HATBSA){libs=window.gidBibleLibrary;return libs}
   const loadOne=async(path)=>{try{const r=await fetch(path);if(!r.ok)throw Error();return await r.json()}catch(_){return null}};
-  const [a,b]=await Promise.all([loadOne('./bible-data/hat.json'),loadOne('./bible-data/hatbsa.json')]);libs={HAT:a,HATBSA:b};if(!a||!b)throw Error('De tradiksyon yo poko disponib offline. Louvri La Bib pandan ou gen entènèt pou konsève yo.');return libs;
+  const [a,b]=await Promise.all([loadOne('https://raw.githubusercontent.com/charlesjosemiguel47-alt/lekti-bib-la/main/bible-data/hat.json'),loadOne('https://raw.githubusercontent.com/charlesjosemiguel47-alt/lekti-bib-la/main/bible-data/hatbsa.json')]);libs={HAT:a,HATBSA:b};if(!a||!b)throw Error('De tradiksyon yo poko disponib offline. Louvri La Bib pandan ou gen entènèt pou konsève yo.');return libs;
  }
  function termsFor(q){const k=norm(q);const found=Object.keys(topics).find(x=>norm(x)===k);if(found)return topics[found].map(x=>norm(x).split(' ').filter(Boolean));const words=k.split(' ').filter(Boolean);return [words]}
  function search(q){
@@ -2507,7 +2480,7 @@ body:has(#songsPage:not(.hidden)) .bottomNav{display:none!important}
  $('readerDownloadToggle')?.addEventListener('click',()=>{$('laBibCacheAudio')?.click();$('readerMorePanel')?.classList.add('hidden')});
  $('readerKnowledgeToggle')?.addEventListener('click',()=>{$('openBookKnowledge')?.click();$('readerMorePanel')?.classList.add('hidden')});
  $('readerPrevChapter')?.addEventListener('click',()=>$('prevChapter')?.click());$('readerNextChapter')?.addEventListener('click',()=>$('nextChapter')?.click());
- $('readerBottomLabel')?.addEventListener('click',()=>{showBibleBooksPage();const i=Number(book.value)||0;openBookSection(i);});
+ $('readerBottomLabel')?.addEventListener('click',()=>{const picker=$('bibleBookAccordion'),label=$('readerBottomLabel');if(!picker)return;const opening=!picker.classList.contains('isOpen');picker.classList.toggle('isOpen',opening);label?.setAttribute('aria-expanded',String(opening));if(opening){const i=Number(book.value)||0;openBookSection(i);const active=picker.querySelector('[data-book-section="'+i+'"]');active?.scrollIntoView({block:'nearest'});}});
  document.addEventListener('click',event=>{const picker=$('bibleBookAccordion'),label=$('readerBottomLabel');if(!picker?.classList.contains('isOpen'))return;if(picker.contains(event.target)||label?.contains(event.target))return;picker.classList.remove('isOpen');label?.setAttribute('aria-expanded','false');});
  book.addEventListener('change',updateHeading);chapter.addEventListener('change',updateHeading);$('prevChapter')?.addEventListener('click',()=>setTimeout(updateHeading,0));$('nextChapter')?.addEventListener('click',()=>setTimeout(updateHeading,0));
  const observer=new MutationObserver(updateHeading);observer.observe(chapter,{childList:true,subtree:true});observer.observe(book,{childList:true,subtree:true});setTimeout(updateHeading,700);
@@ -3119,7 +3092,5 @@ body.appNightMode #booksPage #rightReaderText .laBibVerse .verseActionMenu butto
  searchRun?.addEventListener('click',runSearch);searchInput?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();runSearch();}});
 })();
 </script>
-
-
 </body>
 </html>
